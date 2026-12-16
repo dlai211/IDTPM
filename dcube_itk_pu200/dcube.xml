@@ -1,0 +1,3647 @@
+<?xml version="1.0" ?>
+<dcube branch="main" install="2026-12-09T2100" cmtconfig="x86_64-el9-gcc15-opt" project="Athena" jobId="*">
+ <date>2026-12-16</date>
+ <monitored file="../itk_pu200/idtpm.HIST.root"/>
+ <reference file="../itk_pu200/physval_c100.ntuple.IDTPMcnv.root"/>
+ <ref_desc>PUT YOUR REFERENCE DESCRIPTION HERE</ref_desc>
+ <test_desc>PUT YOUR TEST DESCRIPTION HERE</test_desc>
+ <plimit fail="0.75" warn="0.95"/>
+ <TDirectory name="/" KSOK="184" KSWARN="0" KSFAIL="1" chi2OK="0" chi2WARN="0" chi2FAIL="0" bbbOK="0" bbbWARN="0" bbbFAIL="0" status="FAIL">
+  <TDirectory name="InDetTrackPerfMonPlots" KSOK="184" KSWARN="0" KSFAIL="1" chi2OK="0" chi2WARN="0" chi2FAIL="0" bbbOK="0" bbbWARN="0" bbbFAIL="0" status="FAIL">
+   <TDirectory name="TrkAnaOffl" KSOK="184" KSWARN="0" KSFAIL="1" chi2OK="0" chi2WARN="0" chi2FAIL="0" bbbOK="0" bbbWARN="0" bbbFAIL="0" status="FAIL">
+    <TDirectory name="Offline" KSOK="184" KSWARN="0" KSFAIL="1" chi2OK="0" chi2WARN="0" chi2FAIL="0" bbbOK="0" bbbWARN="0" bbbFAIL="0" status="FAIL">
+     <TDirectory name="Tracks" KSOK="163" KSWARN="0" KSFAIL="1" chi2OK="0" chi2WARN="0" chi2FAIL="0" bbbOK="0" bbbWARN="0" bbbFAIL="0" status="FAIL">
+      <TDirectory name="Parameters" KSOK="25" status="OK">
+       <hist1D name="offl_d0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-1.60e-03">-1.60e-03</mean>
+          <mean_unc ref="8.77e-04">8.77e-04</mean_unc>
+          <rms ref="3.70e-01">3.70e-01</rms>
+          <rms_unc ref="6.20e-04">6.20e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_9789c5b0-d504-40dc-88a4-943d478fe3d7.png" type="reg"/>
+        <img src="plots/h1d_897dc39b-5c4d-4cde-b93c-651479174da3.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_z0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="4.12e-01">4.12e-01</mean>
+          <mean_unc ref="1.15e-01">1.15e-01</mean_unc>
+          <rms ref="4.84e+01">4.84e+01</rms>
+          <rms_unc ref="8.10e-02">8.10e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_f58a27df-449b-4aa4-8d40-ad420502e0d7.png" type="reg"/>
+        <img src="plots/h1d_b39e147e-5633-474b-a134-5c2bbad3458c.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_z0sin" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="7484">7484</underflow>
+         <overflow ref="7397">7397</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="7484">7484</underflow>
+          <overflow ref="7397">7397</overflow>
+          <mean ref="1.29e-01">1.29e-01</mean>
+          <mean_unc ref="3.07e-02">3.07e-02</mean_unc>
+          <rms ref="1.24e+01">1.24e+01</rms>
+          <rms_unc ref="2.17e-02">2.17e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_29a078fa-b5d6-4718-88ba-d47b178cfda7.png" type="reg"/>
+        <img src="plots/h1d_3045fe4c-80cd-46fc-ad6d-ac519f9bf2e1.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_phi" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_5eebe6ed-601c-49be-b869-6b309d727e8d.png" type="reg"/>
+        <img src="plots/h1d_dea7ebee-5377-476d-9a11-c1774254acab.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_theta" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.57e+00">1.57e+00</mean>
+          <mean_unc ref="2.99e-03">2.99e-03</mean_unc>
+          <rms ref="1.26e+00">1.26e+00</rms>
+          <rms_unc ref="2.11e-03">2.11e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_97172d83-b133-45f3-ad15-40ea7a1689ed.png" type="reg"/>
+        <img src="plots/h1d_4f9c4d6f-76ab-444b-ac45-1868c41484bd.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_eta" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_f21d2a09-26d6-46c9-9151-c71c0a4d363c.png" type="reg"/>
+        <img src="plots/h1d_dd095403-2603-4fbb-bb06-b1358bcee80b.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_qoverp" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.99e-06">2.99e-06</mean>
+          <mean_unc ref="8.37e-07">8.37e-07</mean_unc>
+          <rms ref="3.53e-04">3.53e-04</rms>
+          <rms_unc ref="5.92e-07">5.92e-07</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_22a08dcc-ca16-4c39-8c90-337394e3f768.png" type="reg"/>
+        <img src="plots/h1d_9b54db29-5aec-4be8-8665-6262aa7cf78b.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_pt" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="17">17</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="17">17</overflow>
+          <mean ref="1.46e+00">1.46e+00</mean>
+          <mean_unc ref="4.37e-03">4.37e-03</mean_unc>
+          <rms ref="1.84e+00">1.84e+00</rms>
+          <rms_unc ref="3.09e-03">3.09e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_ffb6ea51-7680-4d81-b0b8-d7a845c6fef6.png" type="reg"/>
+        <img src="plots/h1d_1d502aca-7fb0-4fa3-a8d7-e9a9d8f8ac74.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_chi2" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="715">715</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="715">715</overflow>
+          <mean ref="3.01e+01">3.01e+01</mean>
+          <mean_unc ref="5.30e-02">5.30e-02</mean_unc>
+          <rms ref="2.23e+01">2.23e+01</rms>
+          <rms_unc ref="3.75e-02">3.75e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_c046bd1e-8069-4119-9df6-188f19fea87f.png" type="reg"/>
+        <img src="plots/h1d_34300cc8-6cbc-4c14-a3c9-b76c20937cca.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_ndof" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.55e+01">2.55e+01</mean>
+          <mean_unc ref="1.57e-02">1.57e-02</mean_unc>
+          <rms ref="6.62e+00">6.62e+00</rms>
+          <rms_unc ref="1.11e-02">1.11e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_180209ea-a210-4742-adf0-a70b553592b4.png" type="reg"/>
+        <img src="plots/h1d_3f29a993-0a7a-4814-93a7-f41324185805.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_chi2OverNdof" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="2468">2468</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="2468">2468</overflow>
+          <mean ref="1.17e+00">1.17e+00</mean>
+          <mean_unc ref="1.98e-03">1.98e-03</mean_unc>
+          <rms ref="8.31e-01">8.31e-01</rms>
+          <rms_unc ref="1.40e-03">1.40e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_e816be79-4c28-4be0-9ffb-23acd1118ade.png" type="reg"/>
+        <img src="plots/h1d_22e90ec5-15f5-46d3-9546-cb57bbde652c.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_author" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="52">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="0.00e+00">0.00e+00</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_76da98e3-40a1-4b8c-9822-73ef19d62909.png" type="reg"/>
+        <img src="plots/h1d_f116f95f-7dcc-49ab-94be-73f80d3e644c.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_time" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="0.0">0.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="160">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="0.00e+00">0.00e+00</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_2074d7aa-35e6-45e2-8ff2-22ea0cd36d90.png" type="reg"/>
+        <img src="plots/h1d_40b7efef-8a2d-42d9-98f5-d911ff61ee3d.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_d0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-2.30e-03">-2.30e-03</mean>
+          <mean_unc ref="2.76e-03">2.76e-03</mean_unc>
+          <rms ref="2.10e-01">2.10e-01</rms>
+          <rms_unc ref="1.95e-03">1.95e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_3d6b5262-844d-4ac9-a1be-c211b7b4fd51.png" type="reg"/>
+        <img src="plots/h1d_55693c24-3229-428a-90d0-36e29dcb00f7.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_z0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-5.33e+00">-5.33e+00</mean>
+          <mean_unc ref="5.63e-01">5.63e-01</mean_unc>
+          <rms ref="4.29e+01">4.29e+01</rms>
+          <rms_unc ref="3.98e-01">3.98e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_450c7b3d-889e-4799-9379-38fec8886646.png" type="reg"/>
+        <img src="plots/h1d_feec98f4-fcbf-499d-b618-1aed7a8bd59d.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_z0sin" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="572">572</underflow>
+         <overflow ref="292">292</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="572">572</underflow>
+          <overflow ref="292">292</overflow>
+          <mean ref="-2.14e-02">-2.14e-02</mean>
+          <mean_unc ref="2.22e-01">2.22e-01</mean_unc>
+          <rms ref="1.56e+01">1.56e+01</rms>
+          <rms_unc ref="1.57e-01">1.57e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_9cfc33a8-54af-409e-a372-98c24e4e583d.png" type="reg"/>
+        <img src="plots/h1d_d1925e88-32f6-4df4-a815-cde0c7a2847b.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_phi" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-2.43e-02">-2.43e-02</mean>
+          <mean_unc ref="2.38e-02">2.38e-02</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="1.69e-02">1.69e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_3070f79b-c13d-44de-8e61-37ac17ff4efb.png" type="reg"/>
+        <img src="plots/h1d_cd385821-1403-42ae-875c-1af9c55ea1e2.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_theta" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.52e+00">1.52e+00</mean>
+          <mean_unc ref="1.35e-02">1.35e-02</mean_unc>
+          <rms ref="1.03e+00">1.03e+00</rms>
+          <rms_unc ref="9.58e-03">9.58e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_90a48041-881e-47f1-a004-9360a02f85df.png" type="reg"/>
+        <img src="plots/h1d_4ffef569-d3ce-4910-8c49-d3acee87e16d.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_eta" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="7.68e-02">7.68e-02</mean>
+          <mean_unc ref="2.35e-02">2.35e-02</mean_unc>
+          <rms ref="1.79e+00">1.79e+00</rms>
+          <rms_unc ref="1.66e-02">1.66e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_d2aecd44-437e-4b1a-b25a-15aec32a3678.png" type="reg"/>
+        <img src="plots/h1d_c0545d45-2a7b-44d1-a3b9-b7dae2fa3372.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_qoverp" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.36e-06">1.36e-06</mean>
+          <mean_unc ref="4.36e-06">4.36e-06</mean_unc>
+          <rms ref="3.32e-04">3.32e-04</rms>
+          <rms_unc ref="3.09e-06">3.09e-06</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_2bbc7b2e-d11a-4c2e-b866-75979211beda.png" type="reg"/>
+        <img src="plots/h1d_954c990a-e5b1-44fd-bc99-7545efcd2b86.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_pt" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="5">5</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="5">5</overflow>
+          <mean ref="4.42e+00">4.42e+00</mean>
+          <mean_unc ref="9.88e-02">9.88e-02</mean_unc>
+          <rms ref="7.52e+00">7.52e+00</rms>
+          <rms_unc ref="6.99e-02">6.99e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_2e467408-a924-4542-8a1b-9dafb27de7c4.png" type="reg"/>
+        <img src="plots/h1d_1ad96a2d-4059-44ed-ba7d-493a2d6c72d5.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_prodR" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="9.20e-01">9.20e-01</mean>
+          <mean_unc ref="4.80e-02">4.80e-02</mean_unc>
+          <rms ref="3.66e+00">3.66e+00</rms>
+          <rms_unc ref="3.39e-02">3.39e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_5db56db1-2ba3-4ba1-8c8e-d08c3323c8a5.png" type="reg"/>
+        <img src="plots/h1d_da475b54-e4dd-4ce5-b271-92b6a139d774.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_prodZ" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-5.52e+00">-5.52e+00</mean>
+          <mean_unc ref="5.70e-01">5.70e-01</mean_unc>
+          <rms ref="4.35e+01">4.35e+01</rms>
+          <rms_unc ref="4.03e-01">4.03e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_3d15353b-7005-4f56-abd7-b343d879fca0.png" type="reg"/>
+        <img src="plots/h1d_7b6b0393-88af-4dde-9de4-49cd3b070f54.png" type="dif"/>
+       </hist1D>
+       <hist1D name="truth_nSiHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="40">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="0.00e+00">0.00e+00</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_c2c80c71-2894-4f51-a569-2d519e27f9f1.png" type="reg"/>
+        <img src="plots/h1d_b04f0309-56e9-4b3b-8adf-c0c3ea169f00.png" type="dif"/>
+       </hist1D>
+       <hist2D name="truth_nSiHits_vs_eta" type="TH2F" plotopts="norm;box" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="5805.0">5805.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="7.68e-02">7.68e-02</mean>
+          <mean_unc ref="2.35e-02">2.35e-02</mean_unc>
+          <rms ref="1.79e+00">1.79e+00</rms>
+          <rms_unc ref="1.66e-02">1.66e-02</rms_unc>
+         </dim>
+         <dim name="y" bins="40">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="0.00e+00">0.00e+00</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h2r_e93fe10f-bc62-486f-b677-58a7b56fd008.png" type="reg"/>
+        <img src="plots/h2d_a4e79683-494e-46e2-927a-d38bca96ea04.png" type="dif"/>
+        <img src="plots/h2x_9e6b7405-dc29-4cdf-b153-e81ace47bcd6.png" type="prx"/>
+        <img src="plots/h2y_06ad3fac-8a58-4672-84ba-47f9a70e0c77.png" type="pry"/>
+       </hist2D>
+      </TDirectory>
+      <TDirectory name="HitsOnTracks" KSOK="43" status="OK">
+       <hist1D name="offl_nInnerMostPixelHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="20">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.37e-01">5.37e-01</mean>
+          <mean_unc ref="1.23e-03">1.23e-03</mean_unc>
+          <rms ref="5.20e-01">5.20e-01</rms>
+          <rms_unc ref="8.70e-04">8.70e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_3a933755-be55-40e7-9f28-dea4b9bdca4e.png" type="reg"/>
+        <img src="plots/h1d_8046f272-8a76-442d-9b59-a2917b7c5fc1.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nNextToInnerMostPixelHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="20">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.75e-01">3.75e-01</mean>
+          <mean_unc ref="1.40e-03">1.40e-03</mean_unc>
+          <rms ref="5.92e-01">5.92e-01</rms>
+          <rms_unc ref="9.92e-04">9.92e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_5e0218c7-39df-465f-b7a8-189f61c08fc5.png" type="reg"/>
+        <img src="plots/h1d_6ffeeb0a-35e2-4d0c-a7ff-e806b771fce2.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="3646">3646</overflow>
+         <dim name="x" bins="20">
+          <underflow ref="0">0</underflow>
+          <overflow ref="3646">3646</overflow>
+          <mean ref="1.06e+01">1.06e+01</mean>
+          <mean_unc ref="9.89e-03">9.89e-03</mean_unc>
+          <rms ref="4.13e+00">4.13e+00</rms>
+          <rms_unc ref="6.99e-03">6.99e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_13d99b55-a434-4a63-bcf1-42b4390f888e.png" type="reg"/>
+        <img src="plots/h1d_7edf73dc-6a86-497b-bc3f-a41ad5bcb93d.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="20">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.99e+00">3.99e+00</mean>
+          <mean_unc ref="9.85e-03">9.85e-03</mean_unc>
+          <rms ref="4.16e+00">4.16e+00</rms>
+          <rms_unc ref="6.97e-03">6.97e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_885b7cd9-5a1a-494e-aa24-71cc67b2e418.png" type="reg"/>
+        <img src="plots/h1d_2c424c3e-cbba-439e-97e0-af510cbda942.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelHoles" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="20">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="7.56e-02">7.56e-02</mean>
+          <mean_unc ref="6.26e-04">6.26e-04</mean_unc>
+          <rms ref="2.64e-01">2.64e-01</rms>
+          <rms_unc ref="4.43e-04">4.43e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_dfe90c80-2216-4657-8b55-c7668afdef3e.png" type="reg"/>
+        <img src="plots/h1d_0c0d8161-efbf-4aa5-ad93-6d0ea6c381f7.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTHoles" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="20">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="6.67e-02">6.67e-02</mean>
+          <mean_unc ref="5.91e-04">5.91e-04</mean_unc>
+          <rms ref="2.49e-01">2.49e-01</rms>
+          <rms_unc ref="4.18e-04">4.18e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_63f70f46-e9d2-4ce2-b958-3ad1014be5b8.png" type="reg"/>
+        <img src="plots/h1d_e437d830-08f2-42f1-9797-f5a4d71d5546.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nInnerMostPixelHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.37e-01">5.37e-01</mean>
+          <mean_unc ref="1.23e-03">1.23e-03</mean_unc>
+          <rms ref="5.20e-01">5.20e-01</rms>
+          <rms_unc ref="8.70e-04">8.70e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_92eae571-048d-4080-a059-b5cf329f5c6a.png" type="reg"/>
+        <img src="plots/p1d_5f76adf3-3f23-45c7-a630-fba086149f4a.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nNextToInnerMostPixelHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.75e-01">3.75e-01</mean>
+          <mean_unc ref="1.40e-03">1.40e-03</mean_unc>
+          <rms ref="5.92e-01">5.92e-01</rms>
+          <rms_unc ref="9.92e-04">9.92e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_e81f00ba-1c5f-430c-87d1-aa0e8a552f76.png" type="reg"/>
+        <img src="plots/p1d_9cfc6302-a67a-4cfe-9707-0ef674dce455.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="176442.0">176442.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-3.51e-03">-3.51e-03</mean>
+          <mean_unc ref="6.04e-03">6.04e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.27e-03">4.27e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.07e+01">1.07e+01</mean>
+          <mean_unc ref="1.01e-02">1.01e-02</mean_unc>
+          <rms ref="4.22e+00">4.22e+00</rms>
+          <rms_unc ref="7.11e-03">7.11e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_c2c3cd6b-e013-4dbc-8b85-4918d4c23417.png" type="reg"/>
+        <img src="plots/p1d_7e8ccb59-d2ef-4f0e-a8ef-059cb91fa0d3.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.99e+00">3.99e+00</mean>
+          <mean_unc ref="9.85e-03">9.85e-03</mean_unc>
+          <rms ref="4.16e+00">4.16e+00</rms>
+          <rms_unc ref="6.97e-03">6.97e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_4a5e79ff-d862-428e-bd88-cdb5ed014466.png" type="reg"/>
+        <img src="plots/p1d_2077aa7f-f253-4da6-911b-f72847d81882.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelHoles_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="7.56e-02">7.56e-02</mean>
+          <mean_unc ref="6.26e-04">6.26e-04</mean_unc>
+          <rms ref="2.64e-01">2.64e-01</rms>
+          <rms_unc ref="4.43e-04">4.43e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_a3472aa2-8852-4c93-8058-1cc121e7a684.png" type="reg"/>
+        <img src="plots/p1d_08b51bc3-a812-42fe-8fd1-87138a0083bb.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTHoles_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="6.67e-02">6.67e-02</mean>
+          <mean_unc ref="5.91e-04">5.91e-04</mean_unc>
+          <rms ref="2.49e-01">2.49e-01</rms>
+          <rms_unc ref="4.18e-04">4.18e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_300b839b-3efc-4984-b0b7-84bf17539a25.png" type="reg"/>
+        <img src="plots/p1d_13ecd72a-c4e1-4f81-836a-beccce57a80b.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nInnerMostPixelHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.37e-01">5.37e-01</mean>
+          <mean_unc ref="1.23e-03">1.23e-03</mean_unc>
+          <rms ref="5.20e-01">5.20e-01</rms>
+          <rms_unc ref="8.70e-04">8.70e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_572e2afd-a8e5-4564-8cfd-51dfc1522052.png" type="reg"/>
+        <img src="plots/p1d_588a1e53-7d66-4705-9768-7f7e803c7d10.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nNextToInnerMostPixelHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.75e-01">3.75e-01</mean>
+          <mean_unc ref="1.40e-03">1.40e-03</mean_unc>
+          <rms ref="5.92e-01">5.92e-01</rms>
+          <rms_unc ref="9.92e-04">9.92e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_afc92fdf-4078-4464-8e79-26913740cdbc.png" type="reg"/>
+        <img src="plots/p1d_410f373a-7de9-48ba-b6e8-beadade0e5ed.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="176442.0">176442.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.67e-03">-9.67e-03</mean>
+          <mean_unc ref="4.32e-03">4.32e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.06e-03">3.06e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.07e+01">1.07e+01</mean>
+          <mean_unc ref="1.01e-02">1.01e-02</mean_unc>
+          <rms ref="4.22e+00">4.22e+00</rms>
+          <rms_unc ref="7.11e-03">7.11e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_69232249-c3b8-4cdb-8843-f4be66c82b64.png" type="reg"/>
+        <img src="plots/p1d_bb0e4789-ffff-47e0-b3fd-d8b521bae226.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.99e+00">3.99e+00</mean>
+          <mean_unc ref="9.85e-03">9.85e-03</mean_unc>
+          <rms ref="4.16e+00">4.16e+00</rms>
+          <rms_unc ref="6.97e-03">6.97e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_9c60eee3-b341-40e9-91b8-511eabb808f0.png" type="reg"/>
+        <img src="plots/p1d_5eddc258-8e10-4a3d-9122-aa5d540578bd.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelHoles_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="7.56e-02">7.56e-02</mean>
+          <mean_unc ref="6.26e-04">6.26e-04</mean_unc>
+          <rms ref="2.64e-01">2.64e-01</rms>
+          <rms_unc ref="4.43e-04">4.43e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_9caf1e14-19ea-43ed-bd61-fa93f407095f.png" type="reg"/>
+        <img src="plots/p1d_159d0974-eeea-4dcf-8e4c-3481f0a68b81.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTHoles_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="6.67e-02">6.67e-02</mean>
+          <mean_unc ref="5.91e-04">5.91e-04</mean_unc>
+          <rms ref="2.49e-01">2.49e-01</rms>
+          <rms_unc ref="4.18e-04">4.18e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_f40e0cd6-e58d-4a9f-8bd5-13b05f0be6cd.png" type="reg"/>
+        <img src="plots/p1d_036ff308-24a7-4ca4-9031-d58f880035d3.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nInnerMostPixelSharedHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="20">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.64e-03">5.64e-03</mean>
+          <mean_unc ref="1.78e-04">1.78e-04</mean_unc>
+          <rms ref="7.51e-02">7.51e-02</rms>
+          <rms_unc ref="1.26e-04">1.26e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_b24d61d5-50f1-4497-ad09-7e9e2fcffa07.png" type="reg"/>
+        <img src="plots/h1d_b78c0d12-926e-4c32-a98c-0aeb7dbf4aa8.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelSharedHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="20">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.42e-02">2.42e-02</mean>
+          <mean_unc ref="4.38e-04">4.38e-04</mean_unc>
+          <rms ref="1.85e-01">1.85e-01</rms>
+          <rms_unc ref="3.09e-04">3.09e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_ed5b0fc5-ab33-4453-bf67-8382251d11a7.png" type="reg"/>
+        <img src="plots/h1d_a669fa3b-79a3-4937-9aab-856407427a3c.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTSharedHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="20">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.26e-02">1.26e-02</mean>
+          <mean_unc ref="3.19e-04">3.19e-04</mean_unc>
+          <rms ref="1.34e-01">1.34e-01</rms>
+          <rms_unc ref="2.25e-04">2.25e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_e649ea64-13b1-4b80-90c2-fb4ce1083ed7.png" type="reg"/>
+        <img src="plots/h1d_8a81132b-be65-4a04-bf63-d54032895e68.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nInnerMostPixelSharedHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.64e-03">5.64e-03</mean>
+          <mean_unc ref="1.78e-04">1.78e-04</mean_unc>
+          <rms ref="7.51e-02">7.51e-02</rms>
+          <rms_unc ref="1.26e-04">1.26e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_dc1e4988-61a7-407d-88f2-d61aae883d0b.png" type="reg"/>
+        <img src="plots/p1d_4975e373-2549-461d-85af-9c79138f586d.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelSharedHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.42e-02">2.42e-02</mean>
+          <mean_unc ref="4.38e-04">4.38e-04</mean_unc>
+          <rms ref="1.85e-01">1.85e-01</rms>
+          <rms_unc ref="3.09e-04">3.09e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_dde530d8-5a1e-4197-9b34-ab66b8f5a6b8.png" type="reg"/>
+        <img src="plots/p1d_7bb56855-7323-4804-a94f-457d9dcdc377.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTSharedHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.26e-02">1.26e-02</mean>
+          <mean_unc ref="3.19e-04">3.19e-04</mean_unc>
+          <rms ref="1.34e-01">1.34e-01</rms>
+          <rms_unc ref="2.25e-04">2.25e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_6cd5597d-0e6b-41d1-b69e-d1448ff7c1a2.png" type="reg"/>
+        <img src="plots/p1d_44dccfe2-c8ca-44c0-80cf-ec999cd411c7.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nInnerMostPixelSharedHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.64e-03">5.64e-03</mean>
+          <mean_unc ref="1.78e-04">1.78e-04</mean_unc>
+          <rms ref="7.51e-02">7.51e-02</rms>
+          <rms_unc ref="1.26e-04">1.26e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_abfd5a85-8639-4240-a35d-27b799717dbb.png" type="reg"/>
+        <img src="plots/p1d_57106779-ba4a-4b95-a77e-9069f3a5d8d1.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelSharedHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.42e-02">2.42e-02</mean>
+          <mean_unc ref="4.38e-04">4.38e-04</mean_unc>
+          <rms ref="1.85e-01">1.85e-01</rms>
+          <rms_unc ref="3.09e-04">3.09e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_ab2fa359-910c-4cb0-8737-ca2ab6b7b3ad.png" type="reg"/>
+        <img src="plots/p1d_e6d9bf02-134e-4ccf-ae0a-cb18aecf7b5b.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTSharedHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="80">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.26e-02">1.26e-02</mean>
+          <mean_unc ref="3.19e-04">3.19e-04</mean_unc>
+          <rms ref="1.34e-01">1.34e-01</rms>
+          <rms_unc ref="2.25e-04">2.25e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_25148e46-35f8-4806-93db-f454c983a39b.png" type="reg"/>
+        <img src="plots/p1d_3aadc554-dabb-479c-904c-dee2cb363bbf.png" type="dif"/>
+       </hist1D>
+       <hist2D name="offl_nInnerMostPixelHits_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="256">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="160">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p2r_fd5f2c2b-3525-425c-bcdc-9e9815ffe32c.png" type="reg"/>
+        <img src="plots/p2d_7e01e811-e3af-4871-b02c-80d2a9f574fb.png" type="dif"/>
+        <img src="plots/p2x_8ab7a3a1-338a-41be-bb69-2d886a550b48.png" type="prx"/>
+        <img src="plots/p2y_1295ff51-174f-482b-8d0a-86c34e0e5508.png" type="pry"/>
+       </hist2D>
+       <hist2D name="offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="256">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="160">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p2r_e478bb8b-5169-47d9-9e5b-9b663bf32538.png" type="reg"/>
+        <img src="plots/p2d_378d75ac-7fad-4da6-9b71-fc247bd47e68.png" type="dif"/>
+        <img src="plots/p2x_67dc6573-50ce-456e-a5f9-e5ed6be3408e.png" type="prx"/>
+        <img src="plots/p2y_69e08152-4c35-44c2-b60c-3d24c4d8e4a6.png" type="pry"/>
+       </hist2D>
+       <hist2D name="offl_nPixelHits_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="256">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="160">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p2r_9e37293d-529b-43f8-b71b-c7f3d90e3a1d.png" type="reg"/>
+        <img src="plots/p2d_7f467ec0-ab60-4f77-8e4a-919fc77ea81e.png" type="dif"/>
+        <img src="plots/p2x_4db898d6-c97a-4b86-9ce9-6721ad955ca0.png" type="prx"/>
+        <img src="plots/p2y_d03b0c0b-2228-4b6d-8878-14bdd5eed33f.png" type="pry"/>
+       </hist2D>
+       <hist2D name="offl_nPixelHoles_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="256">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="160">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p2r_ce914e8b-c999-48b3-aa81-7cfd1e0b4078.png" type="reg"/>
+        <img src="plots/p2d_2faa6eb9-4f49-4207-a8f4-eeb1709415bd.png" type="dif"/>
+        <img src="plots/p2x_e3b2da15-1a11-4312-bdbb-cbb601c4878a.png" type="prx"/>
+        <img src="plots/p2y_d5682be8-1b72-4318-898e-ee0b90aa0f1b.png" type="pry"/>
+       </hist2D>
+       <hist2D name="offl_nSCTHits_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="256">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="160">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p2r_2f3eb383-069a-473a-af31-9c0441d2bbbe.png" type="reg"/>
+        <img src="plots/p2d_f9dab4db-b9be-4c7f-b9a2-3fe54290f31b.png" type="dif"/>
+        <img src="plots/p2x_d712a5be-2d9a-47a1-ae39-6b94e6bfb9c1.png" type="prx"/>
+        <img src="plots/p2y_89ae399f-0b97-4a33-b41c-4157b52276e2.png" type="pry"/>
+       </hist2D>
+       <hist2D name="offl_nSCTHoles_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="256">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.04e-03">-4.04e-03</mean>
+          <mean_unc ref="6.02e-03">6.02e-03</mean_unc>
+          <rms ref="2.54e+00">2.54e+00</rms>
+          <rms_unc ref="4.26e-03">4.26e-03</rms_unc>
+         </dim>
+         <dim name="y" bins="160">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-9.19e-03">-9.19e-03</mean>
+          <mean_unc ref="4.30e-03">4.30e-03</mean_unc>
+          <rms ref="1.82e+00">1.82e+00</rms>
+          <rms_unc ref="3.04e-03">3.04e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p2r_701f9a95-f818-45f4-9d3d-05d3c30ba669.png" type="reg"/>
+        <img src="plots/p2d_6dbd9494-cff7-4ed8-a65e-2286ba0c24bd.png" type="dif"/>
+        <img src="plots/p2x_997d2bb5-0206-4cb6-a81d-442cb4b57a33.png" type="prx"/>
+        <img src="plots/p2y_74b95601-25ae-4978-9a0e-0cfc1c7274bc.png" type="pry"/>
+       </hist2D>
+       <hist1D name="offl_pixeldEdx" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="25">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="0.00e+00">0.00e+00</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_25845ccd-2297-4160-a65c-505d851c2369.png" type="reg"/>
+        <img src="plots/h1d_693c2460-2507-4d25-9b42-2c464096f4ab.png" type="dif"/>
+       </hist1D>
+       <!-- <hist1D name="offl_nInnerMostPixelOutliers" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nInnerMostPixelSplitHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nExpectedInnerMostPixelHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nExpectedNextToInnerMostPixelHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelOutliers" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelContribLayers" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelSplitHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelGangedHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelGangedHitsFlaggedFakes" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTOutliers" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTDoubleHoles" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelDeadSensors" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTDeadSensors" type="TH1D" plotopts="norm;ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nInnerMostPixelOutliers_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nInnerMostPixelSplitHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nExpectedInnerMostPixelHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nExpectedNextToInnerMostPixelHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelOutliers_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelContribLayers_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelSplitHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelGangedHits_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelGangedHitsFlaggedFakes_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTOutliers_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTDoubleHoles_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelDeadSensors_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTDeadSensors_vs_offl_eta" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nInnerMostPixelOutliers_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nInnerMostPixelSplitHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nExpectedInnerMostPixelHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nExpectedNextToInnerMostPixelHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelOutliers_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelContribLayers_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelSplitHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelGangedHits_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelGangedHitsFlaggedFakes_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTOutliers_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTDoubleHoles_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelDeadSensors_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTDeadSensors_vs_offl_phi" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist2D name="offl_nExpectedInnerMostPixelHits_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" /> -->
+       <!-- <hist2D name="offl_nExpectedNextToInnerMostPixelHits_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" /> -->
+       <!-- <hist2D name="offl_nPixelDeadSensors_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" /> -->
+       <!-- <hist2D name="offl_nSCTDeadSensors_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" /> -->
+       <!-- <hist2D name="offl_nSCTDoubleHoles_vs_offl_eta_vs_phi" type="TProfile2D" plotopts="box" tests="KSnorm" /> -->
+       <hist1D name="offl_nInnerMostPixelHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="260">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.00e+02">2.00e+02</mean>
+          <mean_unc ref="1.42e-02">1.42e-02</mean_unc>
+          <rms ref="6.00e+00">6.00e+00</rms>
+          <rms_unc ref="1.00e-02">1.00e-02</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.37e-01">5.37e-01</mean>
+          <mean_unc ref="1.23e-03">1.23e-03</mean_unc>
+          <rms ref="5.20e-01">5.20e-01</rms>
+          <rms_unc ref="8.70e-04">8.70e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_2595108a-df49-4d13-976f-905ec581bbc7.png" type="reg"/>
+        <img src="plots/p1d_308cff38-5a31-4cc0-8a8a-2018a96633f9.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nNextToInnerMostPixelHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="260">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.00e+02">2.00e+02</mean>
+          <mean_unc ref="1.42e-02">1.42e-02</mean_unc>
+          <rms ref="6.00e+00">6.00e+00</rms>
+          <rms_unc ref="1.00e-02">1.00e-02</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.75e-01">3.75e-01</mean>
+          <mean_unc ref="1.40e-03">1.40e-03</mean_unc>
+          <rms ref="5.92e-01">5.92e-01</rms>
+          <rms_unc ref="9.92e-04">9.92e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_5b3ad79c-87fd-43ad-8283-17d3021b72d8.png" type="reg"/>
+        <img src="plots/p1d_21ef5f05-f36a-40f2-9f22-af14033d5b36.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="176442.0">176442.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="260">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.00e+02">2.00e+02</mean>
+          <mean_unc ref="1.43e-02">1.43e-02</mean_unc>
+          <rms ref="6.00e+00">6.00e+00</rms>
+          <rms_unc ref="1.01e-02">1.01e-02</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.07e+01">1.07e+01</mean>
+          <mean_unc ref="1.01e-02">1.01e-02</mean_unc>
+          <rms ref="4.22e+00">4.22e+00</rms>
+          <rms_unc ref="7.11e-03">7.11e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_f5543bc7-3283-47e4-94a6-083c091b6e45.png" type="reg"/>
+        <img src="plots/p1d_cb82554a-4f0f-4594-9e6a-ab69e6c31503.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="260">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.00e+02">2.00e+02</mean>
+          <mean_unc ref="1.42e-02">1.42e-02</mean_unc>
+          <rms ref="6.00e+00">6.00e+00</rms>
+          <rms_unc ref="1.00e-02">1.00e-02</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.99e+00">3.99e+00</mean>
+          <mean_unc ref="9.85e-03">9.85e-03</mean_unc>
+          <rms ref="4.16e+00">4.16e+00</rms>
+          <rms_unc ref="6.97e-03">6.97e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_47f67abb-133b-4d68-bf04-e36e50f7add5.png" type="reg"/>
+        <img src="plots/p1d_0f899a22-1bcf-4926-9bfd-0b7e99a1fa10.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelHoles_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="260">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.00e+02">2.00e+02</mean>
+          <mean_unc ref="1.42e-02">1.42e-02</mean_unc>
+          <rms ref="6.00e+00">6.00e+00</rms>
+          <rms_unc ref="1.00e-02">1.00e-02</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="7.56e-02">7.56e-02</mean>
+          <mean_unc ref="6.26e-04">6.26e-04</mean_unc>
+          <rms ref="2.64e-01">2.64e-01</rms>
+          <rms_unc ref="4.43e-04">4.43e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_7ef307e5-9053-462c-9978-94bcc96a7b65.png" type="reg"/>
+        <img src="plots/p1d_0dd4b6d2-ae1f-4c57-a1a6-c5f5233504a8.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTHoles_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="260">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.00e+02">2.00e+02</mean>
+          <mean_unc ref="1.42e-02">1.42e-02</mean_unc>
+          <rms ref="6.00e+00">6.00e+00</rms>
+          <rms_unc ref="1.00e-02">1.00e-02</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="6.67e-02">6.67e-02</mean>
+          <mean_unc ref="5.91e-04">5.91e-04</mean_unc>
+          <rms ref="2.49e-01">2.49e-01</rms>
+          <rms_unc ref="4.18e-04">4.18e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_7c05a829-8e7f-4924-af7d-648848d0184e.png" type="reg"/>
+        <img src="plots/p1d_ca9f4126-ca1f-48f4-8351-246b7192a508.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nInnerMostPixelSharedHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="260">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.00e+02">2.00e+02</mean>
+          <mean_unc ref="1.42e-02">1.42e-02</mean_unc>
+          <rms ref="6.00e+00">6.00e+00</rms>
+          <rms_unc ref="1.00e-02">1.00e-02</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.64e-03">5.64e-03</mean>
+          <mean_unc ref="1.78e-04">1.78e-04</mean_unc>
+          <rms ref="7.51e-02">7.51e-02</rms>
+          <rms_unc ref="1.26e-04">1.26e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_70d6c73b-8469-443c-82e3-43fdc6a8f11a.png" type="reg"/>
+        <img src="plots/p1d_2f8d58fc-92db-4e07-8814-9b2d8dca80f4.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nPixelSharedHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="260">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.00e+02">2.00e+02</mean>
+          <mean_unc ref="1.42e-02">1.42e-02</mean_unc>
+          <rms ref="6.00e+00">6.00e+00</rms>
+          <rms_unc ref="1.00e-02">1.00e-02</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.42e-02">2.42e-02</mean>
+          <mean_unc ref="4.38e-04">4.38e-04</mean_unc>
+          <rms ref="1.85e-01">1.85e-01</rms>
+          <rms_unc ref="3.09e-04">3.09e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_2b5de0bf-f5c9-48aa-95c9-d0e0baba7670.png" type="reg"/>
+        <img src="plots/p1d_76b1ec63-0374-44e4-86e7-76679984e1a4.png" type="dif"/>
+       </hist1D>
+       <hist1D name="offl_nSCTSharedHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="178220.0">178220.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="260">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.00e+02">2.00e+02</mean>
+          <mean_unc ref="1.42e-02">1.42e-02</mean_unc>
+          <rms ref="6.00e+00">6.00e+00</rms>
+          <rms_unc ref="1.00e-02">1.00e-02</rms_unc>
+         </dim>
+         <dim name="y" bins="1">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.26e-02">1.26e-02</mean>
+          <mean_unc ref="3.19e-04">3.19e-04</mean_unc>
+          <rms ref="1.34e-01">1.34e-01</rms>
+          <rms_unc ref="2.25e-04">2.25e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/p1r_3ac3cb56-0dca-48e4-83a2-96a1e299b0ed.png" type="reg"/>
+        <img src="plots/p1d_1532caf0-c5a7-4a41-93cb-8e905cf589d0.png" type="dif"/>
+       </hist1D>
+       <!-- <hist1D name="offl_nInnerMostPixelOutliers_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nInnerMostPixelSplitHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nExpectedInnerMostPixelHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nExpectedNextToInnerMostPixelHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelOutliers_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelContribLayers_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelSplitHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelGangedHits_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelGangedHitsFlaggedFakes_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTOutliers_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTDoubleHoles_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nPixelDeadSensors_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+       <!-- <hist1D name="offl_nSCTDeadSensors_vs_actualMu" type="TProfile" plotopts="ratio" tests="KSnorm" /> -->
+      </TDirectory>
+      <TDirectory name="Multiplicities" KSOK="4" status="OK">
+       <hist1D name="num_offl_all" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="500">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.78e+03">1.78e+03</mean>
+          <mean_unc ref="2.09e+01">2.09e+01</mean_unc>
+          <rms ref="2.09e+02">2.09e+02</rms>
+          <rms_unc ref="1.47e+01">1.47e+01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_a0564c70-47f1-4a62-9732-e91662e1bfdd.png" type="reg"/>
+        <img src="plots/h1d_0cc93387-7aa5-4138-b577-be371f4e0ede.png" type="dif"/>
+       </hist1D>
+       <hist1D name="num_offl_selected" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="500">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.78e+03">1.78e+03</mean>
+          <mean_unc ref="2.09e+01">2.09e+01</mean_unc>
+          <rms ref="2.09e+02">2.09e+02</rms>
+          <rms_unc ref="1.47e+01">1.47e+01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_85996582-7b71-4891-b1ce-fded2695ab26.png" type="reg"/>
+        <img src="plots/h1d_7a372c3f-db09-43d2-b018-0f5e2cbbbcef.png" type="dif"/>
+       </hist1D>
+       <hist1D name="num_truth_all" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="500">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.57e+03">1.57e+03</mean>
+          <mean_unc ref="6.15e+01">6.15e+01</mean_unc>
+          <rms ref="6.15e+02">6.15e+02</rms>
+          <rms_unc ref="4.35e+01">4.35e+01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_9793601b-7c99-4a99-a6d6-fb53e38bbca6.png" type="reg"/>
+        <img src="plots/h1d_d8c15c6a-52eb-4de0-93ae-fa1ca9d5b344.png" type="dif"/>
+       </hist1D>
+       <hist1D name="num_truth_selected" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="500">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.80e+01">5.80e+01</mean>
+          <mean_unc ref="1.76e+00">1.76e+00</mean_unc>
+          <rms ref="1.76e+01">1.76e+01</rms>
+          <rms_unc ref="1.25e+00">1.25e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_a9003bf0-e59b-49d3-bc03-451e474cd290.png" type="reg"/>
+        <img src="plots/h1d_8cb992fd-5ce8-4509-9c1f-a998b49b17d8.png" type="dif"/>
+       </hist1D>
+      </TDirectory>
+      <TDirectory name="Resolutions" KSOK="77" status="OK">
+       <hist1D name="pull_d0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="32">32</underflow>
+         <overflow ref="31">31</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="32">32</underflow>
+          <overflow ref="31">31</overflow>
+          <mean ref="-2.45e-03">-2.45e-03</mean>
+          <mean_unc ref="2.15e-02">2.15e-02</mean_unc>
+          <rms ref="1.49e+00">1.49e+00</rms>
+          <rms_unc ref="1.52e-02">1.52e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_cabfdc60-79ac-4256-8135-3c0cf09e5b09.png" type="reg"/>
+        <img src="plots/h1d_ab62e06a-5290-4ac6-a50c-6f5cc69e324e.png" type="dif"/>
+       </hist1D>
+       <hist1D name="res_d0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="3">3</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="3">3</overflow>
+          <mean ref="-6.39e-04">-6.39e-04</mean>
+          <mean_unc ref="2.36e-03">2.36e-03</mean_unc>
+          <rms ref="1.65e-01">1.65e-01</rms>
+          <rms_unc ref="1.67e-03">1.67e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_a9ddb307-0692-4dd9-907e-d7ca117f7091.png" type="reg"/>
+        <img src="plots/h1d_db451681-996e-470b-ad1c-0eff26a922cd.png" type="dif"/>
+       </hist1D>
+       <hist1D name="sigma_offl_d0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.44e-02">5.44e-02</mean>
+          <mean_unc ref="6.10e-04">6.10e-04</mean_unc>
+          <rms ref="4.27e-02">4.27e-02</rms>
+          <rms_unc ref="4.31e-04">4.31e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_721c6078-3926-434c-9cb6-af32201c5836.png" type="reg"/>
+        <img src="plots/h1d_31eb7aef-509a-478f-81f7-00b5bc0a839a.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_d0_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-1.95e-03">-1.95e-03</mean>
+          <mean_unc ref="5.08e-02">5.08e-02</mean_unc>
+          <rms ref="2.81e+00">2.81e+00</rms>
+          <rms_unc ref="3.59e-02">3.59e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_88fb0278-43f3-4e7c-b693-f2cd7b0241ff.png" type="reg"/>
+        <img src="plots/h1d_3c68c253-6683-401e-b0bb-6b185fe8e83d.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_d0_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-4.34e+00">-4.34e+00</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_bf3c1e86-1088-439f-bc27-415601b8f89c.png" type="reg"/>
+        <img src="plots/h1d_f71d944e-682e-4fd4-8158-690f479722c5.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_d0_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.13e+01">1.13e+01</mean>
+          <mean_unc ref="2.88e-01">2.88e-01</mean_unc>
+          <rms ref="1.97e+01">1.97e+01</rms>
+          <rms_unc ref="2.04e-01">2.04e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_c6b34a83-b638-41f1-aba5-1a54aa8b8ed2.png" type="reg"/>
+        <img src="plots/h1d_0e4d5287-30a1-49b9-9364-96724ecc24f7.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_d0_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.79e+01">3.79e+01</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_2046b23d-be3f-48db-81df-e93cb68ffb5a.png" type="reg"/>
+        <img src="plots/h1d_b87fe4e7-a38c-4a9e-a5aa-e4f5ce36958c.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_d0_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.07e-01">1.07e-01</mean>
+          <mean_unc ref="4.99e-02">4.99e-02</mean_unc>
+          <rms ref="2.35e+00">2.35e+00</rms>
+          <rms_unc ref="3.53e-02">3.53e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_2ed220f1-1e25-4ade-85af-8d7cd250dc7c.png" type="reg"/>
+        <img src="plots/h1d_56540ef8-39f6-47dc-8d35-f4cf7006290a.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_d0_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="9.51e-01">9.51e-01</mean>
+          <mean_unc ref="2.72e+00">2.72e+00</mean_unc>
+          <rms ref="1.62e+00">1.62e+00</rms>
+          <rms_unc ref="1.92e+00">1.92e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_12da1892-84f0-4082-acf5-37955fa2ad36.png" type="reg"/>
+        <img src="plots/h1d_35ebe6d6-2e3e-4e7b-849e-99624b1761b2.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_d0_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.87e+01">2.87e+01</mean>
+          <mean_unc ref="1.09e+00">1.09e+00</mean_unc>
+          <rms ref="3.09e+01">3.09e+01</rms>
+          <rms_unc ref="7.74e-01">7.74e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_02061f08-0d8e-4c1d-9220-78eae01809e2.png" type="reg"/>
+        <img src="plots/h1d_96edef89-08fb-4069-b577-4c423e4f144f.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_d0_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="8.79e+01">8.79e+01</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_82e0ae6b-e7ab-4bb0-9905-9f3285665136.png" type="reg"/>
+        <img src="plots/h1d_a5fc70d2-35ed-4565-af64-d6fcfa8820a9.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pull_z0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="40">40</underflow>
+         <overflow ref="33">33</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="40">40</underflow>
+          <overflow ref="33">33</overflow>
+          <mean ref="-6.58e-03">-6.58e-03</mean>
+          <mean_unc ref="1.90e-02">1.90e-02</mean_unc>
+          <rms ref="1.32e+00">1.32e+00</rms>
+          <rms_unc ref="1.34e-02">1.34e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_d805dfc0-613a-4d13-a851-a6755c370bc8.png" type="reg"/>
+        <img src="plots/h1d_642ad131-2e90-44df-a7bb-80cb4d4524a7.png" type="dif"/>
+       </hist1D>
+       <hist1D name="res_z0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="41">41</underflow>
+         <overflow ref="39">39</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="41">41</underflow>
+          <overflow ref="39">39</overflow>
+          <mean ref="1.33e-04">1.33e-04</mean>
+          <mean_unc ref="8.37e-03">8.37e-03</mean_unc>
+          <rms ref="5.82e-01">5.82e-01</rms>
+          <rms_unc ref="5.92e-03">5.92e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_055cd164-d77b-4272-b53a-107361d715fb.png" type="reg"/>
+        <img src="plots/h1d_e50a3291-dbd4-4123-8df7-dc2423a7b37c.png" type="dif"/>
+       </hist1D>
+       <hist1D name="sigma_offl_z0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="18">18</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="18">18</overflow>
+          <mean ref="3.08e-01">3.08e-01</mean>
+          <mean_unc ref="7.88e-03">7.88e-03</mean_unc>
+          <rms ref="5.51e-01">5.51e-01</rms>
+          <rms_unc ref="5.57e-03">5.57e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_a419709e-3ebb-4454-aec1-2476d33e8821.png" type="reg"/>
+        <img src="plots/h1d_3ea72534-7b9d-4861-b769-baa9bf1cf71f.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_z0_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.27e-01">2.27e-01</mean>
+          <mean_unc ref="1.78e-01">1.78e-01</mean_unc>
+          <rms ref="3.34e+00">3.34e+00</rms>
+          <rms_unc ref="1.26e-01">1.26e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_bc67e3af-2aa6-43ff-95e9-0f33fc0dc4d6.png" type="reg"/>
+        <img src="plots/h1d_82460b4d-5385-48ff-af13-00d5bf6b4679.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_z0_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.35e-02">5.35e-02</mean>
+          <mean_unc ref="7.43e+00">7.43e+00</mean_unc>
+          <rms ref="4.00e+00">4.00e+00</rms>
+          <rms_unc ref="5.26e+00">5.26e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_fa4a69da-dfb8-48b0-989f-ba5b1387962e.png" type="reg"/>
+        <img src="plots/h1d_8cb47c4f-7d60-40b6-bbe9-2c0f183030b9.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_z0_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.58e+01">1.58e+01</mean>
+          <mean_unc ref="6.49e-01">6.49e-01</mean_unc>
+          <rms ref="2.67e+01">2.67e+01</rms>
+          <rms_unc ref="4.59e-01">4.59e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_682a0b39-0bdf-4e5a-87e7-2572db46b32a.png" type="reg"/>
+        <img src="plots/h1d_a0eb3f3d-17a8-443b-a14b-ec4dccbf464f.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_z0_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.38e+02">1.38e+02</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_caf1774e-f237-4138-bb7b-84cb0e59437b.png" type="reg"/>
+        <img src="plots/h1d_616bc352-d0ef-4669-ab76-737dd4edffc7.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_z0_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.18e-01">1.18e-01</mean>
+          <mean_unc ref="6.65e-02">6.65e-02</mean_unc>
+          <rms ref="2.37e+00">2.37e+00</rms>
+          <rms_unc ref="4.70e-02">4.70e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_bcba30a8-d626-496c-8ffa-17f3131159dc.png" type="reg"/>
+        <img src="plots/h1d_95e53fae-2a4b-443c-9569-5bc79a0fb3ab.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_z0_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.44e+00">1.44e+00</mean>
+          <mean_unc ref="5.10e+00">5.10e+00</mean_unc>
+          <rms ref="2.83e+00">2.83e+00</rms>
+          <rms_unc ref="3.61e+00">3.61e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_a15d86cc-b306-4d66-a5cc-f3c133034ce9.png" type="reg"/>
+        <img src="plots/h1d_c5366671-1dd4-4f14-a116-729d74623649.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_z0_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.80e+01">2.80e+01</mean>
+          <mean_unc ref="1.11e+00">1.11e+00</mean_unc>
+          <rms ref="3.20e+01">3.20e+01</rms>
+          <rms_unc ref="7.86e-01">7.86e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_e060404b-7902-4e69-8d1e-f0bd319233c0.png" type="reg"/>
+        <img src="plots/h1d_8bd9ef90-667e-4c60-95a5-d937f8c17c60.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_z0_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.08e+02">1.08e+02</mean>
+          <mean_unc ref="1.32e+02">1.32e+02</mean_unc>
+          <rms ref="5.49e+01">5.49e+01</rms>
+          <rms_unc ref="9.31e+01">9.31e+01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_d0ce58f0-444a-49b6-a839-7d4da0089dd9.png" type="reg"/>
+        <img src="plots/h1d_83bd1f89-8902-49d8-943f-9039407d3a1b.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pull_qoverp" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-2.87e-03">-2.87e-03</mean>
+          <mean_unc ref="1.15e-03">1.15e-03</mean_unc>
+          <rms ref="8.07e-02">8.07e-02</rms>
+          <rms_unc ref="8.15e-04">8.15e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_d6ce7933-3398-403e-898f-941a5e573dc2.png" type="reg"/>
+        <img src="plots/h1d_431f9a10-b136-4e36-a06a-5b2c5b740ac4.png" type="dif"/>
+       </hist1D>
+       <hist1D name="res_qoverp" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-5.93e-04">-5.93e-04</mean>
+          <mean_unc ref="1.73e-04">1.73e-04</mean_unc>
+          <rms ref="1.21e-02">1.21e-02</rms>
+          <rms_unc ref="1.22e-04">1.22e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_c018e7d8-cc85-47aa-bba2-f0bdbb3648ed.png" type="reg"/>
+        <img src="plots/h1d_c141719a-f8e2-46e3-8935-96ad96d109c8.png" type="dif"/>
+       </hist1D>
+       <hist1D name="sigma_offl_qoverp" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="16">16</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="16">16</overflow>
+          <mean ref="1.49e-01">1.49e-01</mean>
+          <mean_unc ref="1.27e-03">1.27e-03</mean_unc>
+          <rms ref="8.89e-02">8.89e-02</rms>
+          <rms_unc ref="8.99e-04">8.99e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_25f69ad5-e3e2-4170-904f-a0d997794d6f.png" type="reg"/>
+        <img src="plots/h1d_c17c8b9d-2643-4986-bc42-30ccaef68ae2.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_qoverp_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.92e-02">3.92e-02</mean>
+          <mean_unc ref="3.12e-02">3.12e-02</mean_unc>
+          <rms ref="2.40e+00">2.40e+00</rms>
+          <rms_unc ref="2.21e-02">2.21e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_fe3b29a3-e9c3-483f-974e-9736c629d9a8.png" type="reg"/>
+        <img src="plots/h1d_3eb20105-ae2e-452f-85ca-fb08079bf78c.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_qoverp_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.74e+00">1.74e+00</mean>
+          <mean_unc ref="9.01e-01">9.01e-01</mean_unc>
+          <rms ref="2.08e+00">2.08e+00</rms>
+          <rms_unc ref="6.37e-01">6.37e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_4fa3f97a-18e3-418b-a9fa-c880567c8f1b.png" type="reg"/>
+        <img src="plots/h1d_7dbda348-f4dc-4e1c-81e1-5634cf3a03f1.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_qoverp_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.65e+01">1.65e+01</mean>
+          <mean_unc ref="4.86e-01">4.86e-01</mean_unc>
+          <rms ref="2.57e+01">2.57e+01</rms>
+          <rms_unc ref="3.44e-01">3.44e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_f6bcad4b-5770-449c-aad6-ddfbf2d4a1be.png" type="reg"/>
+        <img src="plots/h1d_f7af0da7-9832-4103-a870-738d6838806d.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_qoverp_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="9.84e+01">9.84e+01</mean>
+          <mean_unc ref="3.30e+01">3.30e+01</mean_unc>
+          <rms ref="6.99e+01">6.99e+01</rms>
+          <rms_unc ref="2.33e+01">2.33e+01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_3091aefb-441f-42cc-8514-97f752baaae8.png" type="reg"/>
+        <img src="plots/h1d_a45676a2-40cf-42e1-94e3-173868b67303.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_qoverp_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-5.02e-02">-5.02e-02</mean>
+          <mean_unc ref="2.76e-02">2.76e-02</mean_unc>
+          <rms ref="2.30e+00">2.30e+00</rms>
+          <rms_unc ref="1.95e-02">1.95e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_cf0eff9c-0d21-4cfb-92fc-0e5277158c42.png" type="reg"/>
+        <img src="plots/h1d_6684a264-8599-4c62-bdd9-e1d7bf326a2a.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_qoverp_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.33e+01">1.33e+01</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_634d51c3-6cf9-46a9-8201-0df219e375b8.png" type="reg"/>
+        <img src="plots/h1d_7f26fd5d-4ec1-4d7c-8fb7-20654379047f.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_qoverp_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.21e+01">3.21e+01</mean>
+          <mean_unc ref="1.29e+00">1.29e+00</mean_unc>
+          <rms ref="3.03e+01">3.03e+01</rms>
+          <rms_unc ref="9.09e-01">9.09e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_754d2024-ef1a-41c5-8341-ab6f700520ac.png" type="reg"/>
+        <img src="plots/h1d_87acd842-dce4-4e93-94fd-900ac76948c7.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_qoverp_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="9.28e+01">9.28e+01</mean>
+          <mean_unc ref="2.97e+01">2.97e+01</mean_unc>
+          <rms ref="5.24e+01">5.24e+01</rms>
+          <rms_unc ref="2.10e+01">2.10e+01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_eff7bd61-bca2-45c2-88d9-27ebe1908bde.png" type="reg"/>
+        <img src="plots/h1d_9eede99b-f912-4f0f-8bf1-224f5da5247a.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pull_ptqopt" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-3.08e-03">-3.08e-03</mean>
+          <mean_unc ref="1.16e-03">1.16e-03</mean_unc>
+          <rms ref="8.13e-02">8.13e-02</rms>
+          <rms_unc ref="8.21e-04">8.21e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_c925306e-82f9-48db-9a59-c2b37be2c081.png" type="reg"/>
+        <img src="plots/h1d_2d557fdc-d78e-4221-aa6c-7a96c485d4bb.png" type="dif"/>
+       </hist1D>
+       <hist1D name="res_ptqopt" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="18">18</underflow>
+         <overflow ref="33">33</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="18">18</underflow>
+          <overflow ref="33">33</overflow>
+          <mean ref="1.33e-03">1.33e-03</mean>
+          <mean_unc ref="1.17e-03">1.17e-03</mean_unc>
+          <rms ref="8.14e-02">8.14e-02</rms>
+          <rms_unc ref="8.26e-04">8.26e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_8b3c3c78-ac2d-45b4-bcdd-8b73cfeb0fc1.png" type="reg"/>
+        <img src="plots/h1d_d033429a-6624-4678-8c39-21442627340e.png" type="dif"/>
+       </hist1D>
+       <hist1D name="sigma_offl_ptqopt" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="2677">2677</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="2677">2677</overflow>
+          <mean ref="3.45e-01">3.45e-01</mean>
+          <mean_unc ref="1.09e-03">1.09e-03</mean_unc>
+          <rms ref="5.15e-02">5.15e-02</rms>
+          <rms_unc ref="7.71e-04">7.71e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_883f7cd5-927f-47e6-af14-5ece1831dc24.png" type="reg"/>
+        <img src="plots/h1d_62671317-4912-4f14-b4f0-bbffe2c7ea73.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_ptqopt_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.35e-01">1.35e-01</mean>
+          <mean_unc ref="1.93e-01">1.93e-01</mean_unc>
+          <rms ref="3.12e+00">3.12e+00</rms>
+          <rms_unc ref="1.36e-01">1.36e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_c067b607-be13-4852-b8d4-abcf08acf305.png" type="reg"/>
+        <img src="plots/h1d_36222693-96b8-429b-a11b-0d14288f9f9d.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_ptqopt_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.48e+01">1.48e+01</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_cff2acde-8b1c-45b9-a110-093d835a2def.png" type="reg"/>
+        <img src="plots/h1d_690dae70-585d-4b68-987b-595caea9a491.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_ptqopt_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="4.92e+01">4.92e+01</mean>
+          <mean_unc ref="2.35e+00">2.35e+00</mean_unc>
+          <rms ref="3.43e+01">3.43e+01</rms>
+          <rms_unc ref="1.66e+00">1.66e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_a1302769-58d4-49f9-9fbc-61e98c1e21d7.png" type="reg"/>
+        <img src="plots/h1d_e9db9459-0a2d-438d-b6d3-9b6b661623da.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_ptqopt_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="7.42e+01">7.42e+01</mean>
+          <mean_unc ref="9.64e+00">9.64e+00</mean_unc>
+          <rms ref="2.91e+01">2.91e+01</rms>
+          <rms_unc ref="6.82e+00">6.82e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_eb9536aa-5aaa-4c13-a679-ab2a4f7b4bad.png" type="reg"/>
+        <img src="plots/h1d_090d5803-4b98-4751-993e-920125522c8f.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_ptqopt_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-5.11e-02">-5.11e-02</mean>
+          <mean_unc ref="2.76e-02">2.76e-02</mean_unc>
+          <rms ref="2.30e+00">2.30e+00</rms>
+          <rms_unc ref="1.95e-02">1.95e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_3708d42a-805f-497f-b220-534bfe970c6f.png" type="reg"/>
+        <img src="plots/h1d_576f5d58-e66f-431e-baf8-6760781dd3d5.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_ptqopt_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.75e+01">1.75e+01</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_ce1fc462-8a7d-4aec-842e-3d817c85b690.png" type="reg"/>
+        <img src="plots/h1d_4b9c52f9-c05c-403f-b349-4b07a8f9aa6b.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_ptqopt_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="3.21e+01">3.21e+01</mean>
+          <mean_unc ref="1.29e+00">1.29e+00</mean_unc>
+          <rms ref="3.03e+01">3.03e+01</rms>
+          <rms_unc ref="9.09e-01">9.09e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_4570d1f7-eb36-49c0-b50b-97e61e597df5.png" type="reg"/>
+        <img src="plots/h1d_b7c0b52c-09ca-4d90-be83-6cca7c7e6fd6.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_ptqopt_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="9.41e+01">9.41e+01</mean>
+          <mean_unc ref="2.97e+01">2.97e+01</mean_unc>
+          <rms ref="5.17e+01">5.17e+01</rms>
+          <rms_unc ref="2.10e+01">2.10e+01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_a33d23d6-4fe7-4c8c-99d6-23f3bd7898d9.png" type="reg"/>
+        <img src="plots/h1d_a57b761d-9cd6-4939-818f-3e863d3a667e.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pull_theta" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="24">24</underflow>
+         <overflow ref="22">22</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="24">24</underflow>
+          <overflow ref="22">22</overflow>
+          <mean ref="-1.90e-03">-1.90e-03</mean>
+          <mean_unc ref="1.81e-02">1.81e-02</mean_unc>
+          <rms ref="1.26e+00">1.26e+00</rms>
+          <rms_unc ref="1.28e-02">1.28e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_266935b1-4767-4612-8633-4b1c278241a6.png" type="reg"/>
+        <img src="plots/h1d_1400613b-c455-4628-995b-7a2c83dc4e54.png" type="dif"/>
+       </hist1D>
+       <hist1D name="res_theta" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="5">5</underflow>
+         <overflow ref="2">2</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="5">5</underflow>
+          <overflow ref="2">2</overflow>
+          <mean ref="2.98e-06">2.98e-06</mean>
+          <mean_unc ref="2.38e-05">2.38e-05</mean_unc>
+          <rms ref="1.66e-03">1.66e-03</rms>
+          <rms_unc ref="1.68e-05">1.68e-05</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_11e024e9-0937-4b94-b258-9f9ab1d034c9.png" type="reg"/>
+        <img src="plots/h1d_538dd04c-3aaa-4dbe-b670-970169b2a9d7.png" type="dif"/>
+       </hist1D>
+       <hist1D name="sigma_offl_theta" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="6.25e-04">6.25e-04</mean>
+          <mean_unc ref="6.27e-06">6.27e-06</mean_unc>
+          <rms ref="4.39e-04">4.39e-04</rms>
+          <rms_unc ref="4.43e-06">4.43e-06</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_706356ec-b0d4-48a3-80c9-f48d74f6c13a.png" type="reg"/>
+        <img src="plots/h1d_a42d1088-0f5e-4c28-b567-732a378586d0.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_theta_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="4.25e-03">4.25e-03</mean>
+          <mean_unc ref="1.97e-02">1.97e-02</mean_unc>
+          <rms ref="1.83e+00">1.83e+00</rms>
+          <rms_unc ref="1.39e-02">1.39e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_802ef7ab-cfa8-4b23-931a-0054063621f8.png" type="reg"/>
+        <img src="plots/h1d_63492699-d146-4a7b-a839-1a894b9d6de8.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_theta_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.60e+00">2.60e+00</mean>
+          <mean_unc ref="3.33e+01">3.33e+01</mean_unc>
+          <rms ref="3.97e+00">3.97e+00</rms>
+          <rms_unc ref="2.36e+01">2.36e+01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_c2691c1f-0643-435a-8c5f-2dc92e7e6f7a.png" type="reg"/>
+        <img src="plots/h1d_bb0d2dd6-8224-4004-ab98-04b70e7bb8d2.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_theta_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="9.45e+00">9.45e+00</mean>
+          <mean_unc ref="2.19e-01">2.19e-01</mean_unc>
+          <rms ref="1.76e+01">1.76e+01</rms>
+          <rms_unc ref="1.55e-01">1.55e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_dc2e93a9-4edb-450f-8613-68281e360fcb.png" type="reg"/>
+        <img src="plots/h1d_6a20c684-af31-4058-ae26-adee7e4b907d.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_theta_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.07e+01">1.07e+01</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_3ccc0e66-0a3f-4988-bbef-891303a0e030.png" type="reg"/>
+        <img src="plots/h1d_d3f56563-c6b2-475c-82ac-1dc397cc932b.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_theta_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.51e-02">5.51e-02</mean>
+          <mean_unc ref="5.48e-02">5.48e-02</mean_unc>
+          <rms ref="2.36e+00">2.36e+00</rms>
+          <rms_unc ref="3.87e-02">3.87e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_5a893033-7cc3-4558-8363-15c6d2b8a719.png" type="reg"/>
+        <img src="plots/h1d_11c0f4d6-89e6-447d-ba81-315a26a86a65.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_theta_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.51e+00">2.51e+00</mean>
+          <mean_unc ref="4.51e+00">4.51e+00</mean_unc>
+          <rms ref="2.05e+00">2.05e+00</rms>
+          <rms_unc ref="3.19e+00">3.19e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_e29f35e0-ed66-4671-97c9-8bb9d633eeb1.png" type="reg"/>
+        <img src="plots/h1d_3c2eb5cf-bcc3-4caf-994b-2e50b862ecbe.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_theta_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.58e+01">2.58e+01</mean>
+          <mean_unc ref="9.52e-01">9.52e-01</mean_unc>
+          <rms ref="3.06e+01">3.06e+01</rms>
+          <rms_unc ref="6.73e-01">6.73e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_560145fd-5e6d-4de8-b2c1-6a3d8be48ee9.png" type="reg"/>
+        <img src="plots/h1d_f51befa9-2853-4bdf-94a0-5ef453d591c3.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_theta_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="8.90e+00">8.90e+00</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_c959f143-4efb-4129-830f-f117f86884fc.png" type="reg"/>
+        <img src="plots/h1d_0bd07ba4-bfbe-48df-82db-e38bbb304078.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pull_phi" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="25">25</underflow>
+         <overflow ref="16">16</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="25">25</underflow>
+          <overflow ref="16">16</overflow>
+          <mean ref="-3.52e-03">-3.52e-03</mean>
+          <mean_unc ref="2.06e-02">2.06e-02</mean_unc>
+          <rms ref="1.44e+00">1.44e+00</rms>
+          <rms_unc ref="1.46e-02">1.46e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_5982a3c3-0902-4f70-9b7b-581c28f16bf0.png" type="reg"/>
+        <img src="plots/h1d_61de7258-37c5-4e0f-8ee2-95f633afe41f.png" type="dif"/>
+       </hist1D>
+       <hist1D name="res_phi" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="5">5</underflow>
+         <overflow ref="4">4</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="5">5</underflow>
+          <overflow ref="4">4</overflow>
+          <mean ref="-5.97e-05">-5.97e-05</mean>
+          <mean_unc ref="5.09e-05">5.09e-05</mean_unc>
+          <rms ref="3.56e-03">3.56e-03</rms>
+          <rms_unc ref="3.60e-05">3.60e-05</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_1ddc5f87-fe5b-4fe7-95c3-119ffb843027.png" type="reg"/>
+        <img src="plots/h1d_d12e7bd4-7a75-48d1-8e74-8fc37d71eb5e.png" type="dif"/>
+       </hist1D>
+       <hist1D name="sigma_offl_phi" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.77e-03">1.77e-03</mean>
+          <mean_unc ref="2.20e-05">2.20e-05</mean_unc>
+          <rms ref="1.54e-03">1.54e-03</rms>
+          <rms_unc ref="1.55e-05">1.55e-05</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_65f6d1ba-526a-4a30-8998-b626485fa9ee.png" type="reg"/>
+        <img src="plots/h1d_5d4322c1-eec0-46f4-91cb-ab7eeb5da47b.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_phi_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="6.36e-02">6.36e-02</mean>
+          <mean_unc ref="5.15e-02">5.15e-02</mean_unc>
+          <rms ref="2.84e+00">2.84e+00</rms>
+          <rms_unc ref="3.64e-02">3.64e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_87070d43-96a6-4ca3-8e8b-54c4530b5eba.png" type="reg"/>
+        <img src="plots/h1d_6bd03593-23b1-4b65-b905-c97741439a91.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_phi_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-2.24e+00">-2.24e+00</mean>
+          <mean_unc ref="1.70e+00">1.70e+00</mean_unc>
+          <rms ref="2.94e+00">2.94e+00</rms>
+          <rms_unc ref="1.20e+00">1.20e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_b633cd6f-7ec2-44fe-9a5b-1c5485b190d3.png" type="reg"/>
+        <img src="plots/h1d_0e7c1d81-e096-4257-863e-ff50cfee3f55.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_phi_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="8.28e+00">8.28e+00</mean>
+          <mean_unc ref="1.91e-01">1.91e-01</mean_unc>
+          <rms ref="1.58e+01">1.58e+01</rms>
+          <rms_unc ref="1.35e-01">1.35e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_bae0e43f-fcb4-4049-a0d7-c84b206158bf.png" type="reg"/>
+        <img src="plots/h1d_541bdf0f-6282-4c30-be74-2c9a57d57bd0.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_phi_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.84e+01">2.84e+01</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_248daa4f-789c-43fe-941f-616db3d26166.png" type="reg"/>
+        <img src="plots/h1d_103d50e5-8893-418b-a010-ecacf37eea2a.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_phi_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.01e-01">1.01e-01</mean>
+          <mean_unc ref="5.87e-02">5.87e-02</mean_unc>
+          <rms ref="2.34e+00">2.34e+00</rms>
+          <rms_unc ref="4.15e-02">4.15e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_a80db8c6-0ffe-4efd-8a85-a9783219d03b.png" type="reg"/>
+        <img src="plots/h1d_c21f9f4d-89e2-4f28-b803-0738d0f0e949.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_phi_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-3.04e+01">-3.04e+01</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_20b4cc4e-1353-4605-ac9f-2e97082e156c.png" type="reg"/>
+        <img src="plots/h1d_8cde9dfb-565b-45ae-9163-58f647087241.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_phi_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.94e+01">2.94e+01</mean>
+          <mean_unc ref="8.20e+00">8.20e+00</mean_unc>
+          <rms ref="3.06e+01">3.06e+01</rms>
+          <rms_unc ref="5.79e+00">5.79e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_25a5617a-8ef5-471f-97fc-19233f052445.png" type="reg"/>
+        <img src="plots/h1d_67ea3591-05ee-44dd-bde5-ed1396a7b55e.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_phi_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="7.43e+01">7.43e+01</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_5e7a1817-c3e3-490b-a885-6daae584a818.png" type="reg"/>
+        <img src="plots/h1d_8721355e-ad6f-4c81-b9f8-03b434794485.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pull_z0sin" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="42">42</underflow>
+         <overflow ref="30">30</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="42">42</underflow>
+          <overflow ref="30">30</overflow>
+          <mean ref="-1.48e-02">-1.48e-02</mean>
+          <mean_unc ref="1.92e-02">1.92e-02</mean_unc>
+          <rms ref="1.34e+00">1.34e+00</rms>
+          <rms_unc ref="1.36e-02">1.36e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_841f819b-a304-4f37-a614-65896e407031.png" type="reg"/>
+        <img src="plots/h1d_b6cefd99-9816-4a4f-8157-046b0054e900.png" type="dif"/>
+       </hist1D>
+       <hist1D name="res_z0sin" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="10">10</underflow>
+         <overflow ref="7">7</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="10">10</underflow>
+          <overflow ref="7">7</overflow>
+          <mean ref="-2.15e-03">-2.15e-03</mean>
+          <mean_unc ref="2.47e-03">2.47e-03</mean_unc>
+          <rms ref="1.73e-01">1.73e-01</rms>
+          <rms_unc ref="1.75e-03">1.75e-03</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_84224919-e89d-47a2-89c9-9cd80aabb7d0.png" type="reg"/>
+        <img src="plots/h1d_f9b6b034-f519-4774-9fc1-450eb0d9eb97.png" type="dif"/>
+       </hist1D>
+       <hist1D name="sigma_offl_z0sin" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="4906.0">4906.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="5.81e-02">5.81e-02</mean>
+          <mean_unc ref="5.54e-04">5.54e-04</mean_unc>
+          <rms ref="3.88e-02">3.88e-02</rms>
+          <rms_unc ref="3.92e-04">3.92e-04</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_217703e4-af99-49dd-ac4c-c55ffd00b17c.png" type="reg"/>
+        <img src="plots/h1d_37819fbc-4397-4459-ac7c-59735e4e41b4.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_z0sin_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="9.92e-02">9.92e-02</mean>
+          <mean_unc ref="4.51e-02">4.51e-02</mean_unc>
+          <rms ref="2.70e+00">2.70e+00</rms>
+          <rms_unc ref="3.19e-02">3.19e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_bfcbd491-2ff9-4322-9db3-d2666f53dd55.png" type="reg"/>
+        <img src="plots/h1d_e5d80cb2-98a0-4006-ba83-fc6d523b8d00.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_z0sin_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="-7.03e-01">-7.03e-01</mean>
+          <mean_unc ref="6.56e+00">6.56e+00</mean_unc>
+          <rms ref="3.50e+00">3.50e+00</rms>
+          <rms_unc ref="4.64e+00">4.64e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_7ac7eb65-75d5-43fb-b7a4-ddcfca2e0289.png" type="reg"/>
+        <img src="plots/h1d_3673f09a-eea4-469f-8f79-a8deffb4b26f.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resolution_z0sin_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.23e+01">1.23e+01</mean>
+          <mean_unc ref="3.15e-01">3.15e-01</mean_unc>
+          <rms ref="2.10e+01">2.10e+01</rms>
+          <rms_unc ref="2.22e-01">2.22e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_c0021bdd-d46c-4f3f-8346-6d3a2abe9d4b.png" type="reg"/>
+        <img src="plots/h1d_7ba27c20-66c2-4641-b803-e2275bbadf99.png" type="dif"/>
+       </hist1D>
+       <hist1D name="resmean_z0sin_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.35e+02">2.35e+02</mean>
+          <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+          <rms ref="0.00e+00">0.00e+00</rms>
+          <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_d41911dd-164f-41fa-a117-810bd2617f1a.png" type="reg"/>
+        <img src="plots/h1d_2a65cf76-7b35-4227-ae94-f3ff124d587e.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_z0sin_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.23e-01">1.23e-01</mean>
+          <mean_unc ref="7.13e-02">7.13e-02</mean_unc>
+          <rms ref="2.38e+00">2.38e+00</rms>
+          <rms_unc ref="5.04e-02">5.04e-02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_fe86ae87-117d-4e0f-b7f3-7e8ebd7e5492.png" type="reg"/>
+        <img src="plots/h1d_09b703a9-2863-4b97-adb2-86b657a71195.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_z0sin_vs_truth_eta" type="TH1D" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="100.0">100.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="100">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.14e+00">1.14e+00</mean>
+          <mean_unc ref="8.44e+00">8.44e+00</mean_unc>
+          <rms ref="3.29e+00">3.29e+00</rms>
+          <rms_unc ref="5.97e+00">5.97e+00</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_d3d1985c-6f11-41c9-a0fe-34bc72fbb823.png" type="reg"/>
+        <img src="plots/h1d_1d91d681-a0b3-419d-a0c9-e7a12d76d57b.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullwidth_z0sin_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="2.88e+01">2.88e+01</mean>
+          <mean_unc ref="1.18e+00">1.18e+00</mean_unc>
+          <rms ref="3.26e+01">3.26e+01</rms>
+          <rms_unc ref="8.36e-01">8.36e-01</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_0de6d03a-5464-4a29-80b9-e6322063aeee.png" type="reg"/>
+        <img src="plots/h1d_cf841836-83cd-4f53-8a2d-5cc5be3f3f59.png" type="dif"/>
+       </hist1D>
+       <hist1D name="pullmean_z0sin_vs_truth_pt" type="TH1D" plotopts="logx;ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <entries ref="34.0">34.0</entries>
+         <underflow ref="0">0</underflow>
+         <overflow ref="0">0</overflow>
+         <dim name="x" bins="49">
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <mean ref="1.10e+02">1.10e+02</mean>
+          <mean_unc ref="1.48e+02">1.48e+02</mean_unc>
+          <rms ref="5.28e+01">5.28e+01</rms>
+          <rms_unc ref="1.04e+02">1.04e+02</rms_unc>
+         </dim>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/h1r_b99177b1-e09b-46d5-8df2-8495de9db4d5.png" type="reg"/>
+        <img src="plots/h1d_2f2d63e2-5403-4a17-9420-cef9b330f7b8.png" type="dif"/>
+       </hist1D>
+      </TDirectory>
+      <TDirectory name="FakeRates" KSOK="6" status="OK">
+       <graph name="fakerate_vs_offl_eta" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="20">20</points>
+         <mean ref="0.001">0.001</mean>
+         <rms ref="0.001">0.001</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_e76043e0-a46b-43c6-b787-755de0066530.png" type="reg"/>
+        <img src="plots/gd_7d5e2f9a-f514-4ea4-be41-df5ded240c29.png" type="dif"/>
+       </graph>
+       <graph name="fakerate_vs_offl_pt" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="92">92</points>
+         <mean ref="0.001">0.001</mean>
+         <rms ref="0.009">0.009</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_3d4a86f3-de0d-465e-8072-e812b82a6875.png" type="reg"/>
+        <img src="plots/gd_8fe877c9-ad2e-496f-8439-d95da2f0e20a.png" type="dif"/>
+       </graph>
+       <graph name="fakerate_vs_offl_phi" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="25">25</points>
+         <mean ref="0.001">0.001</mean>
+         <rms ref="0.000">0.000</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_02d917f5-b4b7-4547-b97f-1fef0b2cb01f.png" type="reg"/>
+        <img src="plots/gd_29885cb3-fcfb-45f6-9362-dc55494ffbf9.png" type="dif"/>
+       </graph>
+       <graph name="fakerate_vs_offl_d0" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="33">33</points>
+         <mean ref="0.043">0.043</mean>
+         <rms ref="0.174">0.174</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_056bfe84-b139-4519-b556-a14c5b170ae9.png" type="reg"/>
+        <img src="plots/gd_afa02c36-7730-43cf-8c00-0e562d734268.png" type="dif"/>
+       </graph>
+       <graph name="fakerate_vs_offl_z0" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="60">60</points>
+         <mean ref="0.001">0.001</mean>
+         <rms ref="0.003">0.003</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_ffacf3f2-3a93-4a10-8859-6bb0adf2870f.png" type="reg"/>
+        <img src="plots/gd_ffedd67c-9f3a-4644-86ae-140a0df96bde.png" type="dif"/>
+       </graph>
+       <graph name="fakerate_vs_actualMu" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="2">2</points>
+         <mean ref="0.001">0.001</mean>
+         <rms ref="0.000">0.000</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_683f2819-50b3-4e46-af1f-3d0100f473b6.png" type="reg"/>
+        <img src="plots/gd_39b4faa3-cecd-4a05-9979-e3b9bcde35fd.png" type="dif"/>
+       </graph>
+      </TDirectory>
+      <TDirectory name="Efficiencies" KSOK="8" KSFAIL="1" status="FAIL">
+       <graph name="eff_vs_truth_eta" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="20">20</points>
+         <mean ref="0.839">0.839</mean>
+         <rms ref="0.037">0.037</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_2db7debe-6969-4d8c-8539-c2c8d5223717.png" type="reg"/>
+        <img src="plots/gd_a67651db-ed21-46b6-ab88-d1eecee1628d.png" type="dif"/>
+       </graph>
+       <graph name="eff_vs_truth_pt" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="25">25</points>
+         <mean ref="0.883">0.883</mean>
+         <rms ref="0.095">0.095</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_766facdd-0e7e-4f53-a1fb-a74858dc7db4.png" type="reg"/>
+        <img src="plots/gd_d18e3fc5-5241-4142-83a1-75154865d78c.png" type="dif"/>
+       </graph>
+       <graph name="eff_vs_truth_phi" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="25">25</points>
+         <mean ref="0.844">0.844</mean>
+         <rms ref="0.020">0.020</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_aab90b2b-6c33-4cf7-8d5b-38219bec694a.png" type="reg"/>
+        <img src="plots/gd_5f3fce54-2a52-44c9-83e2-4f909dedb60f.png" type="dif"/>
+       </graph>
+       <graph name="eff_vs_truth_d0" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="25">25</points>
+         <mean ref="0.586">0.586</mean>
+         <rms ref="0.424">0.424</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_e079a56e-a880-4676-929a-7006752752a5.png" type="reg"/>
+        <img src="plots/gd_c2a9f608-35f4-494e-ba8d-9ef0065bd395.png" type="dif"/>
+       </graph>
+       <graph name="eff_vs_truth_z0" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="40">40</points>
+         <mean ref="0.855">0.855</mean>
+         <rms ref="0.053">0.053</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_8fd56e41-4b14-4439-b554-618e889854a1.png" type="reg"/>
+        <img src="plots/gd_258df1ce-7d96-4f66-931f-e7fc95b7a378.png" type="dif"/>
+       </graph>
+       <graph name="eff_vs_truth_prodR" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="45">45</points>
+         <mean ref="0.835">0.835</mean>
+         <rms ref="0.195">0.195</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_21608761-9f78-4ad2-a5c5-91bbe7da1b98.png" type="reg"/>
+        <img src="plots/gd_3e3c7f12-b3e2-4b8c-885e-6b9774dd5a8e.png" type="dif"/>
+       </graph>
+       <graph name="eff_vs_truth_prodZ" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="37">37</points>
+         <mean ref="0.873">0.873</mean>
+         <rms ref="0.074">0.074</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_ca8a8d40-8f00-482d-af03-0ac2dfe6d10f.png" type="reg"/>
+        <img src="plots/gd_fde5c704-dcb3-40e5-beab-c7a4e0df4ee9.png" type="dif"/>
+       </graph>
+       <graph name="eff_vs_truthMu" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="FAIL" plots="OK">
+        <stat>
+         <points ref="1">44</points>
+         <mean ref="0.845">0.846</mean>
+         <rms ref="0.000">0.047</rms>
+         <pvalue test="KS" testopt="norm" status="FAIL">0.000</pvalue>
+        </stat>
+        <img src="plots/gr_e587622d-b1a8-4914-b5b7-de8ed5366609.png" type="reg"/>
+        <img src="plots/gd_a10dc2c0-8122-437c-a09f-bb6eada7a16f.png" type="dif"/>
+       </graph>
+       <graph name="eff_vs_actualMu" type="TEfficiency" plotopts="ratio" tests="KSnorm" stest="OK" plots="OK">
+        <stat>
+         <points ref="2">2</points>
+         <mean ref="0.845">0.845</mean>
+         <rms ref="0.006">0.006</rms>
+         <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+        </stat>
+        <img src="plots/gr_ad19353f-4710-43cf-bab1-6e46f833339e.png" type="reg"/>
+        <img src="plots/gd_e7865097-cb8b-4dc6-b84e-b8944a334b0a.png" type="dif"/>
+       </graph>
+      </TDirectory>
+     </TDirectory>
+     <TDirectory name="Vertices" KSOK="21" KSWARN="0" KSFAIL="0" chi2OK="0" chi2WARN="0" chi2FAIL="0" bbbOK="0" bbbWARN="0" bbbFAIL="0" status="OK">
+      <TDirectory name="AllPrimary" KSOK="21" KSWARN="0" KSFAIL="0" chi2OK="0" chi2WARN="0" chi2FAIL="0" bbbOK="0" bbbWARN="0" bbbFAIL="0" status="OK">
+       <TDirectory name="Parameters" KSOK="21" status="OK">
+        <hist2D name="offl_nVtx_vs_actualMu_2D" type="TH2F" plotopts="norm;box" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="100.0">100.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="260">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="9.77e+01">9.77e+01</mean>
+           <mean_unc ref="8.07e-01">8.07e-01</mean_unc>
+           <rms ref="8.07e+00">8.07e+00</rms>
+           <rms_unc ref="5.71e-01">5.71e-01</rms_unc>
+          </dim>
+          <dim name="y" bins="260">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="2.00e+02">2.00e+02</mean>
+           <mean_unc ref="6.00e-01">6.00e-01</mean_unc>
+           <rms ref="6.00e+00">6.00e+00</rms>
+           <rms_unc ref="4.24e-01">4.24e-01</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h2r_fe9cabdd-9bca-4c05-8aca-3986f8b1ac03.png" type="reg"/>
+         <img src="plots/h2d_d881880f-b177-4bb9-8fcd-b1e4cf95f3be.png" type="dif"/>
+         <img src="plots/h2x_4daef397-aef6-4d85-b7bd-1f21c315a1a4.png" type="prx"/>
+         <img src="plots/h2y_88f487b8-6bc5-4a64-9ecc-5bf2c843b6b0.png" type="pry"/>
+        </hist2D>
+        <hist1D name="offl_vtx_x" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="9773.0">9773.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="200">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="-1.46e-05">-1.46e-05</mean>
+           <mean_unc ref="5.02e-05">5.02e-05</mean_unc>
+           <rms ref="4.96e-03">4.96e-03</rms>
+           <rms_unc ref="3.55e-05">3.55e-05</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_c30caa61-be19-4875-a136-ebdc06babfb3.png" type="reg"/>
+         <img src="plots/h1d_bddd1656-a6f3-4f35-9335-539608fc021b.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_y" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="9773.0">9773.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="200">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="1.24e-04">1.24e-04</mean>
+           <mean_unc ref="4.93e-05">4.93e-05</mean_unc>
+           <rms ref="4.88e-03">4.88e-03</rms>
+           <rms_unc ref="3.49e-05">3.49e-05</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_8e95077a-235f-40d3-8e4e-0f5262638aca.png" type="reg"/>
+         <img src="plots/h1d_75bfe2e0-4869-430f-a41d-9f9e485895eb.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_z" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="9773.0">9773.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="100">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="-2.57e-01">-2.57e-01</mean>
+           <mean_unc ref="5.10e-01">5.10e-01</mean_unc>
+           <rms ref="5.04e+01">5.04e+01</rms>
+           <rms_unc ref="3.60e-01">3.60e-01</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_277d147c-fbcb-49c9-9cb6-2695dac660dc.png" type="reg"/>
+         <img src="plots/h1d_7beaf033-4a5c-4995-af7d-0690499f6759.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_time" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="0.0">0.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="40">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="0.00e+00">0.00e+00</mean>
+           <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+           <rms ref="0.00e+00">0.00e+00</rms>
+           <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_48acdca5-bb00-4a2f-b1b3-245e3d517393.png" type="reg"/>
+         <img src="plots/h1d_e9b78d7a-adb8-44a7-a22f-88113f03c7d2.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_x_err" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="9773.0">9773.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="100">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="1.06e-02">1.06e-02</mean>
+           <mean_unc ref="1.29e-05">1.29e-05</mean_unc>
+           <rms ref="1.27e-03">1.27e-03</rms>
+           <rms_unc ref="9.09e-06">9.09e-06</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_b3cf663d-755f-4b06-9a82-da58dd89b9cd.png" type="reg"/>
+         <img src="plots/h1d_199ad078-7921-4f32-8974-d157237e8f7e.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_y_err" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="9773.0">9773.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="100">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="1.06e-02">1.06e-02</mean>
+           <mean_unc ref="1.28e-05">1.28e-05</mean_unc>
+           <rms ref="1.27e-03">1.27e-03</rms>
+           <rms_unc ref="9.05e-06">9.05e-06</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_76655acd-800c-4fde-9bfc-9c8051a7c0a3.png" type="reg"/>
+         <img src="plots/h1d_b04ac99d-8d74-4e83-8b64-ff2ab643ffbe.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_z_err" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="9773.0">9773.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="13">13</overflow>
+          <dim name="x" bins="100">
+           <underflow ref="0">0</underflow>
+           <overflow ref="13">13</overflow>
+           <mean ref="7.40e-02">7.40e-02</mean>
+           <mean_unc ref="9.27e-04">9.27e-04</mean_unc>
+           <rms ref="9.16e-02">9.16e-02</rms>
+           <rms_unc ref="6.56e-04">6.56e-04</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_3733c7b8-0bd6-4576-aa13-d6765d26b7f4.png" type="reg"/>
+         <img src="plots/h1d_20cd702a-5353-42c2-88f3-e35c8c8af4fb.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_time_err" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="0.0">0.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="40">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="0.00e+00">0.00e+00</mean>
+           <mean_unc ref="0.00e+00">0.00e+00</mean_unc>
+           <rms ref="0.00e+00">0.00e+00</rms>
+           <rms_unc ref="0.00e+00">0.00e+00</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_89f47d31-efaf-4b28-8f33-e7b9c3d63b0d.png" type="reg"/>
+         <img src="plots/h1d_f9bdbb06-1102-4a43-9b43-74a88245e304.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_chi2OverNdof" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="9773.0">9773.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="50">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="9.42e-01">9.42e-01</mean>
+           <mean_unc ref="4.20e-03">4.20e-03</mean_unc>
+           <rms ref="4.15e-01">4.15e-01</rms>
+           <rms_unc ref="2.97e-03">2.97e-03</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_bc849f40-9ab4-4b91-abaa-e2b0ca5d2470.png" type="reg"/>
+         <img src="plots/h1d_9b81cb4a-7fae-4150-aeb8-61d05840a492.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_type" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="9773.0">9773.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="7">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="2.98e+00">2.98e+00</mean>
+           <mean_unc ref="2.04e-03">2.04e-03</mean_unc>
+           <rms ref="2.01e-01">2.01e-01</rms>
+           <rms_unc ref="1.44e-03">1.44e-03</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_032ad165-7aab-49c2-9c56-46b044cbb9bc.png" type="reg"/>
+         <img src="plots/h1d_8438e6f3-ea6a-4342-b9b1-87de2b075080.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_nTracks" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="9773.0">9773.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="150">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="1.20e+01">1.20e+01</mean>
+           <mean_unc ref="1.00e-01">1.00e-01</mean_unc>
+           <rms ref="9.90e+00">9.90e+00</rms>
+           <rms_unc ref="7.08e-02">7.08e-02</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_4f819371-5a80-479d-a835-46e48ad3fa68.png" type="reg"/>
+         <img src="plots/h1d_411f754f-0fb6-41af-87bc-ac3a9f59c2ca.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_track_weight" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="117268.0">117268.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="100">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="8.17e-01">8.17e-01</mean>
+           <mean_unc ref="7.93e-04">7.93e-04</mean_unc>
+           <rms ref="2.71e-01">2.71e-01</rms>
+           <rms_unc ref="5.60e-04">5.60e-04</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_3b2e8722-7fd6-40a2-80c0-01a42cd84540.png" type="reg"/>
+         <img src="plots/h1d_38b5cd33-9ea7-45bb-bdd3-49098f59ec0e.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_track_pt" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="117268.0">117268.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="147">147</overflow>
+          <dim name="x" bins="100">
+           <underflow ref="0">0</underflow>
+           <overflow ref="147">147</overflow>
+           <mean ref="1.60e+00">1.60e+00</mean>
+           <mean_unc ref="3.00e-03">3.00e-03</mean_unc>
+           <rms ref="1.03e+00">1.03e+00</rms>
+           <rms_unc ref="2.12e-03">2.12e-03</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_92f816e3-69cb-4dd9-ae76-63d10d13fc14.png" type="reg"/>
+         <img src="plots/h1d_2e97c262-9290-4d57-9e85-a87fc17b3187.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_track_eta" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="117268.0">117268.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="100">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="-1.37e-02">-1.37e-02</mean>
+           <mean_unc ref="6.03e-03">6.03e-03</mean_unc>
+           <rms ref="2.07e+00">2.07e+00</rms>
+           <rms_unc ref="4.27e-03">4.27e-03</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_4c2808aa-fde6-4c50-a14d-3ed3fa1d9000.png" type="reg"/>
+         <img src="plots/h1d_74330cb3-8ad9-4679-95eb-e6bfb34f907e.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_track_nSiHits" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="117268.0">117268.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="4">4</overflow>
+          <dim name="x" bins="30">
+           <underflow ref="0">0</underflow>
+           <overflow ref="4">4</overflow>
+           <mean ref="1.52e+01">1.52e+01</mean>
+           <mean_unc ref="9.83e-03">9.83e-03</mean_unc>
+           <rms ref="3.37e+00">3.37e+00</rms>
+           <rms_unc ref="6.95e-03">6.95e-03</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_a96d5807-9711-4c66-b0ec-324b7722cc36.png" type="reg"/>
+         <img src="plots/h1d_3bb610cf-95de-4a6d-94bc-e5d2f7f00c25.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_track_nSiHoles" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="117268.0">117268.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="5">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="1.37e-01">1.37e-01</mean>
+           <mean_unc ref="1.00e-03">1.00e-03</mean_unc>
+           <rms ref="3.44e-01">3.44e-01</rms>
+           <rms_unc ref="7.10e-04">7.10e-04</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_46b8333e-7a53-451f-b906-efe4fc506c6b.png" type="reg"/>
+         <img src="plots/h1d_db944c57-5d60-4fcd-9a07-7ec2497814e8.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_track_d0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="117268.0">117268.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="100">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="-1.07e-03">-1.07e-03</mean>
+           <mean_unc ref="3.44e-04">3.44e-04</mean_unc>
+           <rms ref="1.18e-01">1.18e-01</rms>
+           <rms_unc ref="2.43e-04">2.43e-04</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_5405e9e9-0481-4aa8-a8cd-d0f4790c2d78.png" type="reg"/>
+         <img src="plots/h1d_96afdfd4-5641-4265-947d-515204d89059.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_track_d0_err" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="117268.0">117268.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="50">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="8.35e-02">8.35e-02</mean>
+           <mean_unc ref="1.29e-04">1.29e-04</mean_unc>
+           <rms ref="4.41e-02">4.41e-02</rms>
+           <rms_unc ref="9.10e-05">9.10e-05</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_2c029458-cd75-40b7-955a-8b9c5e73064c.png" type="reg"/>
+         <img src="plots/h1d_4522cf94-78ee-4d03-bf7a-db964f4f388e.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_track_z0" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="117268.0">117268.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="0">0</overflow>
+          <dim name="x" bins="100">
+           <underflow ref="0">0</underflow>
+           <overflow ref="0">0</overflow>
+           <mean ref="2.94e-04">2.94e-04</mean>
+           <mean_unc ref="6.39e-04">6.39e-04</mean_unc>
+           <rms ref="2.19e-01">2.19e-01</rms>
+           <rms_unc ref="4.52e-04">4.52e-04</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_2057cbf8-9a81-43fc-9d6a-148eb3d573e4.png" type="reg"/>
+         <img src="plots/h1d_56bd1e1a-80ee-42ab-bff9-96570dc422b6.png" type="dif"/>
+        </hist1D>
+        <hist1D name="offl_vtx_track_z0_err" type="TH1D" plotopts="norm;ratio" tests="KSnorm" stest="OK" plots="OK">
+         <stat>
+          <entries ref="117268.0">117268.0</entries>
+          <underflow ref="0">0</underflow>
+          <overflow ref="48">48</overflow>
+          <dim name="x" bins="50">
+           <underflow ref="0">0</underflow>
+           <overflow ref="48">48</overflow>
+           <mean ref="5.44e-01">5.44e-01</mean>
+           <mean_unc ref="2.24e-03">2.24e-03</mean_unc>
+           <rms ref="7.69e-01">7.69e-01</rms>
+           <rms_unc ref="1.59e-03">1.59e-03</rms_unc>
+          </dim>
+          <pvalue test="KS" testopt="norm" status="OK">1.000</pvalue>
+         </stat>
+         <img src="plots/h1r_41347ec4-cee9-4e96-b5b9-760932434bf8.png" type="reg"/>
+         <img src="plots/h1d_ef290725-366f-4779-97a0-238f512ea952.png" type="dif"/>
+        </hist1D>
+       </TDirectory>
+      </TDirectory>
+     </TDirectory>
+    </TDirectory>
+   </TDirectory>
+  </TDirectory>
+ </TDirectory>
+ <summary status="FAIL" objs="185" errors="0" nbKSnorm="185">
+  <table>
+   <tr>
+    <td>test</td>
+    <td>OK</td>
+    <td>WARN</td>
+    <td>FAIL</td>
+   </tr>
+   <tr>
+    <td>KS</td>
+    <td>184</td>
+    <td>0</td>
+    <td>1</td>
+   </tr>
+   <tr>
+    <td>chi2</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+   </tr>
+   <tr>
+    <td>bbb</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+   </tr>
+   <tr>
+    <td>meanY</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+   </tr>
+   <tr>
+    <td>sum</td>
+    <td>184</td>
+    <td>0</td>
+    <td>1</td>
+   </tr>
+   <tr>
+    <td>fraction</td>
+    <td>99.46</td>
+    <td>0.00</td>
+    <td>0.54</td>
+   </tr>
+  </table>
+  <errors nb="0"/>
+ </summary>
+</dcube>

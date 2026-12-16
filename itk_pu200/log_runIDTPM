@@ -1,0 +1,1554 @@
+Py:runIDTPM_Offl.py    INFO IDTPM config file IDTPMconfig.json with content
+{
+  "TrkAnaOffl": {
+    "enabled": true,
+    "TestType": "Offline",
+    "RefType": "Truth",
+    "MatchingType": "TruthMatch",
+    "plotHitsOnTracksExpert": false,
+    "unlinkedAsFakes": true
+  }
+}
+Beam.BunchSpacing                        : 25
+Beam.BunchStructureSource                : [function]
+Beam.Energy                              : [function]
+Beam.NumberOfCollisions                  : [function]
+Beam.Type                                : [function]
+Beam.estimatedLuminosity                 : [function]
+Beam.vdMScan.ConfigFile                  : 'LRAPositioner.root'
+Beam.vdMScan.PV.PDF                      : 'Default'
+Common.MsgSourceLength                   : 50
+Common.MsgSuppression                    : True
+Common.ProductionStep                    : <ProductionStep.Default: 'Default'>
+Common.Project                           : <Project.Athena: 'Athena'>
+Common.ShowMsgStats                      : False
+Common.doExpressProcessing               : False
+Common.isOnline                          : False
+Common.isOverlay                         : [function]
+Common.useOnlineLumi                     : [function]
+Concurrency.DebugWorkers                 : False
+Concurrency.NumConcurrentEvents          : [function]
+Concurrency.NumOffloadThreads            : 0
+Concurrency.NumProcs                     : 0
+Concurrency.NumThreads                   : 0
+Debug.DumpCondStore                      : False
+Debug.DumpDetStore                       : False
+Debug.DumpEvtStore                       : False
+Debug.NameAuditor                        : False
+Detector.EnableAFP                       : [function]
+Detector.EnableALFA                      : [function]
+Detector.EnableBCM                       : [function]
+Detector.EnableBCMPrime                  : [function]
+Detector.EnableCSC                       : [function]
+Detector.EnableCalo                      : [function]
+Detector.EnableForward                   : [function]
+Detector.EnableFwdRegion                 : [function]
+Detector.EnableHGTD                      : [function]
+Detector.EnableID                        : [function]
+Detector.EnableITk                       : [function]
+Detector.EnableITkPixel                  : [function]
+Detector.EnableITkStrip                  : [function]
+Detector.EnableL1Calo                    : [function]
+Detector.EnableLAr                       : [function]
+Detector.EnableLucid                     : [function]
+Detector.EnableMBTS                      : [function]
+Detector.EnableMDT                       : [function]
+Detector.EnableMM                        : [function]
+Detector.EnableMuon                      : [function]
+Detector.EnablePLR                       : [function]
+Detector.EnablePixel                     : [function]
+Detector.EnableRPC                       : [function]
+Detector.EnableSCT                       : [function]
+Detector.EnableTGC                       : [function]
+Detector.EnableTRT                       : [function]
+Detector.EnableTile                      : [function]
+Detector.EnableZDC                       : [function]
+Detector.EnableZDC_RPD                   : [function]
+Detector.EnableZDC_ZDC                   : [function]
+Detector.EnablesTGC                      : [function]
+Detector.GeometryAFP                     : [function]
+Detector.GeometryALFA                    : [function]
+Detector.GeometryBCM                     : [function]
+Detector.GeometryBCMPrime                : [function]
+Detector.GeometryBpipe                   : True
+Detector.GeometryCSC                     : [function]
+Detector.GeometryCalo                    : [function]
+Detector.GeometryCavern                  : False
+Detector.GeometryForward                 : [function]
+Detector.GeometryFwdRegion               : [function]
+Detector.GeometryHGTD                    : [function]
+Detector.GeometryID                      : [function]
+Detector.GeometryITk                     : True
+Detector.GeometryITkPixel                : [function]
+Detector.GeometryITkStrip                : [function]
+Detector.GeometryLAr                     : [function]
+Detector.GeometryLucid                   : [function]
+Detector.GeometryMBTS                    : [function]
+Detector.GeometryMDT                     : [function]
+Detector.GeometryMM                      : [function]
+Detector.GeometryMuon                    : [function]
+Detector.GeometryPLR                     : [function]
+Detector.GeometryPixel                   : [function]
+Detector.GeometryRPC                     : [function]
+Detector.GeometrySCT                     : [function]
+Detector.GeometryTGC                     : [function]
+Detector.GeometryTRT                     : [function]
+Detector.GeometryTile                    : [function]
+Detector.GeometryZDC                     : [function]
+Detector.GeometrysTGC                    : [function]
+Detector.SpecialGeometryToroid           : False
+Exec.DebugMessageComponents              : []
+Exec.DebugStage                          : ''
+Exec.ErrorMessageComponents              : []
+Exec.EventPrintoutInterval               : 1
+Exec.EventTimeOut                        : 0
+Exec.FPE                                 : 0
+Exec.FirstEvent                          : 1
+Exec.InfoMessageComponents               : []
+Exec.Interactive                         : ''
+Exec.MPI                                 : False
+Exec.MTEventService                      : False
+Exec.MTEventServiceChannel               : 'EventService_EventRanges'
+Exec.MaxEvents                           : -1
+Exec.OutputLevel                         : 3
+Exec.PrintAlgsSequence                   : False
+Exec.QuietMode                           : True
+Exec.SkipEvents                          : 0
+Exec.StopOnSignal                        : []
+Exec.VerboseMessageComponents            : []
+Exec.WarningMessageComponents            : []
+ExecutorSplitting.Step                   : -1
+ExecutorSplitting.TotalEvents            : -1
+ExecutorSplitting.TotalSteps             : 0
+GeoModel.Align.Dynamic                   : [function]
+GeoModel.Align.LegacyConditionsAccess    : [function]
+GeoModel.AtlasVersion                    : [function]
+GeoModel.DumpGeo.FilterDetManagers       : []
+GeoModel.DumpGeo.ForceOverwrite          : False
+GeoModel.DumpGeo.OutputFileName          : ''
+GeoModel.DumpGeo.ShowTreetopContent      : False
+GeoModel.EMECStandard                    : False
+GeoModel.IBLLayout                       : [function]
+GeoModel.IgnoreTagDifference             : False
+GeoModel.Layout                          : 'atlas'
+GeoModel.Run                             : <LHCPeriod.Run4: 'RUN4'>
+GeoModel.SQLiteDB                        : False
+GeoModel.SQLiteDBFullPath                : ''
+GeoModel.Type                            : [function]
+IOVDb.CleanerRingSize                    : [function]
+IOVDb.CrestAPI                           : [function]
+IOVDb.CrestServer                        : [function]
+IOVDb.DBConnection                       : [function]
+IOVDb.DatabaseInstance                   : [function]
+IOVDb.GlobalTag                          : 'COND-MC21-SDR-RUN4-06'
+IOVDb.RunToTimestampDict                 : [function]
+IOVDb.SqliteFolders                      : ()
+IOVDb.SqliteInput                        : ''
+IOVDb.UseCREST                           : [function]
+IOVDb.WriteParametersAsMetaData          : True
+Input.AODFixesDone                       : [function]
+Input.Collections                        : [function]
+Input.ConditionsRunNumber                : -1
+Input.DataYear                           : [function]
+Input.FailOnUnknownCollections           : False
+Input.FileNentries                       : -1
+Input.Files                              : ['/eos/user/j/jlai/idtpm_validation/build/C100_FS.ttbar_pu200.AOD.pool.root']
+Input.Format                             : [function]
+Input.GeneratorsInfo                     : [function]
+Input.JobNumber                          : 1
+Input.Keywords                           : [function]
+Input.LumiBlockNumbers                   : [function]
+Input.MCCampaign                         : [function]
+Input.MCChannelNumber                    : [function]
+Input.MetadataItems                      : [function]
+Input.OverrideRunNumber                  : False
+Input.PreloadEvents                      : 0
+Input.PreloadItems                       : []
+Input.ProcessingTags                     : [function]
+Input.ProjectName                        : [function]
+Input.Release                            : [function]
+Input.RunAndLumiOverrideList             : []
+Input.RunNumbers                         : [function]
+Input.SecondaryCollections               : [function]
+Input.SecondaryFiles                     : []
+Input.SecondaryTypedCollections          : [function]
+Input.SpecialConfiguration               : [function]
+Input.TimeStamps                         : [function]
+Input.TriggerStream                      : [function]
+Input.TypedCollections                   : [function]
+Input.isMC                               : [function]
+MP.ChunkSize                             : -1
+MP.CollectSubprocessLogs                 : False
+MP.EnsureEventsForWorkers                : True
+MP.EventOrdersFile                       : 'athenamp_eventorders.txt'
+MP.EventRangeChannel                     : 'EventService_EventRanges'
+MP.EventsBeforeFork                      : 0
+MP.EvtRangeScattererCaching              : False
+MP.MemSamplingInterval                   : 0
+MP.OutputReportFile                      : 'AthenaMPOutputs'
+MP.PollingInterval                       : 100
+MP.ReadEventOrders                       : False
+MP.SharedWriter.FileFlushSetting         : {}
+MP.Strategy                              : 'SharedQueue'
+MP.UseParallelCompression                : True
+MP.UseSharedReader                       : False
+MP.UseSharedWriter                       : False
+MP.WorkerTopDir                          : 'athenaMP_workers'
+Output.AODFileName                       : ''
+Output.AOD_IDTPMFileName                 : 'idtpm.AOD_IDTPM.pool.root'
+Output.BSFileName                        : ''
+Output.DefaultContainerType              : 'ROOTTREEINDEX'
+Output.ESDFileName                       : ''
+Output.EVNTFileName                      : ''
+Output.EVNT_TRFileName                   : ''
+Output.HISTFileName                      : ''
+Output.HITSFileName                      : ''
+Output.OneDataHeaderForm                 : False
+Output.RDOFileName                       : ''
+Output.RDO_SGNLFileName                  : ''
+Output.RNTupleUnsplitFields              : {}
+Output.TXTFileName                       : ''
+Output.TemporaryStreams                  : []
+Output.TreeAutoFlush                     : {}
+Output.doGEN_AOD2xAOD                    : True
+Output.doJiveXML                         : False
+Output.doWriteAOD                        : [function]
+Output.doWriteAOD_IDTPM                  : False
+Output.doWriteBS                         : False
+Output.doWriteDAOD                       : False
+Output.doWriteESD                        : [function]
+Output.doWriteEVNT                       : [function]
+Output.doWriteEVNT_TR                    : [function]
+Output.doWriteHITS                       : [function]
+Output.doWriteRDO                        : [function]
+Output.doWriteRDO_SGNL                   : [function]
+Output.doWriteTXT                        : [function]
+PhysVal.Btag.useLegacy                   : True
+PhysVal.DiTau.useLegacy                  : True
+PhysVal.Egamma.useLegacy                 : True
+PhysVal.Example.useLegacy                : True
+PhysVal.GRLs                             : ['GRL2015', 'GRL2016', 'GRL2017_Triggerno17e33prim', 'GRL2018_Triggerno17e33prim', 'GRL2022', 'GRL2023', 'GRL2024', 'GRL2025']
+PhysVal.IDTPM.DirName                    : 'InDetTrackPerfMonPlots/'
+PhysVal.IDTPM.TrkAnaOffl.ChainLeg        : -1
+PhysVal.IDTPM.TrkAnaOffl.ChainLegProbe   : 1
+PhysVal.IDTPM.TrkAnaOffl.ChainLegTag     : 0
+PhysVal.IDTPM.TrkAnaOffl.ChainNames      : []
+PhysVal.IDTPM.TrkAnaOffl.DoOfflineSelection : False
+PhysVal.IDTPM.TrkAnaOffl.JetContainerName : 'InTimeAntiKt4TruthJets'
+PhysVal.IDTPM.TrkAnaOffl.MatchingType    : 'TruthMatch'
+PhysVal.IDTPM.TrkAnaOffl.ObjectQuality   : 'Medium'
+PhysVal.IDTPM.TrkAnaOffl.OfflineQualityWP : ''
+PhysVal.IDTPM.TrkAnaOffl.OfflineTrkKey   : 'InDetTrackParticles'
+PhysVal.IDTPM.TrkAnaOffl.OfflineVtxKey   : 'PrimaryVertices'
+PhysVal.IDTPM.TrkAnaOffl.PixelClusterKey : ''
+PhysVal.IDTPM.TrkAnaOffl.PixelSpacePointKey : ''
+PhysVal.IDTPM.TrkAnaOffl.RefType         : 'Truth'
+PhysVal.IDTPM.TrkAnaOffl.ResolutionMethod : 'iterRMS'
+PhysVal.IDTPM.TrkAnaOffl.RoiKey          : ''
+PhysVal.IDTPM.TrkAnaOffl.RoiKeyProbe     : ''
+PhysVal.IDTPM.TrkAnaOffl.RoiKeyTag       : ''
+PhysVal.IDTPM.TrkAnaOffl.SelectOfflineObject : ''
+PhysVal.IDTPM.TrkAnaOffl.SelectTruthObject : ''
+PhysVal.IDTPM.TrkAnaOffl.StripClusterKey : ''
+PhysVal.IDTPM.TrkAnaOffl.StripOverlapSpacePointKey : ''
+PhysVal.IDTPM.TrkAnaOffl.StripSpacePointKey : ''
+PhysVal.IDTPM.TrkAnaOffl.SubFolder       : 'TrkAnaOffl/'
+PhysVal.IDTPM.TrkAnaOffl.TauNprongs      : 1
+PhysVal.IDTPM.TrkAnaOffl.TauType         : 'RNN'
+PhysVal.IDTPM.TrkAnaOffl.TestType        : 'Offline'
+PhysVal.IDTPM.TrkAnaOffl.TrigTrkKey      : ''
+PhysVal.IDTPM.TrkAnaOffl.TrigVtxKey      : ''
+PhysVal.IDTPM.TrkAnaOffl.TruthPartKey    : 'TruthParticles'
+PhysVal.IDTPM.TrkAnaOffl.TruthProbMin    : 0.5
+PhysVal.IDTPM.TrkAnaOffl.TruthVtxKey     : 'TruthVertices'
+PhysVal.IDTPM.TrkAnaOffl.anaTag          : '_TrkAnaOffl'
+PhysVal.IDTPM.TrkAnaOffl.dRmax           : 0.05
+PhysVal.IDTPM.TrkAnaOffl.doClusterValidation : False
+PhysVal.IDTPM.TrkAnaOffl.doLargeD0Track  : False
+PhysVal.IDTPM.TrkAnaOffl.doTagNProbe     : False
+PhysVal.IDTPM.TrkAnaOffl.doTrigNavigation : False
+PhysVal.IDTPM.TrkAnaOffl.enabled         : True
+PhysVal.IDTPM.TrkAnaOffl.jetMaxAbsEta    : 4.0
+PhysVal.IDTPM.TrkAnaOffl.jetMaxPt        : 5000000.0
+PhysVal.IDTPM.TrkAnaOffl.jetMinAbsEta    : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.jetMinPt        : 1000.0
+PhysVal.IDTPM.TrkAnaOffl.maxTrkJetDR     : 0.4
+PhysVal.IDTPM.TrkAnaOffl.offlEtaBins     : []
+PhysVal.IDTPM.TrkAnaOffl.offlMaxAbsD0    : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxAbsEta   : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxAbsPhi   : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxAbsQoPT  : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxAbsZ0    : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxChiSq    : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxChiSqperNdf : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxD0       : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxD0Vector : []
+PhysVal.IDTPM.TrkAnaOffl.offlMaxEta      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxNInnermostLayerSharedHits : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxNPixelHoles : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxNPixelSharedHits : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxNSctHoles : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxNSctSharedHits : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxNSiHoles : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxNSiSharedHits : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxPhi      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxPt       : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxQoPT     : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxZ0       : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxZ0SinTheta : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMaxZ0Vector : []
+PhysVal.IDTPM.TrkAnaOffl.offlMinAbsD0    : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinAbsEta   : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinAbsPhi   : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinAbsQoPT  : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinAbsZ0    : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinD0       : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinEta      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinHitsVector : []
+PhysVal.IDTPM.TrkAnaOffl.offlMinNBothInnermostLayersHits : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinNInnermostLayerHits : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinNPixelHits : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinNSctHits : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinNSiHits  : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinPhi      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinProb     : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinPt       : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinPtVector : []
+PhysVal.IDTPM.TrkAnaOffl.offlMinQoPT     : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.offlMinZ0       : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.pTResMax        : -9.9
+PhysVal.IDTPM.TrkAnaOffl.pileupSwitch    : 'HardScatter'
+PhysVal.IDTPM.TrkAnaOffl.plotDuplicateRates : False
+PhysVal.IDTPM.TrkAnaOffl.plotEfficiencies : True
+PhysVal.IDTPM.TrkAnaOffl.plotFakeRates   : True
+PhysVal.IDTPM.TrkAnaOffl.plotHitsOnFakeTracks : False
+PhysVal.IDTPM.TrkAnaOffl.plotHitsOnMatchedTracks : False
+PhysVal.IDTPM.TrkAnaOffl.plotHitsOnTracks : True
+PhysVal.IDTPM.TrkAnaOffl.plotHitsOnTracksExpert : False
+PhysVal.IDTPM.TrkAnaOffl.plotHitsOnTracksReference : False
+PhysVal.IDTPM.TrkAnaOffl.plotOfflineElectrons : False
+PhysVal.IDTPM.TrkAnaOffl.plotResolutions : True
+PhysVal.IDTPM.TrkAnaOffl.plotTechnicalEfficiencies : False
+PhysVal.IDTPM.TrkAnaOffl.plotTrackMultiplicities : True
+PhysVal.IDTPM.TrkAnaOffl.plotTrackParameters : True
+PhysVal.IDTPM.TrkAnaOffl.plotTrackParametersErrors : False
+PhysVal.IDTPM.TrkAnaOffl.plotVertexParameters : True
+PhysVal.IDTPM.TrkAnaOffl.truthMaxAbsD0   : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxAbsEta  : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxAbsPhi  : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxAbsQoPT : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxAbsZ0   : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxD0      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxEta     : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxParentPt : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxPhi     : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxPt      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxQoPT    : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMaxZ0      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinAbsD0   : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinAbsEta  : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinAbsPhi  : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinAbsQoPT : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinAbsZ0   : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinD0      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinEta     : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinParentPt : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinPhi     : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinPt      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinQoPT    : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthMinZ0      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthPdgId      : -9999.0
+PhysVal.IDTPM.TrkAnaOffl.truthProbCut    : 0.5
+PhysVal.IDTPM.TrkAnaOffl.unlinkedAsFakes : True
+PhysVal.IDTPM.TrkAnaOffl.useActsSiMeasurements : False
+PhysVal.IDTPM.TrkAnaOffl.useSelectedVertexTracks : False
+PhysVal.IDTPM.commonTrkAnaFlags          : []
+PhysVal.IDTPM.doLargeD0Track             : False
+PhysVal.IDTPM.outputFilePrefix           : 'idtpm'
+PhysVal.IDTPM.plotsCommonValuesFile      : ''
+PhysVal.IDTPM.plotsDefFileList           : 'InDetTrackPerfMon/PlotsDefFileList_default.txt'
+PhysVal.IDTPM.plotsDefFormat             : 'JSON'
+PhysVal.IDTPM.sortPlotsByChain           : False
+PhysVal.IDTPM.trkAnaCfgFile              : 'IDTPMconfig.json'
+PhysVal.IDTPM.trkAnaNames                : ['TrkAnaOffl']
+PhysVal.IDTPM.unpackTrigChains           : False
+PhysVal.InDet.useLegacy                  : True
+PhysVal.InDetLargeD0.useLegacy           : True
+PhysVal.Jet.useLegacy                    : True
+PhysVal.LLPSecVtx.useLegacy              : True
+PhysVal.LRTMuon.useLegacy                : True
+PhysVal.MET.useLegacy                    : True
+PhysVal.Muon.useLegacy                   : [function]
+PhysVal.OutputFileName                   : 'idtpm.HIST.root'
+PhysVal.PFlow.useLegacy                  : True
+PhysVal.Tau.useLegacy                    : True
+PhysVal.TopoCluster.useLegacy            : True
+PhysVal.Zee.useLegacy                    : True
+PhysVal.applyAllDataCleaning             : False
+PhysVal.applyEventStatusSelection        : False
+PhysVal.applyGRL                         : False
+PhysVal.doBtag                           : False
+PhysVal.doDiTau                          : False
+PhysVal.doEgamma                         : False
+PhysVal.doExample                        : False
+PhysVal.doInDet                          : False
+PhysVal.doInDetLargeD0                   : False
+PhysVal.doJet                            : False
+PhysVal.doLLPSecVtx                      : False
+PhysVal.doLRTMuon                        : False
+PhysVal.doMET                            : False
+PhysVal.doMuon                           : False
+PhysVal.doPFlow                          : False
+PhysVal.doTau                            : False
+PhysVal.doTopoCluster                    : False
+PhysVal.doZee                            : False
+PoolSvc.MaxFilesOpen                     : [function]
+PoolSvc.PersSvcPerInputType              : False
+Random.Engine                            : 'dSFMT'
+Random.SeedOffset                        : 0
+Scheduler.AutoLoadUnmetDependencies      : True
+Scheduler.CheckDependencies              : True
+Scheduler.CheckOutputUsage               : False
+Scheduler.DataDepsGraphAlgPattern        : '.*'
+Scheduler.DataDepsGraphFile              : ''
+Scheduler.DataDepsGraphObjectPattern     : '.*'
+Scheduler.EnableVerboseViews             : True
+Scheduler.ShowControlFlow                : False
+Scheduler.ShowDataDeps                   : False
+Scheduler.ShowDataFlow                   : False
+TrackingGeometry.MagneticFileMode        : 6
+TrackingGeometry.MaterialSource          : [function]
+Flag categories that can be loaded dynamically
+Category                  :                 Generator name : Defined in
+Acts                      :                         __acts : AthenaConfiguration/AllConfigFlags.py
+Alpaka                    :                       __alpaka : AthenaConfiguration/AllConfigFlags.py
+AthOnnx                   :                  __onnxruntime : AthenaConfiguration/AllConfigFlags.py
+BField                    :                       __bfield : AthenaConfiguration/AllConfigFlags.py
+BTagging                  :                     __btagging : AthenaConfiguration/AllConfigFlags.py
+CUDA                      :                         __cuda : AthenaConfiguration/AllConfigFlags.py
+Calo                      :                         __calo : AthenaConfiguration/AllConfigFlags.py
+CaloRecGPU                :                      __caloGPU : AthenaConfiguration/AllConfigFlags.py
+CaloRinger                :                   __caloRinger : AthenaConfiguration/AllConfigFlags.py
+DQ                        :                           __dq : AthenaConfiguration/AllConfigFlags.py
+Derivation                :             __commonDerivation : AthenaConfiguration/AllConfigFlags.py
+Derivation.Egamma         :             __egammaDerivation : AthenaConfiguration/AllConfigFlags.py
+Derivation.InDet          :              __indetDerivation : AthenaConfiguration/AllConfigFlags.py
+Derivation.LLP            :                __llpDerivation : AthenaConfiguration/AllConfigFlags.py
+Device                    :                       __device : AthenaConfiguration/AllConfigFlags.py
+DiTau                     :                        __ditau : AthenaConfiguration/AllConfigFlags.py
+Digitization              :                 __digitization : AthenaConfiguration/AllConfigFlags.py
+Egamma                    :                       __egamma : AthenaConfiguration/AllConfigFlags.py
+Generator                 :                   __generators : AthenaConfiguration/AllConfigFlags.py
+HGTD                      :                         __hgtd : AthenaConfiguration/AllConfigFlags.py
+HIP                       :                          __hip : AthenaConfiguration/AllConfigFlags.py
+HeavyIon                  :                           __hi : AthenaConfiguration/AllConfigFlags.py
+ITk                       :                          __itk : AthenaConfiguration/AllConfigFlags.py
+InDet                     :                        __indet : AthenaConfiguration/AllConfigFlags.py
+Jet                       :                          __jet : AthenaConfiguration/AllConfigFlags.py
+LAr                       :                          __lar : AthenaConfiguration/AllConfigFlags.py
+MET                       :                          __met : AthenaConfiguration/AllConfigFlags.py
+Muon                      :                         __muon : AthenaConfiguration/AllConfigFlags.py
+MuonCombined              :                 __muoncombined : AthenaConfiguration/AllConfigFlags.py
+OnlineEventDisplays       :                     __onlineED : AthenaConfiguration/AllConfigFlags.py
+Overlay                   :                      __overlay : AthenaConfiguration/AllConfigFlags.py
+PF                        :                        __pflow : AthenaConfiguration/AllConfigFlags.py
+PerfMon                   :                      __perfmon : AthenaConfiguration/AllConfigFlags.py
+PhysVal.IDPVM             :         createIDPVMConfigFlags : InDetPhysValMonitoring/InDetPhysValFlags.py
+PhysVal.IDTPM.Common      : __createIDTPMTrkAnaConfigFlags : InDetTrackPerfMon/InDetTrackPerfMonFlags.py
+PhysVal.IDTPM.Default     : __createIDTPMTrkAnaConfigFlags : InDetTrackPerfMon/InDetTrackPerfMonFlags.py
+Reco                      :                         __reco : AthenaConfiguration/AllConfigFlags.py
+Sim                       :                   __simulation : AthenaConfiguration/AllConfigFlags.py
+Tau                       :                          __tau : AthenaConfiguration/AllConfigFlags.py
+TestBeam                  :                     __testbeam : AthenaConfiguration/AllConfigFlags.py
+Tile                      :                         __tile : AthenaConfiguration/AllConfigFlags.py
+TrackOverlay              :                 __trackoverlay : AthenaConfiguration/AllConfigFlags.py
+Tracking                  :                     __tracking : AthenaConfiguration/AllConfigFlags.py
+Trigger                   :                      __trigger : AthenaConfiguration/AllConfigFlags.py
+Triton                    :                       __triton : AthenaConfiguration/AllConfigFlags.py
+UFO                       :                          __ufo : AthenaConfiguration/AllConfigFlags.py
+Py:AutoConfigFlags    INFO Obtaining metadata of auto-configuration by peeking into '/eos/user/j/jlai/idtpm_validation/build/C100_FS.ttbar_pu200.AOD.pool.root'
+Py:MetaReader        INFO Current mode used: lite
+Py:MetaReader        INFO Current filenames: ['/eos/user/j/jlai/idtpm_validation/build/C100_FS.ttbar_pu200.AOD.pool.root']
+Py:MetaReader        INFO MetaReader is called with the parameter "unique_tag_info_values" set to True. This is a workaround to remove all duplicate values from "/TagInfo" key
+Py:AutoConfigFlags    INFO Looking into the file in 'peeker' mode as the configuration requires more details: IsDataOverlay 
+Py:MetaReader        INFO Current mode used: lite
+Py:MetaReader        INFO Current filenames: ['/eos/user/j/jlai/idtpm_validation/build/C100_FS.ttbar_pu200.AOD.pool.root']
+Py:MetaReader        INFO MetaReader is called with the parameter "unique_tag_info_values" set to True. This is a workaround to remove all duplicate values from "/TagInfo" key
+Requesting material map for tracking geometry from tag =  AtlasLayerMat_v22_ATLAS-P2-RUN4-03-00-01
+Py:ComponentAccumulator    INFO Event Algorithm Sequences
+Py:ComponentAccumulator    INFO Top sequence 0
+Py:ComponentAccumulator    INFO \__ AthMasterSeq (seq: SEQ AND)
+Py:ComponentAccumulator    INFO    \__ AthAlgEvtSeq (seq: SEQ AND)
+Py:ComponentAccumulator    INFO       \__ AthBeginSeq (seq: SEQ AND)
+Py:ComponentAccumulator    INFO          \__ AthIncFirerAlg/BeginIncFiringAlg (alg) 
+Py:ComponentAccumulator    INFO          \__ IncidentProcAlg/IncidentProcAlg1 (alg) 
+Py:ComponentAccumulator    INFO       \__ AthAllAlgSeq (seq: PAR AND)
+Py:ComponentAccumulator    INFO          \__ AthCondSeq (seq: PAR AND)
+Py:ComponentAccumulator    INFO          \__ AthAlgSeq (seq: PAR AND)
+Py:ComponentAccumulator    INFO             \__ InDetPhysValTruthDecoratorAlg/InDetPhysValTruthDecoratorAlg (alg) 
+Py:ComponentAccumulator    INFO             \__ IDTPM::TruthDecoratorAlg/TruthDecoratorAlg (alg) 
+Py:ComponentAccumulator    INFO             \__ PhysValSequence (seq: SEQ AND)
+Py:ComponentAccumulator    INFO                \__ AthenaMonManager/PhysValMonManager (alg) 
+Py:ComponentAccumulator    INFO       \__ AthEndSeq (seq: SEQ AND)
+Py:ComponentAccumulator    INFO          \__ AthIncFirerAlg/EndIncFiringAlg (alg) 
+Py:ComponentAccumulator    INFO          \__ IncidentProcAlg/IncidentProcAlg2 (alg) 
+Py:ComponentAccumulator    INFO    \__ AthOutSeq (seq: PAR AND)
+Py:ComponentAccumulator    INFO    \__ AthIncFirerAlg/EndAlgorithmsFiringAlg (alg) 
+Py:ComponentAccumulator    INFO    \__ IncidentProcAlg/IncidentProcAlg3 (alg) 
+Py:ComponentAccumulator    INFO Condition Algorithms
+Py:ComponentAccumulator    INFO  \__ CondInputLoader (cond alg)
+Py:ComponentAccumulator    INFO  \__ AtlasFieldMapCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ AtlasFieldCacheCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ ITkPixelAlignCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ ITkPixelDetectorElementCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ ITkStripAlignCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ ITkStripDetectorElementCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ HGTD_DetectorElementCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ LArAlignCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ CaloAlignCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ CaloSuperCellAlignCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ NswPassivationDbAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ MuonDetectorCondAlg (cond alg)
+Py:ComponentAccumulator    INFO  \__ AtlasTrackingGeometryCondAlg (cond alg)
+Py:ComponentAccumulator    INFO Services
+Py:ComponentAccumulator    INFO ['ClassIDSvc', 'AlgContextSvc', 'AuditorSvc', 'StoreGateSvc', 'DetectorStore', 'HistoryStore', 'ConditionStore', 'MessageSvc', 'CoreDumpSvc', 'ExceptionSvc', 'AthEnvironmentSvc', 'AthenaEventLoopMgr', 'PoolSvc', 'AthenaPoolCnvSvc', 'EventPersistencySvc', 'Athena::ROOTMessageFilterSvc', 'MetaDataStore', 'AthenaPoolAddressProviderSvc', 'ProxyProviderSvc', 'EventSelector', 'TrkAnaDefSvc_TrkAnaOffl', 'PlotsDefSvc_TrkAnaOffl', 'IOVDbSvc', 'CondSvc', 'TagInfoMgr', 'InputMetaDataStore', 'MetaDataSvc', 'Athena::DelayedConditionsCleanerSvc', 'Athena::ConditionsCleanerSvc', 'RDBAccessSvc', 'GeoDbTagSvc', 'DetDescrCnvSvc', 'GeoModelSvc', 'AtlasGeometry_EnvelopeDefSvc', 'MuonIdHelperSvc', 'AGDDtoGeoSvc', 'THistSvc']
+Py:ComponentAccumulator    INFO Public Tools
+Py:ComponentAccumulator    INFO [
+Py:ComponentAccumulator    INFO   IOVDbMetaDataTool/IOVDbMetaDataTool,
+Py:ComponentAccumulator    INFO   InDet::BeamPipeBuilderCond/ITkBeamPipeBuilderCond,
+Py:ComponentAccumulator    INFO   Trk::LayerProviderCond/ITkBeamPipeProvider,
+Py:ComponentAccumulator    INFO   InDet::SiLayerBuilderCond/ITkPixelLayerBuilderInnerCond,
+Py:ComponentAccumulator    INFO   Trk::LayerProviderCond/ITkPixelProviderInner,
+Py:ComponentAccumulator    INFO   InDet::SiLayerBuilderCond/ITkPixelLayerBuilderOuterCond,
+Py:ComponentAccumulator    INFO   Trk::LayerProviderCond/ITkPixelProviderOuter,
+Py:ComponentAccumulator    INFO   InDet::SiLayerBuilderCond/ITkStripLayerBuilderCond,
+Py:ComponentAccumulator    INFO   Trk::LayerProviderCond/ITkStripProvider,
+Py:ComponentAccumulator    INFO   Trk::LayerArrayCreator/LayerArrayCreator,
+Py:ComponentAccumulator    INFO   Trk::CylinderVolumeCreator/ITkCylinderVolumeCreator,
+Py:ComponentAccumulator    INFO   HGTD_LayerBuilderCond/HGTD_LayerBuilderCond,
+Py:ComponentAccumulator    INFO   Trk::CylinderVolumeCreator/HGTD_CylinderVolumeCreator,
+Py:ComponentAccumulator    INFO   LAr::LArVolumeBuilder/LArVolumeBuilderCond,
+Py:ComponentAccumulator    INFO   Tile::TileVolumeBuilder/TileVolumeBuilderCond,
+Py:ComponentAccumulator    INFO   Trk::Extrapolator/AtlasExtrapolator,
+Py:ComponentAccumulator    INFO ]
+Py:ComponentAccumulator    INFO Private Tools
+Py:ComponentAccumulator    INFO [
+Py:ComponentAccumulator    INFO ]
+Py:ComponentAccumulator    INFO Auditors
+Py:ComponentAccumulator    INFO ['AlgContextAuditor', 'FPEAuditor']
+Py:ComponentAccumulator    INFO theApp properties
+Py:ComponentAccumulator    INFO   AuditAlgorithms : True
+Py:ComponentAccumulator    INFO   InitializationLoopCheck : False
+Py:ComponentAccumulator    INFO   ExtSvcCreates : False
+Py:ComponentAccumulator    INFO   JobOptionsType : NONE
+Py:ComponentAccumulator    INFO   EvtMax : -1
+Py:ComponentAccumulator    INFO   TopAlg : ['AthSequencer/AthMasterSeq']
+Py:ComponentAccumulator    INFO   PrintAlgsSequence : False
+Py:ComponentAccumulator    INFO   OutputLevel : 3
+Py:ComponentAccumulator    INFO   EventLoop : AthenaEventLoopMgr
+Py:ComponentAccumulator    INFO   EvtSel : EventSelectorAthenaPool/EventSelector
+ApplicationMgr     SUCCESS 
+====================================================================================================================================
+                                                   Welcome to ApplicationMgr (GaudiCoreSvc v41r0)
+                                          running on lxplus951.cern.ch on Wed Dec 16 18:37:57 2026
+====================================================================================================================================
+ApplicationMgr        INFO Application Manager Configured successfully
+Py:ComponentAccumulator    INFO Athena job with pid 1781762
+CoreDumpSvc                                          INFO Handling signals: 11(Segmentation fault) 7(Bus error) 4(Illegal instruction) 6(Aborted) 14(Alarm clock) 
+ClassIDSvc                                           INFO getRegistryEntries: read 7809 CLIDRegistry entries for module ALL
+IOVDbSvc                                             INFO Only 5 POOL conditions files will be open at once
+IOVDbSvc                                             INFO Cache alignment will be done in 3 slices
+IOVDbSvc                                             INFO IOVDbSvc configured to use a CREST database
+IOVDbSvc                                             INFO Global tag: COND-MC21-SDR-RUN4-06 set from joboptions
+2026-12-16 18:37:57 [WARNING] CREST_AUTH_MODE is unset — skipping client authorization
+2026-12-16 18:37:57 [WARNING] CREST_AUTH_MODE is unset — skipping client authorization
+IOVDbFolder                                          INFO Read from meta data only for folder /TagInfo
+2026-12-16 18:37:57 [WARNING] CREST_AUTH_MODE is unset — skipping client authorization
+IOVDbFolder                                          INFO Inputfile tag override disabled for /GLOBAL/BField/Maps
+2026-12-16 18:37:57 [WARNING] CREST_AUTH_MODE is unset — skipping client authorization
+2026-12-16 18:37:57 [WARNING] CREST_AUTH_MODE is unset — skipping client authorization
+2026-12-16 18:37:57 [WARNING] CREST_AUTH_MODE is unset — skipping client authorization
+2026-12-16 18:37:57 [WARNING] CREST_AUTH_MODE is unset — skipping client authorization
+2026-12-16 18:37:57 [WARNING] CREST_AUTH_MODE is unset — skipping client authorization
+IOVDbFolder                                          INFO Crest Tag AtlasLayerMat_v22_ATLAS-P2-RUN4-03-00-00 overridden by job options to AtlasLayerMat_v22_ATLAS-P2-RUN4-03-00-01 for folder /GLOBAL/TrackingGeo/LayerMaterialITK
+2026-12-16 18:37:57 [WARNING] CREST_AUTH_MODE is unset — skipping client authorization
+IOVDbSvc                                             INFO Initialised with 6 connections and 8 folders
+IOVDbSvc                                             INFO Service IOVDbSvc initialised successfully
+IOVDbSvc                                             INFO   AlgTool: ToolSvc.IOVDbMetaDataTool
+MetaDataSvc                                          INFO Initializing MetaDataSvc
+PoolSvc                                              INFO io_register[PoolSvc](xmlcatalog_file:PoolFileCatalog.xml) [ok]
+PoolSvc                                              INFO Setting up FileCatalog and Streams
+PoolSvc                                              INFO Resolved path (via ATLAS_POOLCOND_PATH) is /cvmfs/atlas-condb.cern.ch/repo/conditions//poolcond/PoolFileCatalog.xml
+PoolSvc                                              INFO Unable find catalog apcfile:poolcond/PoolCat_oflcond.xml in $ATLAS_POOLCOND_PATH and $DATAPATH
+PoolSvc                                              INFO POOL WriteCatalog is xmlcatalog_file:PoolFileCatalog.xml
+Domain[ROOT_All]                                     INFO >   Access   DbDomain     NOT_OPEN  [ROOT_All]
+MetaDataSvc                                          INFO Found MetaDataTools = PublicToolHandleArray(['IOVDbMetaDataTool/IOVDbMetaDataTool'])
+/eos/user/j/jlai/idtpm_validation/build/C10...root   INFO ->  Access   DbDatabase   READ      [ROOT_All] A8F52302-F567-11F1-98E2-FA163ED42C2D
+RootDatabase                                         INFO /eos/user/j/jlai/idtpm_validation/build/C100_FS.ttbar_pu200.AOD.pool.root File version:63804
+EventPersistencySvc                                  INFO Added successfully Conversion service AthenaPoolCnvSvc
+MetaDataSvc                                          INFO   AlgTool: ToolSvc.IOVDbMetaDataTool
+IOVDbSvc                                             INFO Folder /TagInfo will be taken from file metadata
+IOVDbSvc                                             INFO Found 4 metadata containers in input file, 1 will be used
+TagInfoMgr                                           INFO   AlgTool: ToolSvc.IOVDbMetaDataTool
+IOVSvc                                               INFO No IOVSvcTool associated with store "StoreGateSvc"
+IOVSvc.IOVSvcTool_StoreGateSvc                       INFO IOVRanges will be checked at every Event
+IOVDbSvc                                             INFO Added taginfo remove for /EXT/DCS/MAGNETS/SENSORDATA
+IOVDbSvc                                             INFO Added taginfo remove for /GLOBAL/BField/Maps
+IOVDbSvc                                             INFO Added taginfo remove for /GLOBAL/TrackingGeo/LayerMaterialITK
+IOVDbSvc                                             INFO Added taginfo remove for /Indet/Align
+IOVDbSvc                                             INFO Added taginfo remove for /LAR/Align
+IOVDbSvc                                             INFO Added taginfo remove for /MDT/MM/PASSIVATION
+IOVDbSvc                                             INFO Added taginfo remove for /TagInfo
+IOVDbSvc                                             INFO Added taginfo remove for /LAR/LArCellPositionShift
+ClassIDSvc                                           INFO getRegistryEntries: read 1749 CLIDRegistry entries for module ALL
+ClassIDSvc                                           INFO getRegistryEntries: read 34 CLIDRegistry entries for module ALL
+GeoModelSvc                                          INFO Explicitly initializing DetDescrCnvSvc
+DetDescrCnvSvc                                       INFO  initializing 
+DetDescrCnvSvc                                       INFO Found DetectorStore service
+DetDescrCnvSvc                                       INFO  filling proxies for detector managers 
+DetDescrCnvSvc                                       INFO  filling address for CaloTTMgr with CLID 117659265 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for CaloMgr with CLID 4548337 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for CaloSuperCellMgr with CLID 241807251 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for CaloIdManager with CLID 125856940 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for IdDict with CLID 2411 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for AtlasID with CLID 164875623 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for PixelID with CLID 2516 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for SCT_ID with CLID 2517 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for PLR_ID with CLID 131939624 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for HGTD_ID with CLID 79264207 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for SiliconID with CLID 129452393 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArEM_ID with CLID 163583365 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArEM_SuperCell_ID with CLID 99488227 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArHEC_ID with CLID 3870484 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArHEC_SuperCell_ID with CLID 254277678 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArFCAL_ID with CLID 45738051 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArFCAL_SuperCell_ID with CLID 12829437 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArMiniFCAL_ID with CLID 79264204 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArOnlineID with CLID 158698068 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for TTOnlineID with CLID 38321944 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArOnline_SuperCellID with CLID 115600394 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArHVLineID with CLID 27863673 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for LArElectrodeID with CLID 80757351 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for TileID with CLID 2901 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for Tile_SuperCell_ID with CLID 49557789 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for TileHWID with CLID 2902 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for TileTBID with CLID 2903 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for MDTIDHELPER with CLID 4170 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for RPCIDHELPER with CLID 4172 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for TGCIDHELPER with CLID 4173 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for STGCIDHELPER with CLID 4174 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for MMIDHELPER with CLID 4175 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for CaloLVL1_ID with CLID 108133391 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for CaloCell_ID with CLID 123500438 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for CaloCell_SuperCell_ID with CLID 128365736 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for CaloDM_ID with CLID 167756483 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for ZdcID with CLID 190591643 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for JTower_ID with CLID 218674799 and storage type 68 to detector store 
+DetDescrCnvSvc                                       INFO  filling address for GTower_ID with CLID 49678914 and storage type 68 to detector store 
+GeoModelSvc.MuonDetectorTool                         INFO Initializing ...
+GeoModelSvc.BeamPipeDetectorTool                     INFO Building Beam Pipe
+GeoModelSvc                                          INFO GeoModelSvc.BeamPipeDetectorTool	 SZ= 704Kb 	 Time = 0S
+EventPersistencySvc                                  INFO Added successfully Conversion service DetDescrCnvSvc
+IdDictDetDescrCnv                                    INFO in initialize
+IdDictDetDescrCnv                                    INFO in createObj: creating a IdDictManager object in the detector store
+IdDictDetDescrCnv                                    INFO IdDictName:  IdDictParser/ATLAS_IDS.xml
+IdDictDetDescrCnv                                    INFO Reading InnerDetector    IdDict file InDetIdDict.xml
+IdDictDetDescrCnv                                    INFO Reading LArCalorimeter   IdDict file IdDictParser/IdDictLArCalorimeter_DC3-05-Comm-01.xml
+IdDictDetDescrCnv                                    INFO Reading TileCalorimeter  IdDict file IdDictParser/IdDictTileCalorimeter.xml
+IdDictDetDescrCnv                                    INFO Reading Calorimeter      IdDict file IdDictParser/IdDictCalorimeter_L1Onl.xml
+IdDictDetDescrCnv                                    INFO Reading MuonSpectrometer IdDict file IdDictParser/IdDictMuonSpectrometer_R.09.03.xml
+IdDictDetDescrCnv                                    INFO Reading ForwardDetectors IdDict file IdDictParser/IdDictForwardDetectors.xml
+Bad field index for strip index 8 in dictionary InnerDetector region #114 group sct tag  size 7
+Bad field index for barrel_endcap index 2 in dictionary InnerDetector region #123 group plr tag  size 3
+Bad field index for disk index 3 in dictionary InnerDetector region #123 group plr tag  size 4
+Bad field index for phi_module index 4 in dictionary InnerDetector region #123 group plr tag  size 5
+Bad field index for eta_module index 5 in dictionary InnerDetector region #123 group plr tag  size 6
+Bad field index for phi_index index 6 in dictionary InnerDetector region #123 group plr tag  size 7
+Bad field index for eta_index index 7 in dictionary InnerDetector region #123 group plr tag  size 8
+IdDictDetDescrCnv                                    INFO Found id dicts:
+IdDictDetDescrCnv                                    INFO Using dictionary tag: <no tag>
+IdDictDetDescrCnv                                    INFO Dictionary ATLAS                version default              DetDescr tag (using default) file 
+IdDictDetDescrCnv                                    INFO Dictionary Calorimeter          version default              DetDescr tag CaloIdentifier-LVL1-02 file IdDictParser/IdDictCalorimeter_L1Onl.xml
+IdDictDetDescrCnv                                    INFO Dictionary ForwardDetectors     version default              DetDescr tag ForDetIdentifier-00       file IdDictParser/IdDictForwardDetectors.xml
+IdDictDetDescrCnv                                    INFO Dictionary InnerDetector        version P2-RUN4              DetDescr tag (using default) file InDetIdDict.xml
+IdDictDetDescrCnv                                    INFO Dictionary LArCalorimeter       version fullAtlas            DetDescr tag LArIdentifier-DC3-05-Comm file IdDictParser/IdDictLArCalorimeter_DC3-05-Comm-01.xml
+IdDictDetDescrCnv                                    INFO Dictionary LArElectrode         version fullAtlas            DetDescr tag (using default) file 
+IdDictDetDescrCnv                                    INFO Dictionary LArHighVoltage       version fullAtlas            DetDescr tag (using default) file 
+IdDictDetDescrCnv                                    INFO Dictionary MuonSpectrometer     version R.09.03              DetDescr tag MuonIdentifier-16         file IdDictParser/IdDictMuonSpectrometer_R.09.03.xml
+IdDictDetDescrCnv                                    INFO Dictionary TileCalorimeter      version fullAtlasAndTestBeam DetDescr tag TileIdentifier-00         file IdDictParser/IdDictTileCalorimeter.xml
+PixelID                                              INFO Initialize from dictionary
+GeoModelSvc.ITk::PixelDetectorTool                   INFO Trying new ITkPixel database location.
+GeoModelSvc.ITk::PixelDetectorTool                   INFO Using PixelXDD-03-00 from ATLAS tag ATLAS-P2-RUN4-03-00-01
+GeoModelSvc.ITk::PixelDetectorTool                   INFO Getting ITkPixel GeoModelXml description from the geometry database
+Transcoded it
+Parsed it
+Database string successfully parsed.
+GeoModelXML-INFO: Set up detector geometry from db-string 
+which adds sub-detector ITk_Pixel
+GeoModelXML-INFO: LogLevel set to 3
+GeoModelSvc.ITk::PixelDetectorTool                   INFO 
+
+Pixel Numerology:
+===============
+
+Number of parts is 3
+GeoModelSvc.ITk::PixelDetectorTool                   INFO 
+GeoModelSvc.ITk::PixelDetectorTool                   INFO Total number of wafers added is 9164
+GeoModelSvc.ITk::PixelDetectorTool                   INFO Total number of wafer identifiers is 9164
+GeoModelSvc.ITk::PixelDetectorTool                   INFO Max. eta cells is 800
+GeoModelSvc.ITk::PixelDetectorTool                   INFO Max. phi cells is 768
+GeoModelSvc.ITk::PixelDetectorTool                   INFO End of numerology
+
+GeoModelSvc                                          INFO GeoModelSvc.ITk::PixelDetectorTool	 SZ= 52524Kb 	 Time = 0.38S
+SCT_ID                                               INFO initialize_from_dictionary
+GeoModelSvc.ITk::StripDetectorTool                   INFO Trying new ITkStrip database location.
+GeoModelSvc.ITk::StripDetectorTool                   INFO Using StripXDD-03-00 from ATLAS tag ATLAS-P2-RUN4-03-00-01
+GeoModelSvc.ITk::StripDetectorTool                   INFO Getting ITkStrip GeoModelXml description from the geometry database
+Transcoded it
+Parsed it
+Database string successfully parsed.
+GeoModelXML-INFO: Set up detector geometry from db-string 
+which adds sub-detector LTF Strip layout
+GeoModelXML-INFO: LogLevel set to 3
+GeoModelSvc.ITk::StripDetectorTool                   INFO 
+
+SCT Numerology:
+===============
+
+Number of parts is 3
+
+GeoModelSvc.ITk::StripDetectorTool                   INFO 
+GeoModelSvc.ITk::StripDetectorTool                   INFO Total number of wafers added is 49536
+GeoModelSvc.ITk::StripDetectorTool                   INFO Total number of wafer identifiers is 49536
+GeoModelSvc.ITk::StripDetectorTool                   INFO Max. eta cells is 1
+GeoModelSvc.ITk::StripDetectorTool                   INFO Max. phi cells is 1536
+GeoModelSvc.ITk::StripDetectorTool                   INFO Max. no. strips is 1536
+GeoModelSvc.ITk::StripDetectorTool                   INFO End of numerology
+
+GeoModelSvc                                          INFO GeoModelSvc.ITk::StripDetectorTool	 SZ= 123676Kb 	 Time = 1.11S
+HGTD_IDDetDescrCnv                                   INFO in createObj: creating a HGTD_ID helper object in the detector store
+HGTD_ID                                              INFO Initialize from dictionary
+GeoModelSvc.HGTD_GMX_DetectorTool                    INFO Using HGTDXDD-03-01 from ATLAS tag ATLAS-P2-RUN4-03-00-01
+HGTD_DetectorManager                                 INFO HGTD_DetectorManager initialized
+GeoModelSvc.HGTD_GMX_DetectorTool                    INFO Getting HGTD GeoModelXml description from the geometry database
+Transcoded it
+Parsed it
+Database string successfully parsed.
+GeoModelXML-INFO: Set up detector geometry from db-string 
+which adds sub-detector HGTD
+GeoModelXML-INFO: LogLevel set to 3
+GeoModelSvc                                          INFO GeoModelSvc.HGTD_GMX_DetectorTool	 SZ= 26672Kb 	 Time = 0.29S
+LArElectrodeIDDetDescrCnv                            INFO in createObj: creating a LArElectrodeID helper object in the detector store
+LArElectrodeID                                       INFO  => initialize_from_dictionary()
+LArHVLineIDDetDescrCnv                               INFO in createObj: creating a LArHVLineID helper object in the detector store
+LArHVLineID                                          INFO  => initialize_from_dictionary()
+LArHVLineID                                          INFO  => initialize_from_dictionary(dict_mgr) =0
+LArHVLineID                                          INFO Register_dict_tag of LArHighVoltage is OK
+LArHVLineID                                          INFO setDictVersion of LArHighVoltage is OK
+LArHVLineID                                          INFO [initLevelsFromDict] m_dict OK ...
+LArHVLineID                                          INFO [initialize_from_dictionary] >  HV line range -> 11/1/48:79/0:15 | 11/1/148:179/0:15 | 11/1/80:93/0:7 | 11/1/180:193/0:7 | 11/1/200:231/0:15 | 11/1/232:263/0:15 | 11/1/296,297,306,307/0:15 | 11/1/299,304,305,308,309/0:15 | 11/1/264:279/0:15 | 11/1/280:295/0:15 | 11/1/0:47/0:15 | 11/1/320:322/0:15 | 11/1/100:147/0:15 | 11/1/324,325/0:15 | 11/1/312:315/0:15 | 11/1/316:319/0:15 | 11/1/300:303/0:15 | 11/1/310,311/0:15 | 11/1/323/0:15 | 11/1/326,327/0:15 | 11/1/94:99/0:15 | 11/1/194:199/0:15
+LArHVLineID                                          INFO [init_hashes()] > Hvline_size= 5008
+GeoModelSvc.LArDetectorToolNV                        INFO Keys for LAr are ATLAS-P2-RUN4-03-00-01  ATLAS
+GeoModelSvc.LArDetectorToolNV                        INFO Building LAr version LAr-Revised-20 while ATLAS version is ATLAS-P2-RUN4-03-00-01
+GeoModelSvc.LArDetectorToolNV                        INFO LAr Geometry Options:
+GeoModelSvc.LArDetectorToolNV                        INFO   Sagging           = false
+GeoModelSvc.LArDetectorToolNV                        INFO   Barrel            = ON
+GeoModelSvc.LArDetectorToolNV                        INFO   Endcap            = ON
+BarrelConstruction                                   INFO Getting primary numbers for ATLAS, ATLAS-P2-RUN4-03-00-01
+BarrelConstruction                                   INFO   Makes detailed absorber sandwich  ? 1 1
+BarrelConstruction                                   INFO   Use sagging in geometry  ? 0
+EMECConstruction                                     INFO multi-layered version of absorbers activated, parameter value is 1
+EMECConstruction                                     INFO activating LAr::EMEC::Pos::InnerWheel
+EMECConstruction                                     INFO activating LAr::EMEC::Pos::OuterWheel
+EndcapDMConstruction                                 INFO Start building EC electronics geometry
+EMECConstruction                                     INFO multi-layered version of absorbers activated, parameter value is 1
+EMECConstruction                                     INFO activating LAr::EMEC::Neg::InnerWheel
+EMECConstruction                                     INFO activating LAr::EMEC::Neg::OuterWheel
+EndcapDMConstruction                                 INFO Start building EC electronics geometry
+GeoModelSvc                                          INFO GeoModelSvc.LArDetectorToolNV	 SZ= 14108Kb 	 Time = 0.28S
+GeoModelSvc.TileDetectorTool                         INFO  Entering TileDetectorTool::create()
+TileDddbManager                                      INFO m_tag = ATLAS-P2-RUN4-03-00-01
+TileDddbManager                                      INFO n_tiglob = 5
+TileDddbManager                                      INFO n_timod = 320
+TileDddbManager                                      INFO n_cuts = 9
+TileDddbManager                                      INFO n_saddle = 1
+TileDddbManager                                      INFO n_tilb = 20
+TileDddbManager                                      INFO n_tileSwitches = 1
+ClassIDSvc                                           INFO getRegistryEntries: read 4097 CLIDRegistry entries for module ALL
+TileHWIDDetDescrCnv                                  INFO in createObj: creating a TileHWID helper object in the detector store
+TileHWID                                             INFO initialize_from_dictionary 
+ClassIDSvc                                           INFO getRegistryEntries: read 9 CLIDRegistry entries for module ALL
+LArMiniFCAL_ID                                       INFO initialize_from_dict - LArCalorimeter dictionary does NOT contain miniFCAL description. Unable to initialize LArMiniFCAL_ID.
+GeoModelSvc.TileDetectorTool                         INFO Ushape parameter from database is: 1
+GeoModelSvc.TileDetectorTool                         INFO Glue parameter from database is: 1
+GeoModelSvc.TileDetectorTool                         INFO PVT parameter from database is: 1
+GeoModelSvc.TileDetectorTool                         INFO Steel parameter from database is: 1
+GeoModelSvc.TileDetectorTool                         INFO CsTube parameter from database is: 0
+GeoModelSvc.TileDetectorTool                         INFO  Entering TileAtlasFactory::create()
+GeoModelSvc.TileDetectorTool                         INFO  Tile Geometry with Saddle supports, starting from TileCal-CSC-02 xxx
+GeoModelSvc.TileDetectorTool                         INFO  Positioning barrel with translation 0
+GeoModelSvc.TileDetectorTool                         INFO  Positioning positive barrel finger with translation 3035.25
+GeoModelSvc.TileDetectorTool                         INFO  Positioning negative barrel finger with translation -3030.25
+GeoModelSvc.TileDetectorTool                         INFO  Positioning positive ext.barrel with translation 4854.75
+GeoModelSvc.TileDetectorTool                         INFO  Positioning positive ext.barrel finger with translation ztrans= 6338.5
+GeoModelSvc.TileDetectorTool                         INFO  Positioning positive ext.barrel saddle with translation ztrans= 6192.5
+GeoModelSvc.TileDetectorTool                         INFO  Positive ITC envelope parameters: PLUG1  Rmin= 3438.85 Rmax= 4250 dzITC1= 154.5
+GeoModelSvc.TileDetectorTool                         INFO                                    PLUG2  Rmin= 2981 Rmax= 3440 dzITC2= 47.425
+GeoModelSvc.TileDetectorTool                         INFO  Positioning positive ITC with translation 3405
+GeoModelSvc.TileDetectorTool                         INFO  Positioning positive Gap with translation 3552
+GeoModelSvc.TileDetectorTool                         INFO  Positioning positive Crack with translation 3536
+GeoModelSvc.TileDetectorTool                         INFO  Positioning negative ext.barrel with translation ztrans -4854.75
+GeoModelSvc.TileDetectorTool                         INFO  Positioning negative ext.barrel finger with translation ztrans= -6338.5
+GeoModelSvc.TileDetectorTool                         INFO  Positioning negative ext.barrel saddle with translation ztrans= -6192.5
+GeoModelSvc.TileDetectorTool                         INFO  Negative ITC envelope parameters: PLUG1  Rmin= 3438.85 Rmax= 4250 dzITC1= 154.5
+GeoModelSvc.TileDetectorTool                         INFO                                    PLUG2  Rmin= 2981 Rmax= 3440 dzITC2= 47.425
+GeoModelSvc.TileDetectorTool                         INFO  Positioning negative ITC with translation -3405
+GeoModelSvc.TileDetectorTool                         INFO  Positioning negative Gap with translation -3552
+GeoModelSvc.TileDetectorTool                         INFO  Positioning negative Crack with translation -3536
+GeoModelSvc.TileDetectorTool                         INFO  Global positioning of barrel with rotation (0,0,0)) and translation (0,0,0) Gaudi::Units::cm
+GeoModelSvc.TileDetectorTool                         INFO  Global positioning of positive ext.barrel with rotation (0,0,0)) and translation (0,0,0) Gaudi::Units::cm
+GeoModelSvc.TileDetectorTool                         INFO  Global positioning of negative ext.barrel with rotation (0,0,0)) and translation (0,0,1) Gaudi::Units::cm
+TileDetDescrManager                                  INFO Entering create_elements()
+GeoModelSvc                                          INFO GeoModelSvc.TileDetectorTool	 SZ= 9876Kb 	 Time = 0.11S
+GeoModelSvc.MuonDetectorTool                         INFO create MuonDetectorTool
+GeoModelSvc.MuonDetectorTool                         INFO (from GeoModelSvc)    AtlasVersion = <ATLAS-P2-RUN4-03-00-01>  MuonVersion = <>
+GeoModelSvc.MuonDetectorTool                         INFO Keys for Muon Switches are  (key) ATLAS-P2-RUN4-03-00-01 (node) ATLAS
+MuonGeoModel                                         INFO MuonDetectorFactory - constructor  MuonSystem OuterRadius 13000 Length 22030
+GeoModelSvc.MuonDetectorTool                         INFO (from GeoModelSvc) in AtlasVersion = <ATLAS-P2-RUN4-03-00-01>  default MuonVersion is <MuonSpectrometer-R.09.06>
+GeoModelSvc.MuonDetectorTool                         INFO Properties have been set as follows: 
+GeoModelSvc.MuonDetectorTool                         INFO     LayoutName                     R
+GeoModelSvc.MuonDetectorTool                         INFO     IncludeCutouts                  'IncludeCutouts':False
+GeoModelSvc.MuonDetectorTool                         INFO     IncludeCutoutsBog               'IncludeCutoutsBog':False
+GeoModelSvc.MuonDetectorTool                         INFO     IncludeCtbBis                   'IncludeCtbBis':False
+GeoModelSvc.MuonDetectorTool                         INFO     MinimalGeoFlag                  'MinimalGeoFlag':0
+GeoModelSvc.MuonDetectorTool                         INFO     EnableCscIntAlignmentFromGM     'UseIlinesFromGM':False
+MdtIdHelper                                          INFO MultiRange built successfully to Technology: MultiRange size is 211
+MdtIdHelper                                          INFO MultiRange built successfully to detector element: Multilayer MultiRange size is 249
+MdtIdHelper                                          INFO MultiRange built successfully to tube: MultiRange size is 249
+MdtIdHelper                                          INFO Initializing MDT hash indices ... 
+MdtIdHelper                                          INFO The element hash max is 1100
+MdtIdHelper                                          INFO The detector element hash max is 2160
+MdtIdHelper                                          INFO Initializing MDT hash indices for finding neighbors ... 
+RpcIdHelper                                          INFO MultiRange built successfully to doubletR: MultiRange size is 249
+RpcIdHelper                                          INFO MultiRange built successfully to detectorElement: DetectorElement MultiRange size is 249
+RpcIdHelper                                          INFO MultiRange built successfully to rpcStrip: MultiRange size is 249
+RpcIdHelper                                          INFO Initializing RPC hash indices ... 
+RpcIdHelper                                          INFO The element hash max is 608
+RpcIdHelper                                          INFO The detector element hash max is 1138
+RpcIdHelper                                          INFO Initializing RPC hash indices for finding neighbors ... 
+TgcIdHelper                                          INFO MultiRange built successfully to Technology: MultiRange size is 211
+TgcIdHelper                                          INFO MultiRange built successfully to detector element: Multilayer MultiRange size is 211
+TgcIdHelper                                          INFO MultiRange built successfully to channel: MultiRange size is 249
+TgcIdHelper                                          INFO Initializing TGC hash indices ... 
+TgcIdHelper                                          INFO The element hash max is 1530
+TgcIdHelper                                          INFO The detector element hash max is 1530
+TgcIdHelper                                          INFO Initializing TGC hash indices for finding neighbors ... 
+sTgcIdHelper                                         INFO MultiRange built successfully to Technology: MultiRange size is 211
+sTgcIdHelper                                         INFO MultiRange built successfully to detector element: Multilayer MultiRange size is 241
+sTgcIdHelper                                         INFO MultiRange built successfully to channel: MultiRange size is 249
+sTgcIdHelper                                         INFO Initializing sTGC hash indices ... 
+sTgcIdHelper                                         INFO The element hash max is 96
+sTgcIdHelper                                         INFO The detector element hash max is 192
+sTgcIdHelper                                         INFO Initializing sTGC hash indices for finding neighbors ... 
+MmIdHelper                                           INFO MultiRange built successfully to Technology: MultiRange size is 211
+MmIdHelper                                           INFO MultiRange built successfully to detector element: Multilayer MultiRange size is 245
+MmIdHelper                                           INFO MultiRange built successfully to channel: MultiRange size is 249
+MmIdHelper                                           INFO Initializing MicroMegas hash indices ... 
+MmIdHelper                                           INFO The element hash max is 64
+MmIdHelper                                           INFO The detector element hash max is 128
+MmIdHelper                                           INFO Initializing MicroMegas hash indices for finding neighbors ... 
+MuGM:MuonFactory                                     INFO MuonLayout set to <R.09.00> = Development version for DC3 - infrastructures 
+MuGM:MuonFactory                                     INFO                    BOG cutouts are activated 1 , all other cutouts are disabled 1
+MuGM:MuonFactory                                     INFO Manager created for geometry version R.09.00 from DB MuonVersion <MuonSpectrometer-R.09.06>
+MuonGeoModel.MYSQL                                   INFO GeometryVersion set to <R.09.00>
+MuGM:MuonFactory                                     INFO MDTIDHELPER retrieved from DetStore
+MuGM:MuonFactory                                     INFO RPCIDHELPER retrieved from DetStore
+MuGM:MuonFactory                                     INFO TGCIDHELPER retrieved from DetStore
+MuGM:MuonFactory                                     INFO STGCIDHELPER retrieved from DetStore
+MuGM:MuonFactory                                     INFO MMIDHELPER retrieved from DetStore
+MuGM:MuonFactory                                     INFO  **************** MuonDetectorFactory001 ************************
+MuGM:MuonFactory                                     INFO  *** Start building the Muon Geometry Tree **********************
+MuGM:RDBReadAtlas                                    INFO Start retrieving dbObjects with tag = <ATLAS-P2-RUN4-03-00-01> node <ATLAS>
+MuGM:RDBReadAtlas                                    INFO No XtomoData table in Oracle
+MuGM:RDBReadAtlas                                    INFO No Ascii aszt input found: looking for A-lines in ORACLE
+MuGM:RDBReadAtlas                                    INFO ASZT table found in Oracle
+MuGM:RDBReadAtlas                                    INFO ASZT size is 32
+MuGM:RDBReadAtlas                                    INFO No Ascii iacsc input found: looking for A-lines in ORACLE
+MuGM:RDBReadAtlas                                    INFO No ISZT table in Oracle
+MuGM:RDBReadAtlas                                    INFO Access granted for all dbObjects needed by muon detectors
+MuonGeoModel.MYSQL                                   INFO LayoutName (from DBAM) set to <R.09>  -- relevant for CTB2004
+MuGM:ProcStations                                    INFO  Processing Stations and Components
+MuGM:ProcStations                                    INFO  Processing Stations and Components DONE
+MuGM:RDBReadAtlas                                    INFO nMDT 14 nCSC 2 nTGC 22 nRPC 29
+MuGM:RDBReadAtlas                                    INFO nDED 2 nSUP 4 nSPA 2
+MuGM:RDBReadAtlas                                    INFO nCHV 7 nCRO 7 nCMI 6 nLBI 6
+MuGM:ProcPosition                                    INFO  *** N. of stations positioned in the setup 220
+MuGM:ProcPosition                                    INFO  *** N. of stations described in mysql      230
+MuGM:ProcPosition                                    INFO  *** N. of types  28 size of jtypvec 28
+MuGM:ProcPosition                                    INFO  *** : 230 kinds of stations (type*sub_type) 
+MuGM:ProcPosition                                    INFO  *** : 1590 physical stations in space - according to the MuonDD DataBase
+MuGM:ProcCutouts                                     INFO  Processing Cutouts for geometry layout R.09
+MuGM:ProcCutouts                                     INFO  Processing Cutouts DONE
+MuGM:RDBReadAtlas                                    INFO  ProcessTGCreadout - version 7 wirespacing 1.8
+MuGM:RDBReadAtlas                                    INFO Intermediate Objects built from primary numbers
+MuGM:MuonFactory                                     INFO  theMaterialManager retrieven successfully from the DetStore
+MuGM:MuonFactory                                     INFO MuonSystem description from OracleTag=<ATLAS-P2-RUN4-03-00-01> and node=<ATLAS>
+MuGM:MuonFactory                                     INFO  TreeTop added to the Manager
+MuGM:MuonFactory                                     INFO  Muon Layout R.09.00
+MuGM:MuonFactory                                     INFO Fine Clash Fixing disabled: (should be ON/OFF for Simulation/Reconstruction)
+MuGM:MuonFactory                                     INFO  **************** MuonDetectorFactory001 ****************************
+MuGM:MuonFactory                                     INFO  *** The Muon Chamber Geometry Tree is built with 
+MuGM:MuonFactory                                     INFO  *** 1590 child volumes 
+MuGM:MuonFactory                                     INFO  *** 1777 independent elements and 
+MuGM:MuonFactory                                     INFO  *** 10871 elements cloned or shared 
+MuGM:MuonFactory                                     INFO  *** 220 kinds of stations
+MuGM:MuonFactory                                     INFO  *** 1590 stations with alignable transforms
+MuGM:MuonFactory                                     INFO  *** 140 stations are described as Assemblies
+MuGM:MuonFactory                                     INFO  *** 1590 MuonStations 
+MuGM:MuonFactory                                     INFO  *** 	 2156 MDT Readout Elements 	 0 MDT Detector Elements 
+MuGM:MuonFactory                                     INFO  *** 	 0 CSC Readout Elements 	 0 CSC Detector Elements 
+MuGM:MuonFactory                                     INFO  *** 	 1138 RPC Readout Elements 	 0 RPC Detector Elements 
+MuGM:MuonFactory                                     INFO  *** 	 1530 TGC Readout Elements 	 0 TGC Detector Elements 
+MuGM:MuonFactory                                     INFO  ********************************************************************
+MuGM:MuonFactory                                     INFO  *** Inert Material built according to DB switches and config. ****** 
+MuGM:MuonFactory                                     INFO  *** The Muon Geometry Tree has 1590 child vol.s in total ********
+MuGM:MuonFactory                                     INFO  ********************************************************************
+
+MGM::MuonDetectorManager                             INFO Filling cache
+GeoModelSvc                                          INFO GeoModelSvc.MuonDetectorTool	 SZ= 229868Kb 	 Time = 0.52S
+GeoModelSvc                                          INFO   AlgTool: GeoModelSvc.BeamPipeDetectorTool
+GeoModelSvc                                          INFO   AlgTool: GeoModelSvc.ITk::PixelDetectorTool
+GeoModelSvc                                          INFO   AlgTool: GeoModelSvc.ITk::StripDetectorTool
+GeoModelSvc                                          INFO   AlgTool: GeoModelSvc.HGTD_GMX_DetectorTool
+GeoModelSvc                                          INFO   AlgTool: GeoModelSvc.LArDetectorToolNV
+GeoModelSvc                                          INFO   AlgTool: GeoModelSvc.TileDetectorTool
+GeoModelSvc                                          INFO   AlgTool: GeoModelSvc.MuonDetectorTool
+AGDDtoGeoSvc                                         INFO  this is AGDDtoGeoSvc::initialize()
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  initializing AGDD builder
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  XML file 
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ---------
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  Sections 
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ---------
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  Volumes 
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ---------
+AGDDtoGeoSvc.MuonSpectrometer                        INFO MuonAGDDTool::initialize
+AGDDtoGeoSvc.MuonSpectrometer                        INFO AGDDtoGeoSvc.MuonSpectrometer::construct()
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  Reading AGDD2GeoSwitches flags 
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> ECT_Toroids
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> BAR_Toroid
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> Feet
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> RailAssembly
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> JFSH_Shield
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> JTSH_Shield
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> pp2
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> MBAP_AccessPlatform
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> MBWH_BigWheels
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> SADL_CalorimeterSaddle
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> TBWH_BigWheels
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> TGC3_BigWheels
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> TGC1_BigWheels
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> MDTRail
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> servicesAtZ0
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> HFTruckRail
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> RUN2_Services
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  ----> JDSH_Shield_NSW
+AGDDtoGeoSvc.MuonSpectrometer                        INFO  now reading AGDD blob 
+AGDDtoGeoSvc.NewSmallWheel                           INFO  initializing AGDD builder
+AGDDtoGeoSvc.NewSmallWheel                           INFO  XML file 
+AGDDtoGeoSvc.NewSmallWheel                           INFO  ---------
+AGDDtoGeoSvc.NewSmallWheel                           INFO  Sections 
+AGDDtoGeoSvc.NewSmallWheel                           INFO  ---------
+AGDDtoGeoSvc.NewSmallWheel                           INFO  Volumes 
+AGDDtoGeoSvc.NewSmallWheel                           INFO  	 volume NewSmallWheel
+AGDDtoGeoSvc.NewSmallWheel                           INFO  ---------
+AGDDtoGeoSvc.NewSmallWheel                           INFO NSWAGDDTool::initialize
+AGDDtoGeoSvc.NewSmallWheel                           INFO AGDDtoGeoSvc.NewSmallWheel::construct()
+AGDDtoGeoSvc.NewSmallWheel                           INFO  trying to parse data base content 
+AGDDtoGeoSvc.NewSmallWheel                           INFO 	 Building NSW Readout Geometry 
+AGDDtoGeoSvc                                         INFO   AlgTool: AGDDtoGeoSvc.MuonSpectrometer
+AGDDtoGeoSvc                                         INFO   AlgTool: AGDDtoGeoSvc.NewSmallWheel
+AthenaEventLoopMgr                                   INFO Initializing AthenaEventLoopMgr
+ClassIDSvc                                           INFO getRegistryEntries: read 7829 CLIDRegistry entries for module ALL
+CondInputLoader                                      INFO Initializing CondInputLoader...
+AthDictLoaderSvc                                     INFO in initialize...
+AthDictLoaderSvc                                     INFO acquired Dso-registry
+ClassIDSvc                                           INFO getRegistryEntries: read 11 CLIDRegistry entries for module ALL
+CondInputLoader                                      INFO Adding base classes:
+  +  ( 'AlignableTransformContainer' , 'ConditionStore+/Indet/Align' )   -> no bases
+  +  ( 'CaloRec::CaloCellPositionShift' , 'ConditionStore+LArCellPositionShift' )   -> no bases
+  +  ( 'CondAttrListCollection' , 'ConditionStore+/EXT/DCS/MAGNETS/SENSORDATA' )   ->
+  +  ( 'CondAttrListCollection' , 'ConditionStore+/GLOBAL/BField/Maps' )   ->
+  +  ( 'CondAttrListCollection' , 'ConditionStore+/MDT/MM/PASSIVATION' )   ->
+  +  ( 'DetCondKeyTrans' , 'ConditionStore+/LAR/Align' )   ->
+  +  ( 'Trk::LayerMaterialMap' , 'ConditionStore+/GLOBAL/TrackingGeo/LayerMaterialITK' )   -> no bases
+CondInputLoader                                      INFO Will create WriteCondHandle dependencies for the following DataObjects:
+    +  ( 'AlignableTransformContainer' , 'ConditionStore+/Indet/Align' ) 
+    +  ( 'CaloRec::CaloCellPositionShift' , 'ConditionStore+LArCellPositionShift' ) 
+    +  ( 'CondAttrListCollection' , 'ConditionStore+/EXT/DCS/MAGNETS/SENSORDATA' ) 
+    +  ( 'CondAttrListCollection' , 'ConditionStore+/GLOBAL/BField/Maps' ) 
+    +  ( 'CondAttrListCollection' , 'ConditionStore+/MDT/MM/PASSIVATION' ) 
+    +  ( 'DetCondKeyTrans' , 'ConditionStore+/LAR/Align' ) 
+    +  ( 'Trk::LayerMaterialMap' , 'ConditionStore+/GLOBAL/TrackingGeo/LayerMaterialITK' ) 
+AtlasFieldMapCondAlg                                 INFO Initialize: Will update the field map from conditions
+AtlasFieldCacheCondAlg                               INFO Initialize: Will update current from conditions
+AtlasFieldCacheCondAlg                               INFO Initialize: useDCS, useSoleCurrent, useToroCurrent. 1,  'UseSoleCurrent':7730,  'UseToroCurrent':20400 LockMapCurrents 0
+ClassIDSvc                                           INFO getRegistryEntries: read 78 CLIDRegistry entries for module ALL
+CaloSuperCellAlignCondAlg.CaloSuperCellIDTool        INFO Done with initIDMap
+MuonDetectorCondAlg.MuonDetectorTool                 INFO Initializing ...
+MuonDetectorCondAlg                                  INFO Initialize successful --  'applyALines':False,  'applyBLines':False, 'applyILines':False, 'applyMdtAsBuilt':False, 'applyNswAsBuilt':False, 'applyMmPassivation':True, 'applysTGCAsBuilt':False
+AtlasGeometry_EnvelopeDefSvc                         INFO Initializing ...
+AtlasGeometry_EnvelopeDefSvc                         INFO No entries for table 'ITkEnvelope' in Detector Description Database (DDDB). Maybe you are using Python-based envelope definitions...
+AtlasGeometry_EnvelopeDefSvc                         INFO Unable to retrieve envelope definitions from DDDB. Enabling Python-based fallback definitions.
+AtlasGeometry_EnvelopeDefSvc                         INFO Sucessfully read Python-based envelope definition for 'ITkEnvelope'.
+AtlasGeometry_EnvelopeDefSvc                         INFO No entries for table 'BeamPipeEnvelope' in Detector Description Database (DDDB). Maybe you are using Python-based envelope definitions...
+AtlasGeometry_EnvelopeDefSvc                         INFO Sucessfully read Python-based envelope definition for 'BeamPipeEnvelope'.
+AtlasGeometry_EnvelopeDefSvc                         INFO No entries for table 'CaloEnvelope' in Detector Description Database (DDDB). Maybe you are using Python-based envelope definitions...
+AtlasGeometry_EnvelopeDefSvc                         INFO Sucessfully read Python-based envelope definition for 'CaloEnvelope'.
+AtlasGeometry_EnvelopeDefSvc                         INFO No entries for table 'MuonEnvelope' in Detector Description Database (DDDB). Maybe you are using Python-based envelope definitions...
+AtlasGeometry_EnvelopeDefSvc                         INFO Sucessfully read Python-based envelope definition for 'MuonEnvelope'.
+AtlasGeometry_EnvelopeDefSvc                         INFO No entries for table 'CavernEnvelope' in Detector Description Database (DDDB). Maybe you are using Python-based envelope definitions...
+AtlasGeometry_EnvelopeDefSvc                         INFO Sucessfully read Python-based envelope definition for 'CavernEnvelope'.
+AtlasGeometry_EnvelopeDefSvc                         INFO Initialize successful.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO Retrieved tool LayerArrayCreator = PublicToolHandle('Trk::LayerArrayCreator/LayerArrayCreator')
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO initialize() succesful
+AtlasTrackingGe...HGTD_TrackingGeometryBuilderCond   INFO initialize() succesful
+AtlasTrackingGeometryCondAlg.AtlasGeometryBuilder    INFO Retrieved tool HGTD_TrackingGeometryBuilder = PrivateToolHandle('HGTD_TrackingGeometryBuilderCond/HGTD_TrackingGeometryBuilderCond')
+AtlasTrackingGeo...CaloTrackingGeometryBuilderCond   INFO Retrieved tool TrackingVolumeArrayCreator = PublicToolHandle('Trk::TrackingVolumeArrayCreator/TrackingVolumeArrayCreator')
+AtlasTrackingGeo...CaloTrackingGeometryBuilderCond   INFO Retrieved tool TrackingVolumeCreator = PublicToolHandle('Trk::CylinderVolumeCreator/TrackingVolumeCreator')
+ClassIDSvc                                           INFO getRegistryEntries: read 2924 CLIDRegistry entries for module ALL
+CaloDM_ID                                            INFO initialize_from_dictionary
+ToolSvc.LArVolumeBuilderCond...LArRecoMaterialTool   INFO  Entering method ScanTree() 
+ToolSvc.LArVolumeBuilderCond...LArRecoMaterialTool   INFO  LArRecoMaterialTool successfully initialized 
+ToolSvc.LArVolumeBuilderCo...LArRecoSimpleGeomTool   INFO DecodeVersionKey found : ATLAS-P2-RUN4-03-00-01 ATLAS-P2-RUN4-03-00-01
+ToolSvc.LArVolumeBuilderCo...LArRecoSimpleGeomTool   INFO LAr simplified geometry will use : ATLAS-P2-RUN4-03-00-01 ATLAS
+ToolSvc.LArVolumeBuilderCo...LArRecoSimpleGeomTool   INFO  did access RDBAccessSvc 
+ToolSvc.LArVolumeBuilderCo...LArRecoSimpleGeomTool   INFO  LArRecoSimpleGeomTool successfully initialized 
+AtlasTrackingGeo...CaloTrackingGeometryBuilderCond   INFO Retrieved tool LArVolumeBuilder = PublicToolHandle('LAr::LArVolumeBuilder/LArVolumeBuilderCond')
+ToolSvc.TileVolumeBuilderCond                        INFO Retrieved tool TrackingVolumeCreator = PublicToolHandle('Trk::CylinderVolumeCreator/TrackingVolumeCreator')
+ToolSvc.CaloSurfaceBuilder.LArRecoMaterialTool       INFO  Entering method ScanTree() 
+ToolSvc.CaloSurfaceBuilder.LArRecoMaterialTool       INFO  LArRecoMaterialTool successfully initialized 
+ToolSvc.CaloSurfaceBuilder.LArRecoSimpleGeomTool     INFO DecodeVersionKey found : ATLAS-P2-RUN4-03-00-01 ATLAS-P2-RUN4-03-00-01
+ToolSvc.CaloSurfaceBuilder.LArRecoSimpleGeomTool     INFO LAr simplified geometry will use : ATLAS-P2-RUN4-03-00-01 ATLAS
+ToolSvc.CaloSurfaceBuilder.LArRecoSimpleGeomTool     INFO  did access RDBAccessSvc 
+ToolSvc.CaloSurfaceBuilder.LArRecoSimpleGeomTool     INFO  LArRecoSimpleGeomTool successfully initialized 
+ToolSvc.TileVolumeBuilderCond                        INFO Retrieved tool CaloSurfaceBuilder = PublicToolHandle('CaloSurfaceBuilder/CaloSurfaceBuilder')
+ToolSvc.TileVolumeBuilderCond                        INFO  initialize() successful
+AtlasTrackingGeo...CaloTrackingGeometryBuilderCond   INFO Retrieved tool TileVolumeBuilder = PublicToolHandle('Tile::TileVolumeBuilder/TileVolumeBuilderCond')
+AtlasTrackingGeo...CaloTrackingGeometryBuilderCond   INFO initialize() succesful
+AtlasTrackingGeometryCond...MuonStationBuilderCond   INFO Retrieved tool TrackingVolumeHelper = PrivateToolHandle('Trk::TrackingVolumeHelper/TrackingVolumeHelper')
+AtlasTrackingGeometryCond...MuonStationTypeBuilder   INFO Retrieved tool TrackingVolumeArrayCreator = PrivateToolHandle('Trk::TrackingVolumeArrayCreator/TrackingVolumeArrayCreator')
+AtlasTrackingGeometryCond...MuonStationTypeBuilder   INFO  initialize() successful
+AtlasTrackingGeometryCond...MuonStationBuilderCond   INFO Retrieved tool StationTypeBuilder = PrivateToolHandle('Muon::MuonStationTypeBuilder/MuonStationTypeBuilder')
+AtlasTrackingGeometryCond...MuonStationBuilderCond   INFO  initialize() successful
+AtlasTrackingGeomet...MuonInertMaterialBuilderCond   INFO  initialize() successful
+ToolSvc.MCTruthClassifier                            INFO  Initializing MCTruthClassifier
+THistSvc                                             INFO registered file [idtpm.HIST.root]... [ok]
+IoComponentMgr                                       INFO IoComponent THistSvc has already had file idtpm.HIST.root registered with i/o mode WRITE
+THistSvc                                             INFO registered file [idtpm.HIST.root]... [ok]
+PhysValMonManager.InDetTr...TruthSelectionBaseTool   INFO 6 truth acceptance cuts are used:
+PhysValMonManager.InDetTr...TruthSelectionBaseTool   INFO 	eta
+PhysValMonManager.InDetTr...TruthSelectionBaseTool   INFO 	min_pt
+PhysValMonManager.InDetTr...TruthSelectionBaseTool   INFO 	decay_before_300.000000
+PhysValMonManager.InDetTr...TruthSelectionBaseTool   INFO 	OnlyPrimary
+PhysValMonManager.InDetTr...TruthSelectionBaseTool   INFO 	charged
+PhysValMonManager.InDetTr...TruthSelectionBaseTool   INFO 	stable
+AthenaEventLoopMgr                                   INFO Setup EventSelector service EventSelector
+ApplicationMgr                                       INFO Application Manager Initialized successfully
+/eos/user/j/jlai/idtpm_validation/build/C10...root   INFO Database being retired...
+/eos/user/j/jlai/idtpm_validation/build/C10...root   INFO ->  Deaccess DbDatabase   READ      [ROOT_All] A8F52302-F567-11F1-98E2-FA163ED42C2D
+/eos/user/j/jlai/idtpm_validation/build/C10...root   INFO ->  Access   DbDatabase   READ      [ROOT_All] A8F52302-F567-11F1-98E2-FA163ED42C2D
+RootDatabase                                         INFO /eos/user/j/jlai/idtpm_validation/build/C100_FS.ttbar_pu200.AOD.pool.root File version:63804
+ClassIDSvc                                           INFO getRegistryEntries: read 15107 CLIDRegistry entries for module ALL
+CondInputLoader                                      INFO created CondCont<AlignableTransformContainer> with key 'ConditionStore+/Indet/Align'
+CondInputLoader                                      INFO created CondCont<CaloRec::CaloCellPositionShift> with key 'ConditionStore+LArCellPositionShift'
+CondInputLoader                                      INFO created CondCont<CondAttrListCollection> with key 'ConditionStore+/EXT/DCS/MAGNETS/SENSORDATA'
+CondInputLoader                                      INFO created CondCont<CondAttrListCollection> with key 'ConditionStore+/GLOBAL/BField/Maps'
+CondInputLoader                                      INFO created CondCont<CondAttrListCollection> with key 'ConditionStore+/MDT/MM/PASSIVATION'
+CondInputLoader                                      INFO created CondCont<DetCondKeyTrans> with key 'ConditionStore+/LAR/Align'
+CondInputLoader                                      INFO created CondCont<Trk::LayerMaterialMap> with key 'ConditionStore+/GLOBAL/TrackingGeo/LayerMaterialITK'
+ApplicationMgr                                       INFO Application Manager Started successfully
+AthenaEventLoopMgr                                   INFO   ===>>>  start of run 350200    <<<===
+IOVDbSvc                                             INFO Opened read transaction for POOL PersistencySvc
+IOVSvc                                               INFO setRange: proxy for [CondAttrListCollection:1238547719//TagInfo] not registered with store "StoreGateSvc". Doing it now
+IOVDbSvc                                             INFO Ignoring inputfile TagInfo request for tag MmPassiv2022May19 in folder /MDT/MM/PASSIVATION in favour of hierarchical
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114001, run #350200 0 events processed so far  <<<===
+IOVDbFolder                                          INFO Download tag would be: InDetAlign_MC15c
+Domain[ROOT_All]                                     INFO >   Access   DbDomain     READ      [ROOT_All]
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO ->  Access   DbDatabase   READ      [ROOT_All] C634B46D-ECB2-A045-91CC-00A82369D887
+RootDatabase                                         INFO /cvmfs/atlas-condb.cern.ch/repo/conditions/cond12/cond12_data.000029.gen.COND/cond12_data.000029.gen.COND._0001.pool.root File version:53005
+IOVDbFolder                                          INFO Download tag would be: LArCellPositionShift-IOVDEP-00
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO ->  Access   DbDatabase   READ      [ROOT_All] 8667C6F2-1559-DE11-A611-000423D9A21A
+RootDatabase                                         INFO /cvmfs/atlas-condb.cern.ch/repo/conditions/cond08/cond08_mc.000003.gen.COND/cond08_mc.000003.gen.COND._0064.pool.root File version:52200
+IOVDbFolder                                          INFO Download tag would be: ExtDCSMagnetsSensorData-001
+IOVDbFolder                                          INFO Download tag would be: BFieldMap-Run1-14m-v01
+IOVDbFolder                                          INFO Download tag would be: UPGRADE_MmPassiv2022May19
+IOVDbFolder                                          INFO Download tag would be: LARAlign-IOVDEP-01
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO ->  Access   DbDatabase   READ      [ROOT_All] 3263C697-E1F7-E511-A1C4-02163E010D43
+RootDatabase                                         INFO /cvmfs/atlas-condb.cern.ch/repo/conditions/cond09/cond09_mc.000114.gen.COND/cond09_mc.000114.gen.COND._0003.pool.root File version:52200
+IOVDbFolder                                          INFO Download tag would be: AtlasLayerMat_v22_ATLAS-P2-RUN4-03-00-01
+ElementTableCnv                                      INFO LayerMaterialMapCnv::initialize()
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO ->  Access   DbDatabase   READ      [ROOT_All] A5CF2B06-0F7A-AC48-BDE9-1E702A3021C4
+RootDatabase                                         INFO /cvmfs/atlas-condb.cern.ch/repo/conditions/cond09/cond09_mc.000199.gen.COND/cond09_mc.000199.gen.COND._0001.pool.root File version:62608
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: Update map from conditions
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: Update map from conditions: Range of input/output is {[0,l:0] - [INVALID]}
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: reading magnetic field map filenames from COOL
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: found map of type GlobalMap with soleCur=7730 toroCur=20400 (path file:MagneticFieldMaps/bfieldmap_7730_20400_14m.root)
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: found map of type SolenoidMap with soleCur=7730 toroCur=0 (path file:MagneticFieldMaps/bfieldmap_7730_0_14m.root)
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: found map of type ToroidMap with soleCur=0 toroCur=20400 (path file:MagneticFieldMaps/bfieldmap_0_20400_14m.root)
+AtlasFieldMapCondAlg                                 INFO checkCurrentFromConditions: Range of input currents is {[t:0] - [t:4294967294.854775807]}
+AtlasFieldMapCondAlg                                 INFO checkCurrentFromConditions: Attempt 1 at reading currents from DCS (using channel name)
+AtlasFieldMapCondAlg                                 INFO checkCurrentFromConditions: Trying to read from DCS: [channel name, index, value] CentralSol_Current , 1 , 7730
+AtlasFieldMapCondAlg                                 INFO checkCurrentFromConditions: Trying to read from DCS: [channel name, index, value] CentralSol_SCurrent , 2 , 7730
+AtlasFieldMapCondAlg                                 INFO checkCurrentFromConditions: Trying to read from DCS: [channel name, index, value] Toroids_Current , 3 , 20400
+AtlasFieldMapCondAlg                                 INFO checkCurrentFromConditions: Trying to read from DCS: [channel name, index, value] Toroids_SCurrent , 4 , 20400
+AtlasFieldMapCondAlg                                 INFO checkCurrentFromConditions: Currents read from DCS - solenoid 7730 toroid 20400
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: currents are OK, will use nominal maps
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: found TagInfoMgr 
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: DID NOT reset currents from TagInfo
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: Set map currents from FieldSvc: solenoid/toroid 7730,20400
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: Use map file MagneticFieldMaps/bfieldmap_7730_20400_14m.root
+AtlasFieldMapCondAlg                                 INFO updateFieldMap: Initialized the field map from /cvmfs/atlas.cern.ch/repo/sw/database/GroupData/MagneticFieldMaps/bfieldmap_7730_20400_14m.root
+AtlasFieldMapCondAlg                                 INFO execute: solenoid zone id  7000
+AtlasFieldMapCondAlg                                 INFO execute: recorded AtlasFieldMapCondObj with EventRange {[0,l:0] - [INVALID]}
+AtlasFieldCacheCondAlg                               INFO UpdateCurrentFromConditions: Range of input/output is {[t:0] - [t:4294967294.854775807]}
+AtlasFieldCacheCondAlg                               INFO UpdateCurrentFromConditions: Attempt 1 at reading currents from DCS (using channel name)
+AtlasFieldCacheCondAlg                               INFO UpdateCurrentFromConditions: Trying to read from DCS: [channel name, index, value] CentralSol_Current , 1 , 7730
+AtlasFieldCacheCondAlg                               INFO UpdateCurrentFromConditions: Trying to read from DCS: [channel name, index, value] CentralSol_SCurrent , 2 , 7730
+AtlasFieldCacheCondAlg                               INFO UpdateCurrentFromConditions: Trying to read from DCS: [channel name, index, value] Toroids_Current , 3 , 20400
+AtlasFieldCacheCondAlg                               INFO UpdateCurrentFromConditions: Trying to read from DCS: [channel name, index, value] Toroids_SCurrent , 4 , 20400
+AtlasFieldCacheCondAlg                               INFO UpdateCurrentFromConditions: Currents read from DCS - solenoid 7730 toroid 20400
+AtlasFieldCacheCondAlg                               INFO scaleField: Solenoid field scale factor 1. Desired current and map current: 7730,7730
+AtlasFieldCacheCondAlg                               INFO scaleField: Toroid field scale factor 1. Desired current and map current: 20400,20400
+AtlasFieldCacheCondAlg                               INFO execute: initialized AtlasFieldCacheCondObj and cache with SFs - sol/tor 1/1, EventRange {[t:0] - [t:4294967294.854775807]}
+AtlasFieldCacheCondAlg                               INFO execute: solenoid zone id  7000
+ITkPixelAlignCondAlg                                 INFO recorded new CDO ITkPixelAlignmentStore with range {[250000,l:0] - [INVALID]} into Conditions Store
+ITkPixelDetectorElementCondAlg                       INFO recorded new CDO ITkPixelDetectorElementCollection with range {[250000,t:0,l:0] - [2147483647,t:4294967294.4294967294]} with size of 9164 into Conditions Store
+ITkStripAlignCondAlg                                 INFO recorded new CDO ITkStripAlignmentStore with range {[250000,l:0] - [INVALID]} into Conditions Store
+ITkStripDetectorElementCondAlg                       INFO recorded new CDO ITkStripDetectorElementCollection with range {[250000,t:0,l:0] - [2147483647,t:4294967294.4294967294]} with size of 49536 into Conditions Store
+HGTD_DetectorElementCondAlg                          INFO recorded new CDO HGTD_DetectorElementCollection with range {[0,t:0,l:0] - [4294967294,t:4294967294.4294967294,l:4294967294]} with size of 8032 into Conditions Store
+LArAlignCondAlg                                      INFO recorded new GeoAlignmentStore object for LAr with key LArAlignmentStore and range {[177530,l:0] - [INVALID]}
+CaloIdMgrDetDescrCnv                                 INFO in createObj: creating a CaloDescrManager object in the detector store
+ClassIDSvc                                           INFO getRegistryEntries: read 427 CLIDRegistry entries for module ALL
+CaloLVL1_ID                                          INFO initialize_from_dictionary
+TTOnlineID                                           INFO initialize_from_dictionary
+CaloAlignCondAlg                                     INFO recorded new CaloDetDescr Manager condition object with key CaloDetDescrManager and range {[250000,l:0] - [INVALID]}
+CaloSuperCellAlignCondAlg                            INFO recorded new CaloSuperCellDetDescr Manager condition object with key CaloSuperCellDetDescrManager and range {[250000,l:0] - [INVALID]}
+MuonDetectorCondAlg.MuonDetectorTool                 INFO create MuonDetectorTool
+MuonDetectorCondAlg.MuonDetectorTool                 INFO (from GeoModelSvc)    AtlasVersion = <ATLAS-P2-RUN4-03-00-01>  MuonVersion = <>
+MuonDetectorCondAlg.MuonDetectorTool                 INFO Keys for Muon Switches are  (key) ATLAS-P2-RUN4-03-00-01 (node) ATLAS
+MuonGeoModel                                         INFO MuonDetectorFactory - constructor  MuonSystem OuterRadius 13000 Length 22030
+MuonDetectorCondAlg.MuonDetectorTool                 INFO (from GeoModelSvc) in AtlasVersion = <ATLAS-P2-RUN4-03-00-01>  default MuonVersion is <MuonSpectrometer-R.09.06>
+MuonDetectorCondAlg.MuonDetectorTool                 INFO Properties have been set as follows: 
+MuonDetectorCondAlg.MuonDetectorTool                 INFO     LayoutName                     R
+MuonDetectorCondAlg.MuonDetectorTool                 INFO     IncludeCutouts                  'IncludeCutouts':False
+MuonDetectorCondAlg.MuonDetectorTool                 INFO     IncludeCutoutsBog               'IncludeCutoutsBog':False
+MuonDetectorCondAlg.MuonDetectorTool                 INFO     IncludeCtbBis                   'IncludeCtbBis':False
+MuonDetectorCondAlg.MuonDetectorTool                 INFO     MinimalGeoFlag                  'MinimalGeoFlag':0
+MuonDetectorCondAlg.MuonDetectorTool                 INFO     EnableCscIntAlignmentFromGM     'UseIlinesFromGM':False
+MuGM:MuonFactory                                     INFO MuonLayout set to <R.09.00> = Development version for DC3 - infrastructures 
+MuGM:MuonFactory                                     INFO                    BOG cutouts are activated 1 , all other cutouts are disabled 1
+MuGM:MuonFactory                                     INFO Manager created for geometry version R.09.00 from DB MuonVersion <MuonSpectrometer-R.09.06>
+MuonGeoModel.MYSQL                                   INFO GeometryVersion set to <R.09.00>
+MuGM:MuonFactory                                     INFO MDTIDHELPER retrieved from DetStore
+MuGM:MuonFactory                                     INFO RPCIDHELPER retrieved from DetStore
+MuGM:MuonFactory                                     INFO TGCIDHELPER retrieved from DetStore
+MuGM:MuonFactory                                     INFO STGCIDHELPER retrieved from DetStore
+MuGM:MuonFactory                                     INFO MMIDHELPER retrieved from DetStore
+MuGM:MuonFactory                                     INFO  **************** MuonDetectorFactory001 ************************
+MuGM:MuonFactory                                     INFO  *** Start building the Muon Geometry Tree **********************
+MuGM:RDBReadAtlas                                    INFO Start retrieving dbObjects with tag = <ATLAS-P2-RUN4-03-00-01> node <ATLAS>
+MuGM:RDBReadAtlas                                    INFO No XtomoData table in Oracle
+MuGM:RDBReadAtlas                                    INFO No Ascii aszt input found: looking for A-lines in ORACLE
+MuGM:RDBReadAtlas                                    INFO ASZT table found in Oracle
+MuGM:RDBReadAtlas                                    INFO ASZT size is 32
+MuGM:RDBReadAtlas                                    INFO No Ascii iacsc input found: looking for A-lines in ORACLE
+MuGM:RDBReadAtlas                                    INFO No ISZT table in Oracle
+MuGM:RDBReadAtlas                                    INFO Access granted for all dbObjects needed by muon detectors
+MuonGeoModel.MYSQL                                   INFO LayoutName (from DBAM) set to <R.09>  -- relevant for CTB2004
+MuGM:ProcStations                                    INFO  Processing Stations and Components
+MuGM:ProcStations                                    INFO  Processing Stations and Components DONE
+MuGM:RDBReadAtlas                                    INFO nMDT 28 nCSC 4 nTGC 44 nRPC 58
+MuGM:RDBReadAtlas                                    INFO nDED 4 nSUP 8 nSPA 4
+MuGM:RDBReadAtlas                                    INFO nCHV 14 nCRO 14 nCMI 12 nLBI 12
+MuGM:ProcPosition                                    INFO  *** N. of stations positioned in the setup 220
+MuGM:ProcPosition                                    INFO  *** N. of stations described in mysql      230
+MuGM:ProcPosition                                    INFO  *** N. of types  28 size of jtypvec 28
+MuGM:ProcPosition                                    INFO  *** : 230 kinds of stations (type*sub_type) 
+MuGM:ProcPosition                                    INFO  *** : 1590 physical stations in space - according to the MuonDD DataBase
+MuGM:ProcCutouts                                     INFO  Processing Cutouts for geometry layout R.09
+MuGM:ProcCutouts                                     INFO  Processing Cutouts DONE
+MuGM:RDBReadAtlas                                    INFO  ProcessTGCreadout - version 7 wirespacing 1.8
+MuGM:RDBReadAtlas                                    INFO Intermediate Objects built from primary numbers
+MuGM:MuonFactory                                     INFO  theMaterialManager retrieven successfully from the DetStore
+MuGM:MuonFactory                                     INFO MuonSystem description from OracleTag=<ATLAS-P2-RUN4-03-00-01> and node=<ATLAS>
+MuGM:MuonFactory                                     INFO  TreeTop added to the Manager
+MuGM:MuonFactory                                     INFO  Muon Layout R.09.00
+MuGM:MuonFactory                                     INFO Fine Clash Fixing disabled: (should be ON/OFF for Simulation/Reconstruction)
+MuGM:MuonFactory                                     INFO  **************** MuonDetectorFactory001 ****************************
+MuGM:MuonFactory                                     INFO  *** The Muon Chamber Geometry Tree is built with 
+MuGM:MuonFactory                                     INFO  *** 1590 child volumes 
+MuGM:MuonFactory                                     INFO  *** 1777 independent elements and 
+MuGM:MuonFactory                                     INFO  *** 10871 elements cloned or shared 
+MuGM:MuonFactory                                     INFO  *** 220 kinds of stations
+MuGM:MuonFactory                                     INFO  *** 1590 stations with alignable transforms
+MuGM:MuonFactory                                     INFO  *** 140 stations are described as Assemblies
+MuGM:MuonFactory                                     INFO  *** 1590 MuonStations 
+MuGM:MuonFactory                                     INFO  *** 	 2156 MDT Readout Elements 	 0 MDT Detector Elements 
+MuGM:MuonFactory                                     INFO  *** 	 0 CSC Readout Elements 	 0 CSC Detector Elements 
+MuGM:MuonFactory                                     INFO  *** 	 1138 RPC Readout Elements 	 0 RPC Detector Elements 
+MuGM:MuonFactory                                     INFO  *** 	 1530 TGC Readout Elements 	 0 TGC Detector Elements 
+MuGM:MuonFactory                                     INFO  ********************************************************************
+MuGM:MuonFactory                                     INFO  *** Inert Material built according to DB switches and config. ****** 
+MuGM:MuonFactory                                     INFO  *** The Muon Geometry Tree has 1590 child vol.s in total ********
+MuGM:MuonFactory                                     INFO  ********************************************************************
+
+MGM::MuonDetectorManager                             INFO Filling cache
+MuonDetectorCondAlg                                  INFO Do not apply the A Lines of the alignment
+MuonDetectorCondAlg                                  INFO Do not apply the B Lines of the alignment
+MuonDetectorCondAlg                                  INFO recorded new MuonDetectorManager with range {[0,t:0,l:0] - [2147483647,t:4294967294.4294967294]} into Conditions Store
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 1 central layers.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 0 layers on negative side.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 0 layers on positive side.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 2 central layers.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 45 layers on negative side.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 45 layers on positive side.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 3 central layers.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 51 layers on negative side.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 51 layers on positive side.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 4 central layers.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 6 layers on negative side.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO        -> retrieved 6 layers on positive side.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO Ring layout is present for volume 'InDet::Detectors::ITkPixelInner::NegativeEndcap' dealing with it.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO       -> adjusting the outer radius to the last ring at 135.362
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO       -> created 1 ring volumes for Volume 'InDet::Detectors::ITkPixelInner::NegativeEndcap'.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO Ring layout is present for volume 'InDet::Detectors::ITkPixelInner::PositiveEndcap' dealing with it.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO       -> adjusting the outer radius to the last ring at 135.362
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO       -> created 1 ring volumes for Volume 'InDet::Detectors::ITkPixelInner::PositiveEndcap'.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO Ring layout is present for volume 'InDet::Detectors::ITkPixelOuter::NegativeEndcap' dealing with it.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO       -> adjusting the outer radius to the last ring at 351.143
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO       -> created 3 ring volumes for Volume 'InDet::Detectors::ITkPixelOuter::NegativeEndcap'.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO Ring layout is present for volume 'InDet::Detectors::ITkPixelOuter::PositiveEndcap' dealing with it.
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO       -> adjusting the outer radius to the last ring at 351.143
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO       -> created 3 ring volumes for Volume 'InDet::Detectors::ITkPixelOuter::PositiveEndcap'.
+AtlasTrackingGeo...CaloTrackingGeometryBuilderCond   INFO 16 volumes retrieved from LArVolumeBuilderCond
+AtlasTrackingGeo...CaloTrackingGeometryBuilderCond   INFO 2 volumes retrieved from TileVolumeBuilderCond
+AtlasTrackingGeo...CaloTrackingGeometryBuilderCond   INFO --------------- detailed output ---------------------------------------------------------- 
+PlotsDefSvc_TrkAnaOffl                               INFO   AlgTool: PlotsDefSvc_TrkAnaOffl.JsonPlotsDefReadTool_TrkAnaOffl
+ToolSvc.xAODTrackParticleCompressorTool              INFO Initialising
+ToolSvc.xAODTrackParticleCompressorTool              INFO   OffDiagCovMatrixBits = 23
+ToolSvc.xAODTrackParticleCompressorTool              INFO   DiagCovMatrixBits    = 23
+ToolSvc.xAODTrackParticleCompressorTool              INFO   UseOffDiagCompr = 0
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114001, run #350200 1 events processed so far  <<<===
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO Database being retired...
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO ->  Deaccess DbDatabase   READ      [ROOT_All] C634B46D-ECB2-A045-91CC-00A82369D887
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO Database being retired...
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO ->  Deaccess DbDatabase   READ      [ROOT_All] 8667C6F2-1559-DE11-A611-000423D9A21A
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO Database being retired...
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO ->  Deaccess DbDatabase   READ      [ROOT_All] 3263C697-E1F7-E511-A1C4-02163E010D43
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO Database being retired...
+/cvmfs/atlas-condb.cern.ch/repo/conditions/...root   INFO ->  Deaccess DbDatabase   READ      [ROOT_All] A5CF2B06-0F7A-AC48-BDE9-1E702A3021C4
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114061, run #350200 1 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114061, run #350200 2 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114065, run #350200 2 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114065, run #350200 3 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114063, run #350200 3 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114063, run #350200 4 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114060, run #350200 4 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114060, run #350200 5 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114068, run #350200 5 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114068, run #350200 6 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114066, run #350200 6 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114066, run #350200 7 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114070, run #350200 7 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114070, run #350200 8 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114067, run #350200 8 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114067, run #350200 9 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114074, run #350200 9 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114074, run #350200 10 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114073, run #350200 10 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114073, run #350200 11 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114086, run #350200 11 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114086, run #350200 12 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114082, run #350200 12 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114082, run #350200 13 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114085, run #350200 13 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114085, run #350200 14 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114087, run #350200 14 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114087, run #350200 15 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114079, run #350200 15 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114079, run #350200 16 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114088, run #350200 16 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114088, run #350200 17 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114084, run #350200 17 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114084, run #350200 18 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114089, run #350200 18 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114089, run #350200 19 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114093, run #350200 19 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114093, run #350200 20 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114091, run #350200 20 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114091, run #350200 21 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114008, run #350200 21 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114008, run #350200 22 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114005, run #350200 22 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114005, run #350200 23 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114003, run #350200 23 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114003, run #350200 24 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114002, run #350200 24 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114002, run #350200 25 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114004, run #350200 25 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114004, run #350200 26 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114007, run #350200 26 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114007, run #350200 27 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114011, run #350200 27 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114011, run #350200 28 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114009, run #350200 28 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114009, run #350200 29 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114012, run #350200 29 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114012, run #350200 30 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114010, run #350200 30 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114010, run #350200 31 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114013, run #350200 31 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114013, run #350200 32 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114016, run #350200 32 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114016, run #350200 33 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114015, run #350200 33 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114015, run #350200 34 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114014, run #350200 34 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114014, run #350200 35 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114006, run #350200 35 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114006, run #350200 36 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114019, run #350200 36 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114019, run #350200 37 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114022, run #350200 37 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114022, run #350200 38 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114024, run #350200 38 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114024, run #350200 39 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114018, run #350200 39 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114018, run #350200 40 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114017, run #350200 40 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114017, run #350200 41 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114021, run #350200 41 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114021, run #350200 42 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114027, run #350200 42 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114027, run #350200 43 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114020, run #350200 43 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114020, run #350200 44 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114023, run #350200 44 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114023, run #350200 45 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114026, run #350200 45 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114026, run #350200 46 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114029, run #350200 46 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114029, run #350200 47 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114025, run #350200 47 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114025, run #350200 48 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114033, run #350200 48 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114033, run #350200 49 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114031, run #350200 49 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114031, run #350200 50 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114030, run #350200 50 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114030, run #350200 51 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114034, run #350200 51 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114034, run #350200 52 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114032, run #350200 52 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114032, run #350200 53 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114028, run #350200 53 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114028, run #350200 54 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114035, run #350200 54 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114035, run #350200 55 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114036, run #350200 55 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114036, run #350200 56 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114037, run #350200 56 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114037, run #350200 57 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114038, run #350200 57 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114038, run #350200 58 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114042, run #350200 58 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114042, run #350200 59 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114044, run #350200 59 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114044, run #350200 60 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114040, run #350200 60 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114040, run #350200 61 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114072, run #350200 61 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114072, run #350200 62 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114069, run #350200 62 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114069, run #350200 63 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114075, run #350200 63 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114075, run #350200 64 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114077, run #350200 64 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114077, run #350200 65 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114076, run #350200 65 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114076, run #350200 66 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114071, run #350200 66 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114071, run #350200 67 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114078, run #350200 67 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114078, run #350200 68 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114081, run #350200 68 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114081, run #350200 69 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114083, run #350200 69 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114083, run #350200 70 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114080, run #350200 70 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114080, run #350200 71 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114041, run #350200 71 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114041, run #350200 72 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114039, run #350200 72 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114039, run #350200 73 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114043, run #350200 73 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114043, run #350200 74 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114045, run #350200 74 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114045, run #350200 75 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114049, run #350200 75 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114049, run #350200 76 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114046, run #350200 76 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114046, run #350200 77 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114048, run #350200 77 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114048, run #350200 78 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114050, run #350200 78 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114050, run #350200 79 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114055, run #350200 79 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114055, run #350200 80 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114047, run #350200 80 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114047, run #350200 81 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114051, run #350200 81 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114051, run #350200 82 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114056, run #350200 82 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114056, run #350200 83 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114057, run #350200 83 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114057, run #350200 84 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114052, run #350200 84 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114052, run #350200 85 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114058, run #350200 85 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114058, run #350200 86 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114053, run #350200 86 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114053, run #350200 87 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114064, run #350200 87 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114064, run #350200 88 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114054, run #350200 88 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114054, run #350200 89 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114062, run #350200 89 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114062, run #350200 90 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114059, run #350200 90 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114059, run #350200 91 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114092, run #350200 91 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114092, run #350200 92 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114090, run #350200 92 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114090, run #350200 93 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114095, run #350200 93 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114095, run #350200 94 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114096, run #350200 94 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114096, run #350200 95 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114097, run #350200 95 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114097, run #350200 96 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114098, run #350200 96 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114098, run #350200 97 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114094, run #350200 97 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114094, run #350200 98 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114100, run #350200 98 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114100, run #350200 99 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  start processing event #114104, run #350200 99 events processed so far  <<<===
+AthenaEventLoopMgr                                   INFO   ===>>>  done processing event #114104, run #350200 100 events processed so far  <<<===
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_pt_vs_truth_inclusive: bin1: 6.6%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_pt_vs_truth_inclusive: bin1: 6.6%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_pt_vs_truth_pt: bin10: 6.5%, bin12: 8.2%, bin13: 6.4%, bin14: 8.1%, bin15: 11%, bin17: 6.8%, bin18: 9.9%, bin19: 9.5%, bin20: 20%, bin22: 19%, bin23: 7.5%, bin24: 11%, bin26: 30%, bin27: 11%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_pt_vs_truth_pt: bin10: 6.5%, bin12: 8.2%, bin13: 6.4%, bin14: 8.1%, bin15: 11%, bin17: 6.8%, bin18: 9.9%, bin19: 9.5%, bin20: 20%, bin22: 19%, bin23: 7.5%, bin24: 11%, bin26: 30%, bin27: 11%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_pt_vs_truth_eta: bin2: 5.6%, bin5: 15%, bin7: 7.1%, bin9: 8.3%, bin12: 8.3%, bin13: 13%, bin15: 19%, bin19: 8.7%, bin20: 5.4%, bin21: 11%, bin22: 6.1%, bin24: 15%, bin25: 6.5%, bin27: 7.3%, bin29: 8.9%, bin31: 7.7%, bin32: 12%, bin34: 7.7%, bin36: 7.7%, bin37: 6%, bin45: 10%, bin47: 6.5%, bin48: 5.7%, bin59: 5.6%, bin62: 5.8%, bin65: 5.6%, bin66: 6.3%, bin67: 5.6%, bin69: 7.5%, bin70: 8.1%, bin71: 6%, bin74: 6.1%, bin75: 11%, bin76: 6.2%, bin78: 5.3%, bin85: 8.6%, bin86: 14%, bin88: 6.9%, bin89: 15%, bin90: 10%, bin92: 10%, bin96: 9.5%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_pt_vs_truth_eta: bin2: 5.6%, bin5: 15%, bin7: 7.1%, bin9: 8.3%, bin12: 8.3%, bin13: 13%, bin15: 19%, bin19: 8.7%, bin20: 5.4%, bin21: 11%, bin22: 6.1%, bin24: 15%, bin25: 6.5%, bin27: 7.3%, bin29: 8.9%, bin31: 7.7%, bin32: 12%, bin34: 7.7%, bin36: 7.7%, bin37: 6%, bin45: 10%, bin47: 6.5%, bin48: 5.7%, bin59: 5.6%, bin62: 5.8%, bin65: 5.6%, bin66: 6.3%, bin67: 5.6%, bin69: 7.5%, bin70: 8.1%, bin71: 6%, bin74: 6.1%, bin75: 11%, bin76: 6.2%, bin78: 5.3%, bin85: 8.6%, bin86: 14%, bin88: 6.9%, bin89: 15%, bin90: 10%, bin92: 10%, bin96: 9.5%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_eta_vs_truth_eta: bin25: 6.5%, bin26: 5.4%, bin80: 7.4%, bin87: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_eta_vs_truth_eta: bin25: 6.5%, bin26: 5.4%, bin80: 7.4%, bin87: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_d0_vs_truth_inclusive: bin1: 8.7%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_d0_vs_truth_inclusive: bin1: 8.7%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_d0_vs_truth_pt: bin6: 9.5%, bin9: 7.2%, bin10: 8.4%, bin11: 5.4%, bin12: 6.5%, bin13: 5.7%, bin18: 6.8%, bin19: 6%, bin22: 7.5%, bin26: 8.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_d0_vs_truth_pt: bin6: 9.5%, bin9: 7.2%, bin10: 8.4%, bin11: 5.4%, bin12: 6.5%, bin13: 5.7%, bin18: 6.8%, bin19: 6%, bin22: 7.5%, bin26: 8.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_d0_vs_truth_pt: bin10: 5.7%, bin17: 5.9%, bin20: 5.2%, bin26: 14%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_d0_vs_truth_pt: bin10: 5.7%, bin17: 5.9%, bin20: 5.2%, bin26: 14%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_d0_vs_truth_eta: bin6: 8.3%, bin8: 6.2%, bin16: 6.7%, bin20: 8.3%, bin21: 5.3%, bin25: 6.5%, bin26: 11%, bin29: 6.5%, bin31: 5.7%, bin32: 9.6%, bin34: 5.7%, bin35: 7.8%, bin37: 7.6%, bin38: 12%, bin39: 11%, bin43: 6.2%, bin45: 5.5%, bin46: 5.9%, bin47: 7.7%, bin48: 5.7%, bin50: 5.6%, bin54: 5.7%, bin56: 6.7%, bin57: 6%, bin58: 8.9%, bin60: 5.9%, bin61: 9.5%, bin62: 5.8%, bin64: 6.9%, bin66: 8.1%, bin67: 14%, bin68: 5.8%, bin69: 16%, bin70: 6.3%, bin72: 7%, bin73: 14%, bin78: 8.1%, bin79: 8.9%, bin81: 5.9%, bin82: 5.9%, bin87: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_d0_vs_truth_eta: bin6: 8.3%, bin8: 6.2%, bin16: 6.7%, bin20: 8.3%, bin21: 5.3%, bin25: 6.5%, bin26: 11%, bin29: 6.5%, bin31: 5.7%, bin32: 9.6%, bin34: 5.7%, bin35: 7.8%, bin37: 7.6%, bin38: 12%, bin39: 11%, bin43: 6.2%, bin45: 5.5%, bin46: 5.9%, bin47: 7.7%, bin48: 5.7%, bin50: 5.6%, bin54: 5.7%, bin56: 6.7%, bin57: 6%, bin58: 8.9%, bin60: 5.9%, bin61: 9.5%, bin62: 5.8%, bin64: 6.9%, bin66: 8.1%, bin67: 14%, bin68: 5.8%, bin69: 16%, bin70: 6.3%, bin72: 7%, bin73: 14%, bin78: 8.1%, bin79: 8.9%, bin81: 5.9%, bin82: 5.9%, bin87: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_d0_vs_truth_eta: bin6: 8.3%, bin7: 7.1%, bin10: 8.7%, bin12: 5.4%, bin22: 6.1%, bin25: 6.7%, bin26: 5.6%, bin29: 9.1%, bin31: 5.8%, bin35: 8%, bin39: 6.2%, bin47: 9.1%, bin57: 7.3%, bin65: 5.6%, bin67: 7.5%, bin69: 5.6%, bin71: 6%, bin73: 12%, bin79: 6.5%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_d0_vs_truth_eta: bin6: 8.3%, bin7: 7.1%, bin10: 8.7%, bin12: 5.4%, bin22: 6.1%, bin25: 6.7%, bin26: 5.6%, bin29: 9.1%, bin31: 5.8%, bin35: 8%, bin39: 6.2%, bin47: 9.1%, bin57: 7.3%, bin65: 5.6%, bin67: 7.5%, bin69: 5.6%, bin71: 6%, bin73: 12%, bin79: 6.5%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0_vs_truth_inclusive: bin1: 26%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0_vs_truth_inclusive: bin1: 26%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0_vs_truth_pt: bin3: 36%, bin4: 27%, bin5: 26%, bin6: 26%, bin7: 25%, bin8: 18%, bin9: 30%, bin10: 24%, bin11: 20%, bin12: 14%, bin13: 17%, bin14: 12%, bin15: 17%, bin16: 9.9%, bin17: 12%, bin18: 8.3%, bin19: 11%, bin20: 5.2%, bin24: 11%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0_vs_truth_pt: bin3: 36%, bin4: 27%, bin5: 26%, bin6: 26%, bin7: 25%, bin8: 18%, bin9: 30%, bin10: 24%, bin11: 20%, bin12: 14%, bin13: 17%, bin14: 12%, bin15: 17%, bin16: 9.9%, bin17: 12%, bin18: 8.3%, bin19: 11%, bin20: 5.2%, bin24: 11%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0_vs_truth_eta: bin7: 7.1%, bin21: 5.3%, bin25: 14%, bin26: 8.3%, bin29: 6.5%, bin32: 5.6%, bin35: 7.8%, bin36: 11%, bin37: 7.6%, bin38: 9.1%, bin43: 9%, bin45: 8.5%, bin50: 5.6%, bin51: 7.4%, bin58: 5.4%, bin60: 5.9%, bin61: 6.2%, bin66: 6.3%, bin67: 8.7%, bin69: 5.6%, bin70: 6.3%, bin71: 8.2%, bin72: 5.2%, bin76: 6.2%, bin77: 7.5%, bin78: 8.1%, bin80: 7.4%, bin82: 5.9%, bin85: 5.6%, bin86: 5.1%, bin87: 5.3%, bin89: 6.9%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0_vs_truth_eta: bin7: 7.1%, bin21: 5.3%, bin25: 14%, bin26: 8.3%, bin29: 6.5%, bin32: 5.6%, bin35: 7.8%, bin36: 11%, bin37: 7.6%, bin38: 9.1%, bin43: 9%, bin45: 8.5%, bin50: 5.6%, bin51: 7.4%, bin58: 5.4%, bin60: 5.9%, bin61: 6.2%, bin66: 6.3%, bin67: 8.7%, bin69: 5.6%, bin70: 6.3%, bin71: 8.2%, bin72: 5.2%, bin76: 6.2%, bin77: 7.5%, bin78: 8.1%, bin80: 7.4%, bin82: 5.9%, bin85: 5.6%, bin86: 5.1%, bin87: 5.3%, bin89: 6.9%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_z0_vs_truth_eta: bin7: 7.1%, bin8: 6.2%, bin25: 7.1%, bin26: 5.7%, bin71: 6%, bin78: 5.4%, bin82: 5.9%, bin93: 11%, bin99: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_z0_vs_truth_eta: bin7: 7.1%, bin8: 6.2%, bin25: 7.1%, bin26: 5.7%, bin71: 6%, bin78: 5.4%, bin82: 5.9%, bin93: 11%, bin99: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_qoverp_vs_truth_pt: bin28: 7.7%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_qoverp_vs_truth_pt: bin28: 7.7%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_qoverp_vs_truth_pt: bin27: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_qoverp_vs_truth_pt: bin27: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_qoverp_vs_truth_eta: bin3: 12%, bin22: 6.1%, bin27: 7.3%, bin30: 9.8%, bin34: 7.7%, bin35: 7.8%, bin37: 6%, bin38: 5.9%, bin39: 6%, bin41: 5.1%, bin48: 5.7%, bin51: 5.2%, bin55: 5.9%, bin68: 5.8%, bin69: 12%, bin73: 8.7%, bin76: 8.5%, bin78: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_qoverp_vs_truth_eta: bin3: 12%, bin22: 6.1%, bin27: 7.3%, bin30: 9.8%, bin34: 7.7%, bin35: 7.8%, bin37: 6%, bin38: 5.9%, bin39: 6%, bin41: 5.1%, bin48: 5.7%, bin51: 5.2%, bin55: 5.9%, bin68: 5.8%, bin69: 12%, bin73: 8.7%, bin76: 8.5%, bin78: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_ptqopt_vs_truth_inclusive: bin1: 21%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_ptqopt_vs_truth_inclusive: bin1: 21%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_ptqopt_vs_truth_pt: bin3: 9.3%, bin4: 17%, bin5: 9.7%, bin6: 26%, bin7: 21%, bin8: 17%, bin9: 18%, bin10: 22%, bin11: 19%, bin12: 19%, bin13: 11%, bin14: 13%, bin15: 17%, bin16: 19%, bin17: 12%, bin18: 11%, bin19: 13%, bin20: 20%, bin21: 11%, bin22: 14%, bin24: 15%, bin27: 11%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_ptqopt_vs_truth_pt: bin3: 9.3%, bin4: 17%, bin5: 9.7%, bin6: 26%, bin7: 21%, bin8: 17%, bin9: 18%, bin10: 22%, bin11: 19%, bin12: 19%, bin13: 11%, bin14: 13%, bin15: 17%, bin16: 19%, bin17: 12%, bin18: 11%, bin19: 13%, bin20: 20%, bin21: 11%, bin22: 14%, bin24: 15%, bin27: 11%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_ptqopt_vs_truth_pt: bin27: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_ptqopt_vs_truth_pt: bin27: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_ptqopt_vs_truth_eta: bin8: 6.2%, bin15: 6.9%, bin19: 14%, bin21: 5.4%, bin28: 7.7%, bin29: 6.5%, bin31: 7.7%, bin32: 5.6%, bin34: 5.7%, bin37: 9.2%, bin38: 5.9%, bin39: 11%, bin42: 5.8%, bin45: 6.9%, bin47: 8.9%, bin58: 5.4%, bin59: 5.6%, bin61: 6.2%, bin62: 5.8%, bin63: 6.2%, bin64: 6.9%, bin65: 7.5%, bin66: 8.1%, bin67: 5.6%, bin68: 7.8%, bin69: 7.5%, bin70: 14%, bin71: 6%, bin72: 7%, bin73: 6.4%, bin75: 13%, bin78: 15%, bin86: 5.1%, bin94: 8.7%, bin97: 6.2%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_ptqopt_vs_truth_eta: bin8: 6.2%, bin15: 6.9%, bin19: 14%, bin21: 5.4%, bin28: 7.7%, bin29: 6.5%, bin31: 7.7%, bin32: 5.6%, bin34: 5.7%, bin37: 9.2%, bin38: 5.9%, bin39: 11%, bin42: 5.8%, bin45: 6.9%, bin47: 8.9%, bin58: 5.4%, bin59: 5.6%, bin61: 6.2%, bin62: 5.8%, bin63: 6.2%, bin64: 6.9%, bin65: 7.5%, bin66: 8.1%, bin67: 5.6%, bin68: 7.8%, bin69: 7.5%, bin70: 14%, bin71: 6%, bin72: 7%, bin73: 6.4%, bin75: 13%, bin78: 15%, bin86: 5.1%, bin94: 8.7%, bin97: 6.2%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_theta_vs_truth_inclusive: bin1: 5.2%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_theta_vs_truth_inclusive: bin1: 5.2%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_theta_vs_truth_pt: bin7: 6.2%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_theta_vs_truth_pt: bin7: 6.2%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_theta_vs_truth_eta: bin8: 6.2%, bin20: 5.4%, bin25: 10%, bin26: 8.3%, bin32: 5.6%, bin35: 7.8%, bin37: 6%, bin38: 5.9%, bin43: 9%, bin51: 7.4%, bin52: 5.9%, bin53: 5.3%, bin61: 7.8%, bin69: 5.6%, bin71: 6%, bin76: 6.2%, bin78: 5.3%, bin80: 7.4%, bin82: 5.9%, bin85: 5.6%, bin87: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_theta_vs_truth_eta: bin8: 6.2%, bin20: 5.4%, bin25: 10%, bin26: 8.3%, bin32: 5.6%, bin35: 7.8%, bin37: 6%, bin38: 5.9%, bin43: 9%, bin51: 7.4%, bin52: 5.9%, bin53: 5.3%, bin61: 7.8%, bin69: 5.6%, bin71: 6%, bin76: 6.2%, bin78: 5.3%, bin80: 7.4%, bin82: 5.9%, bin85: 5.6%, bin87: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_theta_vs_truth_eta: bin8: 6.2%, bin26: 8.6%, bin63: 6.2%, bin82: 5.9%, bin99: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_theta_vs_truth_eta: bin8: 6.2%, bin26: 8.6%, bin63: 6.2%, bin82: 5.9%, bin99: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_phi_vs_truth_inclusive: bin1: 7.6%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_phi_vs_truth_inclusive: bin1: 7.6%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_phi_vs_truth_pt: bin6: 8.1%, bin7: 7.2%, bin8: 7%, bin9: 7.6%, bin10: 6.1%, bin11: 7.3%, bin12: 7.6%, bin13: 6.4%, bin15: 5.2%, bin19: 9.2%, bin22: 7.5%, bin24: 7.1%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_phi_vs_truth_pt: bin6: 8.1%, bin7: 7.2%, bin8: 7%, bin9: 7.6%, bin10: 6.1%, bin11: 7.3%, bin12: 7.6%, bin13: 6.4%, bin15: 5.2%, bin19: 9.2%, bin22: 7.5%, bin24: 7.1%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_phi_vs_truth_pt: bin24: 7.1%, bin26: 14%, bin27: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_phi_vs_truth_pt: bin24: 7.1%, bin26: 14%, bin27: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_phi_vs_truth_eta: bin3: 12%, bin6: 8.3%, bin16: 6.7%, bin20: 5.4%, bin21: 5.3%, bin25: 6.5%, bin26: 8.3%, bin29: 8.9%, bin31: 5.7%, bin32: 5.6%, bin34: 5.7%, bin35: 7.8%, bin38: 11%, bin39: 7.6%, bin45: 5.5%, bin47: 5.4%, bin56: 8.1%, bin58: 6.5%, bin61: 7.8%, bin63: 8.5%, bin64: 5.1%, bin67: 14%, bin69: 5.6%, bin71: 6%, bin72: 5.2%, bin73: 14%, bin76: 6.2%, bin78: 5.3%, bin81: 5.9%, bin82: 9.1%, bin87: 5.3%, bin93: 10%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_phi_vs_truth_eta: bin3: 12%, bin6: 8.3%, bin16: 6.7%, bin20: 5.4%, bin21: 5.3%, bin25: 6.5%, bin26: 8.3%, bin29: 8.9%, bin31: 5.7%, bin32: 5.6%, bin34: 5.7%, bin35: 7.8%, bin38: 11%, bin39: 7.6%, bin45: 5.5%, bin47: 5.4%, bin56: 8.1%, bin58: 6.5%, bin61: 7.8%, bin63: 8.5%, bin64: 5.1%, bin67: 14%, bin69: 5.6%, bin71: 6%, bin72: 5.2%, bin73: 14%, bin76: 6.2%, bin78: 5.3%, bin81: 5.9%, bin82: 9.1%, bin87: 5.3%, bin93: 10%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_phi_vs_truth_eta: bin6: 8.3%, bin10: 8.7%, bin12: 5.4%, bin26: 5.6%, bin31: 7.7%, bin34: 5.7%, bin38: 7.6%, bin47: 5.4%, bin71: 6%, bin78: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_phi_vs_truth_eta: bin6: 8.3%, bin10: 8.7%, bin12: 5.4%, bin26: 5.6%, bin31: 7.7%, bin34: 5.7%, bin38: 7.6%, bin47: 5.4%, bin71: 6%, bin78: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0sin_vs_truth_inclusive: bin1: 6.4%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0sin_vs_truth_inclusive: bin1: 6.4%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0sin_vs_truth_pt: bin6: 5.5%, bin9: 7.2%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0sin_vs_truth_pt: bin6: 5.5%, bin9: 7.2%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_z0sin_vs_truth_pt: bin18: 6.8%, bin19: 6.1%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_z0sin_vs_truth_pt: bin18: 6.8%, bin19: 6.1%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0sin_vs_truth_eta: bin7: 7.1%, bin8: 6.2%, bin25: 14%, bin26: 8.3%, bin29: 6.5%, bin31: 5.7%, bin32: 5.6%, bin35: 5.8%, bin36: 6.1%, bin37: 7.6%, bin38: 11%, bin42: 5.8%, bin43: 9%, bin44: 6.2%, bin45: 8.5%, bin50: 5.6%, bin51: 7.4%, bin54: 5.7%, bin60: 7.1%, bin63: 11%, bin66: 6.3%, bin67: 7.1%, bin68: 5.8%, bin69: 5.6%, bin70: 6.3%, bin71: 10%, bin72: 5.2%, bin75: 6.2%, bin76: 8.5%, bin77: 7.5%, bin78: 8.1%, bin79: 6.5%, bin80: 7.4%, bin82: 5.9%, bin85: 5.6%, bin86: 5.1%, bin87: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: resolution_z0sin_vs_truth_eta: bin7: 7.1%, bin8: 6.2%, bin25: 14%, bin26: 8.3%, bin29: 6.5%, bin31: 5.7%, bin32: 5.6%, bin35: 5.8%, bin36: 6.1%, bin37: 7.6%, bin38: 11%, bin42: 5.8%, bin43: 9%, bin44: 6.2%, bin45: 8.5%, bin50: 5.6%, bin51: 7.4%, bin54: 5.7%, bin60: 7.1%, bin63: 11%, bin66: 6.3%, bin67: 7.1%, bin68: 5.8%, bin69: 5.6%, bin70: 6.3%, bin71: 10%, bin72: 5.2%, bin75: 6.2%, bin76: 8.5%, bin77: 7.5%, bin78: 8.1%, bin79: 6.5%, bin80: 7.4%, bin82: 5.9%, bin85: 5.6%, bin86: 5.1%, bin87: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_z0sin_vs_truth_eta: bin7: 7.1%, bin8: 6.2%, bin25: 7.1%, bin26: 5.7%, bin36: 6.2%, bin38: 6.2%, bin71: 6%, bin82: 5.9%, bin93: 11%, bin99: 5.3%, 
+ResolutionHelper                                  WARNING Errors scaled up for resol. hist. with large % of events in over- and under-flow: pullwidth_z0sin_vs_truth_eta: bin7: 7.1%, bin8: 6.2%, bin25: 7.1%, bin26: 5.7%, bin36: 6.2%, bin38: 6.2%, bin71: 6%, bin82: 5.9%, bin93: 11%, bin99: 5.3%, 
+/eos/user/j/jlai/idtpm_validation/build/C10...root   INFO Database being retired...
+/eos/user/j/jlai/idtpm_validation/build/C10...root   INFO ->  Deaccess DbDatabase   READ      [ROOT_All] A8F52302-F567-11F1-98E2-FA163ED42C2D
+ApplicationMgr                                       INFO Application Manager Stopped successfully
+CondInputLoader                                      INFO Finalizing CondInputLoader...
+AthDictLoaderSvc                                     INFO in finalize...
+AthenaPoolCnvSvc                                     INFO PerfStats ----------------------------------------
+AthenaPoolCnvSvc                                     INFO PerfStats Timing Measurements for AthenaPoolCnvSvc
+AthenaPoolCnvSvc                                     INFO PerfStats ----------------------------------------
+AthenaPoolCnvSvc                                     INFO PerfStats | cObjR_ALL       |           18254 ms |
+AthenaPoolCnvSvc                                     INFO PerfStats | cObj_ALL        |           18805 ms |
+AthenaPoolCnvSvc                                     INFO PerfStats ----------------------------------------
+IOVDbFolder                                          INFO Folder /EXT/DCS/MAGNETS/SENSORDATA (AttrListColl) db-read 1/1 objs/chan/bytes 4/4/20 ((     0.05 ))s
+IOVDbFolder                                          INFO Folder /GLOBAL/BField/Maps (AttrListColl) db-read 1/1 objs/chan/bytes 3/3/202 ((     0.05 ))s
+IOVDbFolder                                          INFO Folder /GLOBAL/TrackingGeo/LayerMaterialITK (PoolRef) db-read 1/1 objs/chan/bytes 1/1/227 ((     0.05 ))s
+IOVDbFolder                                          INFO Folder /Indet/Align (PoolRefColl) db-read 1/1 objs/chan/bytes 43/43/7009 ((     0.07 ))s
+IOVDbFolder                                          INFO Folder /LAR/Align (PoolRef) db-read 1/1 objs/chan/bytes 1/1/170 ((     0.05 ))s
+IOVDbFolder                                          INFO Folder /MDT/MM/PASSIVATION (AttrListColl) db-read 1/1 objs/chan/bytes 1/1/680679 ((     0.08 ))s
+IOVDbFolder                                          INFO Folder /TagInfo (AttrListColl) db-read 0/1 objs/chan/bytes 1/0/0 ((     0.00 ))s
+IOVDbFolder                                          INFO Folder /LAR/LArCellPositionShift (PoolRef) db-read 1/1 objs/chan/bytes 1/1/195 ((     0.05 ))s
+IOVDbSvc                                             INFO Total payload read from IOVDb: 688502 bytes in ((      0.39 ))s
+IOVDbSvc                                             INFO Connection https://crest.cern.ch/api-v6.0 : nConnect: 0 nFolders: 0 ReadTime: ((     0.00 ))s
+IOVDbSvc                                             INFO Connection COOLOFL_GLOBAL/OFLP200 : nConnect: 0 nFolders: 2 ReadTime: ((     0.10 ))s
+IOVDbSvc                                             INFO Connection COOLOFL_DCS/OFLP200 : nConnect: 0 nFolders: 1 ReadTime: ((     0.05 ))s
+IOVDbSvc                                             INFO Connection COOLOFL_INDET/OFLP200 : nConnect: 0 nFolders: 1 ReadTime: ((     0.07 ))s
+IOVDbSvc                                             INFO Connection COOLOFL_LAR/OFLP200 : nConnect: 0 nFolders: 2 ReadTime: ((     0.09 ))s
+IOVDbSvc                                             INFO Connection COOLOFL_MDT/OFLP200 : nConnect: 0 nFolders: 1 ReadTime: ((     0.08 ))s
+ToolSvc                                              INFO Removing all tools created by ToolSvc
+ToolSvc.AtlasExtrapolator                            INFO ExtrapolatorStat: maximum-method-sequence-number = 130
+AtlasTrackingGeometryCond...MuonStationTypeBuilder   INFO  finalize() successful
+AtlasTrackingGeom...ITkTrackingGeometryBuilderCond   INFO finalize() successful
+Domain[ROOT_All]                                     INFO >   Deaccess DbDomain     READ      [ROOT_All]
+Domain[ROOT_All]                                     INFO >   Deaccess DbDomain     NOT_OPEN  [ROOT_All]
+IdDictDetDescrCnv                                    INFO in finalize
+FPEAuditor                                           INFO FPE summary for this job
+FPEAuditor                                           INFO  FPE OVERFLOWs  : 0
+FPEAuditor                                           INFO  FPE INVALIDs   : 0
+FPEAuditor                                           INFO  FPE DIVBYZEROs : 0
+ApplicationMgr                                       INFO Application Manager Finalized successfully
+ApplicationMgr                                       INFO Application Manager Terminated successfully

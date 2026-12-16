@@ -1,0 +1,259 @@
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates/fakerate_vs_offl_pt' has 99 evenly 0.5-spaced points after adding missing 7 at x=32.75,35.75,41.75,44.75,48.25,48.75,49.25
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates/fakerate_vs_offl_pt' has 99 evenly 0.5-spaced points after adding missing 7 at x=32.75,35.75,41.75,44.75,48.25,48.75,49.25
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates/fakerate_vs_offl_d0' has 100 evenly 0.5-spaced points after adding missing 17 at x=-23.75,-23.25,-21.75,-20.25,-16.75,-15.75,-15.25,14.25,16.25,16.75,19.25,20.25,20.75,21.25,22.75,23.75,24.25
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates/fakerate_vs_offl_d0' has 100 evenly 0.5-spaced points after adding missing 17 at x=-23.75,-23.25,-21.75,-20.25,-16.75,-15.75,-15.25,14.25,16.25,16.75,19.25,20.25,20.75,21.25,22.75,23.75,24.25
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_d0' has 49 evenly 0.25-spaced points after adding missing 21 at x=-5.375,-5.125,-4.875,-4.625,-4.125,-3.875,-3.625,-3.125,2.625,3.125,3.375,3.625,3.875,4.125,4.375,4.625,4.875,5.125,5.375,5.625,6.125
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_d0' has 49 evenly 0.25-spaced points after adding missing 21 at x=-5.375,-5.125,-4.875,-4.625,-4.125,-3.875,-3.625,-3.125,2.625,3.125,3.375,3.625,3.875,4.125,4.375,4.625,4.875,5.125,5.375,5.625,6.125
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_z0' has 48 evenly 5-spaced points after adding missing 8 at x=-107.5,-102.5,-87.5,-82.5,67.5,72.5,77.5,97.5
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_z0' has 48 evenly 5-spaced points after adding missing 8 at x=-107.5,-102.5,-87.5,-82.5,67.5,72.5,77.5,97.5
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_prodR' has 93 evenly 0.5-spaced points after adding missing 37 at x=10.75,15.25,15.75,16.25,16.75,17.25,22.25,22.75,25.25,26.75,28.25,30.75,31.25,32.25,33.25,34.25,34.75,35.25,36.75,37.25,37.75,38.25,38.75,39.25,39.75,40.25,40.75,41.25,41.75,42.25,42.75,43.25,43.75,44.25,44.75,45.25,45.75
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_prodR' has 93 evenly 0.5-spaced points after adding missing 37 at x=10.75,15.25,15.75,16.25,16.75,17.25,22.25,22.75,25.25,26.75,28.25,30.75,31.25,32.25,33.25,34.25,34.75,35.25,36.75,37.25,37.75,38.25,38.75,39.25,39.75,40.25,40.75,41.25,41.75,42.25,42.75,43.25,43.75,44.25,44.75,45.25,45.75
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_prodZ' has 55 evenly 7-spaced points after adding missing 17 at x=-234.5,-227.5,-220.5,-206.5,-192.5,-185.5,-178.5,-171.5,-164.5,-157.5,-150.5,-143.5,-136.5,-129.5,-122.5,80.5,115.5
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_prodZ' has 55 evenly 7-spaced points after adding missing 17 at x=-234.5,-227.5,-220.5,-206.5,-192.5,-185.5,-178.5,-171.5,-164.5,-157.5,-150.5,-143.5,-136.5,-129.5,-122.5,80.5,115.5
+DCubeTester : ERROR    monitored object '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truthMu' not found!
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_actualMu' has 12 evenly 1-spaced points after adding missing 1 at x=32.5
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_actualMu' has 12 evenly 1-spaced points after adding missing 1 at x=32.5
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsXe_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsXe_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsAr_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsAr_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsXe_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsXe_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsAr_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsAr_vs_offl_eta_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_offl_phi_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_offl_phi_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_offl_phi_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_offl_phi_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_offl_phi_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_offl_phi_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_offl_phi_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_offl_phi_refratioproj (Potential memory leak).
+DCubeTester : WARNING  *** Kolmogorov-Smirnoff *** both '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/HitsOnTracks/offl_nInnerMostPixelSharedHits_vs_offl_eta' histograms are empty!
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelSharedHits_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelSharedHits_vs_offl_eta_refratioproj (Potential memory leak).
+DCubeTester : WARNING  *** Kolmogorov-Smirnoff *** both '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/HitsOnTracks/offl_nPixelSharedHits_vs_offl_eta' histograms are empty!
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelSharedHits_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelSharedHits_vs_offl_eta_refratioproj (Potential memory leak).
+DCubeTester : WARNING  *** Kolmogorov-Smirnoff *** both '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/HitsOnTracks/offl_nSCTSharedHits_vs_offl_eta' histograms are empty!
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTSharedHits_vs_offl_eta_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTSharedHits_vs_offl_eta_refratioproj (Potential memory leak).
+DCubeTester : WARNING  *** Kolmogorov-Smirnoff *** both '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/HitsOnTracks/offl_nInnerMostPixelSharedHits_vs_offl_phi' histograms are empty!
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelSharedHits_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelSharedHits_vs_offl_phi_refratioproj (Potential memory leak).
+DCubeTester : WARNING  *** Kolmogorov-Smirnoff *** both '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/HitsOnTracks/offl_nPixelSharedHits_vs_offl_phi' histograms are empty!
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelSharedHits_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelSharedHits_vs_offl_phi_refratioproj (Potential memory leak).
+DCubeTester : WARNING  *** Kolmogorov-Smirnoff *** both '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/HitsOnTracks/offl_nSCTSharedHits_vs_offl_phi' histograms are empty!
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTSharedHits_vs_offl_phi_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTSharedHits_vs_offl_phi_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsXe_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsXe_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsXe_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsXe_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsXe_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsXe_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsAr_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsAr_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsAr_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsAr_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsAr_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHitsAr_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsXe_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsXe_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsXe_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsXe_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsXe_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsXe_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsAr_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsAr_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsAr_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsAr_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsAr_vs_offl_eta_vs_phi_mon_pxy (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHitsAr_vs_offl_eta_vs_phi_ref_pxy (Potential memory leak).
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+DCubePlotter: WARNING  cannot normalize histogram 'offl_pixeldEdx', Integral = 0.0!
+DCubePlotter: WARNING  cannot normalize histogram 'offl_pixeldEdx', Integral = 0.0!
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelHits_vs_actualMu_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nNextToInnerMostPixelHits_vs_actualMu_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHits_vs_actualMu_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHits_vs_actualMu_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHits_vs_actualMu_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelHoles_vs_actualMu_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTHoles_vs_actualMu_refratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nTRTHighThresholdHits_vs_actualMu_refratioproj (Potential memory leak).
+DCubeTester : WARNING  *** Kolmogorov-Smirnoff *** both '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/HitsOnTracks/offl_nInnerMostPixelSharedHits_vs_actualMu' histograms are empty!
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelSharedHits_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nInnerMostPixelSharedHits_vs_actualMu_refratioproj (Potential memory leak).
+DCubeTester : WARNING  *** Kolmogorov-Smirnoff *** both '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/HitsOnTracks/offl_nPixelSharedHits_vs_actualMu' histograms are empty!
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelSharedHits_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nPixelSharedHits_vs_actualMu_refratioproj (Potential memory leak).
+DCubeTester : WARNING  *** Kolmogorov-Smirnoff *** both '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/HitsOnTracks/offl_nSCTSharedHits_vs_actualMu' histograms are empty!
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTSharedHits_vs_actualMu_monratioproj (Potential memory leak).
+TNetXNGFile::Append:0: RuntimeWarning: Replacing existing TH1: offl_nSCTSharedHits_vs_actualMu_refratioproj (Potential memory leak).
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/FakeRates/fakerate_vs_offl_pt' has 93 evenly 0.5-spaced points after adding missing 25 at x=18.75,19.25,25.75,26.75,27.25,27.75,29.75,30.75,31.75,32.25,33.25,33.75,34.75,35.75,36.25,38.25,40.25,40.75,41.25,41.75,42.25,42.75,44.75,45.75,46.25
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/FakeRates/fakerate_vs_offl_pt' has 93 evenly 0.5-spaced points after adding missing 25 at x=18.75,19.25,25.75,26.75,27.25,27.75,29.75,30.75,31.75,32.25,33.25,33.75,34.75,35.75,36.25,38.25,40.25,40.75,41.25,41.75,42.25,42.75,44.75,45.75,46.25
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_truth_d0' has 49 evenly 0.25-spaced points after adding missing 21 at x=-5.375,-5.125,-4.875,-4.625,-4.125,-3.875,-3.625,-3.125,2.625,3.125,3.375,3.625,3.875,4.125,4.375,4.625,4.875,5.125,5.375,5.625,6.125
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_truth_d0' has 49 evenly 0.25-spaced points after adding missing 21 at x=-5.375,-5.125,-4.875,-4.625,-4.125,-3.875,-3.625,-3.125,2.625,3.125,3.375,3.625,3.875,4.125,4.375,4.625,4.875,5.125,5.375,5.625,6.125
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_truth_z0' has 48 evenly 5-spaced points after adding missing 8 at x=-107.5,-102.5,-87.5,-82.5,67.5,72.5,77.5,97.5
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_truth_z0' has 48 evenly 5-spaced points after adding missing 8 at x=-107.5,-102.5,-87.5,-82.5,67.5,72.5,77.5,97.5
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_truth_prodR' has 93 evenly 0.5-spaced points after adding missing 37 at x=10.75,15.25,15.75,16.25,16.75,17.25,22.25,22.75,25.25,26.75,28.25,30.75,31.25,32.25,33.25,34.25,34.75,35.25,36.75,37.25,37.75,38.25,38.75,39.25,39.75,40.25,40.75,41.25,41.75,42.25,42.75,43.25,43.75,44.25,44.75,45.25,45.75
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_truth_prodR' has 93 evenly 0.5-spaced points after adding missing 37 at x=10.75,15.25,15.75,16.25,16.75,17.25,22.25,22.75,25.25,26.75,28.25,30.75,31.25,32.25,33.25,34.25,34.75,35.25,36.75,37.25,37.75,38.25,38.75,39.25,39.75,40.25,40.75,41.25,41.75,42.25,42.75,43.25,43.75,44.25,44.75,45.25,45.75
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_truth_prodZ' has 55 evenly 7-spaced points after adding missing 17 at x=-234.5,-227.5,-220.5,-206.5,-192.5,-185.5,-178.5,-171.5,-164.5,-157.5,-150.5,-143.5,-136.5,-129.5,-122.5,80.5,115.5
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_truth_prodZ' has 55 evenly 7-spaced points after adding missing 17 at x=-234.5,-227.5,-220.5,-206.5,-192.5,-185.5,-178.5,-171.5,-164.5,-157.5,-150.5,-143.5,-136.5,-129.5,-122.5,80.5,115.5
+DCubeTester : ERROR    monitored object '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_truthMu' not found!
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_actualMu' has 12 evenly 1-spaced points after adding missing 1 at x=32.5
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaLRT/Offline/Tracks/Efficiencies/eff_vs_actualMu' has 12 evenly 1-spaced points after adding missing 1 at x=32.5
+DCubeTester : INFO     *************************************************************
+DCubeTester : INFO     * RUN SUMMARY
+DCubeTester : INFO     *************************************************************
+DCubeTester : INFO     * objects processed = 408
+DCubeTester : INFO     * STATISTICS TESTS TABLE
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | test     |       OK |     WARN |     FAIL |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | KS       |      406 |        0 |        0 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | chi2     |        0 |        0 |        0 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | bbb      |        0 |        0 |        0 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | meanY    |        0 |        0 |        0 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | all      |      406 |        0 |        0 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | %        |   100.00 |     0.00 |     0.00 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     *************************************************************
+DCubeTester : INFO     * WARNINGS =   2
+DCubeTester : INFO     * [01] FAIL monitored not found            - occured 2 times
+DCubeTester : INFO     *************************************************************
+DCubeTester : INFO     * OVERALL STATISTICS STATUS: WARN
+DCubeTester : INFO     *************************************************************

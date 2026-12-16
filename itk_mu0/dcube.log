@@ -1,0 +1,571 @@
+DCubeApp     2026-12-16 18:35:31,615 INFO    : DCube 7.5.1 by Krzysztof Daniel Ciba (Krzysztof.Ciba@NOSPAMgmail.com)
+DCubeApp     2026-12-16 18:35:31,615 INFO    : using Python 3.13.11 (main, Feb  3 2026, 13:34:10) [GCC 15.2.0]
+DCubeApp     2026-12-16 18:35:31,620 INFO    : using ROOT 6.40.02
+DCubeApp     2026-12-16 18:35:31,620 INFO    : command line: /cvmfs/atlas.cern.ch/repo/ATLASLocalRootBase/x86_64/dcube/current/DCubeClient/python/dcube.py -b -g -c tmp_config_dcube_cmp.xml -r physval_mu0.ntuple.IDTPMcnv.root physval_mu0.ntuple.IDTPMcnv.root
+DCubeApp     2026-12-16 18:35:31,620 INFO    : dumping parsed options...
+DCubeApp     2026-12-16 18:35:31,620 INFO    : [01] verbosity 3
+DCubeApp     2026-12-16 18:35:31,620 INFO    : [02] checkKnown False
+DCubeApp     2026-12-16 18:35:31,621 INFO    : [03] reference physval_mu0.ntuple.IDTPMcnv.root
+DCubeApp     2026-12-16 18:35:31,621 INFO    : [04] output physval_mu0.ntuple.IDTPMcnv.root.dcube.xml
+DCubeApp     2026-12-16 18:35:31,621 INFO    : [05] monitoredName monitored
+DCubeApp     2026-12-16 18:35:31,621 INFO    : [06] referenceName reference
+DCubeApp     2026-12-16 18:35:31,621 INFO    : [07] config tmp_config_dcube_cmp.xml
+DCubeApp     2026-12-16 18:35:31,621 INFO    : [08] log dcube.log
+DCubeApp     2026-12-16 18:35:31,622 INFO    : [09] tests ['KSnorm']
+DCubeApp     2026-12-16 18:35:31,622 INFO    : [10] pfail 0.75
+DCubeApp     2026-12-16 18:35:31,622 INFO    : [11] pwarn 0.95
+DCubeApp     2026-12-16 18:35:31,622 INFO    : [12] isodate 2026-12-16
+DCubeApp     2026-12-16 18:35:31,622 INFO    : [13] server None
+DCubeApp     2026-12-16 18:35:31,622 INFO    : [14] branch *
+DCubeApp     2026-12-16 18:35:31,623 INFO    : [15] cmtconfig *
+DCubeApp     2026-12-16 18:35:31,623 INFO    : [16] install *
+DCubeApp     2026-12-16 18:35:31,623 INFO    : [17] project *
+DCubeApp     2026-12-16 18:35:31,623 INFO    : [18] jobId *
+DCubeApp     2026-12-16 18:35:31,623 INFO    : [19] generate True
+DCubeApp     2026-12-16 18:35:31,623 INFO    : [20] makeplots False
+DCubeApp     2026-12-16 18:35:31,623 INFO    : [21] plot_format png
+DCubeApp     2026-12-16 18:35:31,623 INFO    : [22] inline_plots False
+DCubeApp     2026-12-16 18:35:31,623 INFO    : [23] batch True
+DCubeApp     2026-12-16 18:35:31,624 INFO    : [24] useVarNameForPlotName False
+DCubeApp     2026-12-16 18:35:31,624 INFO    : [25] flat False
+DCubeApp     2026-12-16 18:35:31,624 INFO    : [26] meanYchi2 False
+DCubeApp     2026-12-16 18:35:31,624 INFO    : [27] webDisplay ['html', 'php']
+DCubeApp     2026-12-16 18:35:31,624 INFO    : [28] plotopts []
+DCubeApp     2026-12-16 18:35:31,624 INFO    : [29] reference_extra []
+DCubeApp     2026-12-16 18:35:31,624 INFO    : [30] referenceName_extra []
+DCubeApp     2026-12-16 18:35:31,624 INFO    : [31] supressReleaseLabel False
+DCubeApp     2026-12-16 18:35:31,625 INFO    : [32] tempdir /tmp/jlai/dcube__5qhr9ws
+DCubeApp     2026-12-16 18:35:31,625 INFO    : dumping not parsed arguments...
+DCubeApp     2026-12-16 18:35:31,625 INFO    : [01] /cvmfs/atlas.cern.ch/repo/ATLASLocalRootBase/x86_64/dcube/current/DCubeClient/python/dcube.py
+DCubeApp     2026-12-16 18:35:31,625 INFO    : [02] physval_mu0.ntuple.IDTPMcnv.root
+DCubeApp     2026-12-16 18:35:31,625 INFO    : RUN: generation of DCube configuration
+DCubeConfig  2026-12-16 18:35:31,625 INFO    : constructing DCubeConfig...
+DCubeConfig  2026-12-16 18:35:31,625 DEBUG   : will try to read and parse configuration file /eos/home-j/jlai/IDTPM/itk_mu0/tmp_config_dcube_cmp.xml
+DCubeConfig  2026-12-16 18:35:31,626 WARNING : configuration file /eos/home-j/jlai/IDTPM/itk_mu0/tmp_config_dcube_cmp.xml not found
+DCubeConfig  2026-12-16 18:35:31,626 INFO    : configuration file /eos/home-j/jlai/IDTPM/itk_mu0/tmp_config_dcube_cmp.xml doesn't exist, will create it from scratch...
+DCubeConfig  2026-12-16 18:35:31,626 DEBUG   : will create XML DOM document and store dcube config in file /eos/home-j/jlai/IDTPM/itk_mu0/tmp_config_dcube_cmp.xml
+DCubeConfig  2026-12-16 18:35:31,626 DEBUG   : will try to open refernce root file=/eos/home-j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root
+DCubeConfig  2026-12-16 18:35:32,259 DEBUG   : done
+DCubeConfig  2026-12-16 18:35:32,259 INFO    : will try to match CLI config */*/*/*/* to XML config
+DCubeConfig  2026-12-16 18:35:32,259 INFO    : will try to find CLI config='*/*/*/*/*' in DCubeClient configuration file /eos/home-j/jlai/IDTPM/itk_mu0/tmp_config_dcube_cmp.xml
+DCubeConfig  2026-12-16 18:35:32,260 WARNING : <dcube> DOM XML node for CLI config */*/*/*/* not found
+DCubeConfig  2026-12-16 18:35:32,260 INFO    : done!
+DCubeConfig  2026-12-16 18:35:32,260 WARNING : non matching config found in XML, will create it from scratch
+DCubeConfig  2026-12-16 18:35:32,260 INFO    : will create empty <dcube> DOM XML node...
+DCubeConfig  2026-12-16 18:35:32,261 INFO    : creation of empty <dcube> node completed
+DCubeConfig  2026-12-16 18:35:32,261 INFO    : will scan reference file for objects...
+DCubeConfig  2026-12-16 18:35:32,303 DEBUG   :  --> found InDetTrackPerfMonPlots of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,306 DEBUG   :   --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/InDetTrackPerfMonPlots
+DCubeConfig  2026-12-16 18:35:32,307 DEBUG   :   --> found TrkAnaOffl of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,308 DEBUG   :    --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/TrkAnaOffl
+DCubeConfig  2026-12-16 18:35:32,309 DEBUG   :    --> found Offline of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,309 DEBUG   :     --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/Offline
+DCubeConfig  2026-12-16 18:35:32,310 DEBUG   :     --> found Tracks of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,310 DEBUG   :      --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/Tracks
+DCubeConfig  2026-12-16 18:35:32,312 DEBUG   :      --> found Parameters of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,312 DEBUG   :       --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/Parameters
+DCubeConfig  2026-12-16 18:35:32,350 DEBUG   :       --> found offl_d0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,352 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_d0'
+DCubeConfig  2026-12-16 18:35:32,353 DEBUG   :       --> found offl_z0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,353 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_z0'
+DCubeConfig  2026-12-16 18:35:32,353 DEBUG   :       --> found offl_z0sin of type TH1D
+DCubeConfig  2026-12-16 18:35:32,354 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_z0sin'
+DCubeConfig  2026-12-16 18:35:32,354 DEBUG   :       --> found offl_phi of type TH1D
+DCubeConfig  2026-12-16 18:35:32,354 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_phi'
+DCubeConfig  2026-12-16 18:35:32,355 DEBUG   :       --> found offl_theta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,355 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_theta'
+DCubeConfig  2026-12-16 18:35:32,356 DEBUG   :       --> found offl_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,356 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_eta'
+DCubeConfig  2026-12-16 18:35:32,357 DEBUG   :       --> found offl_qoverp of type TH1D
+DCubeConfig  2026-12-16 18:35:32,357 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_qoverp'
+DCubeConfig  2026-12-16 18:35:32,357 DEBUG   :       --> found offl_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,358 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_pt'
+DCubeConfig  2026-12-16 18:35:32,358 DEBUG   :       --> found offl_chi2 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,359 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_chi2'
+DCubeConfig  2026-12-16 18:35:32,359 DEBUG   :       --> found offl_ndof of type TH1D
+DCubeConfig  2026-12-16 18:35:32,359 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_ndof'
+DCubeConfig  2026-12-16 18:35:32,360 DEBUG   :       --> found offl_chi2OverNdof of type TH1D
+DCubeConfig  2026-12-16 18:35:32,360 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_chi2OverNdof'
+DCubeConfig  2026-12-16 18:35:32,364 DEBUG   :       --> found offl_author of type TH1D
+DCubeConfig  2026-12-16 18:35:32,364 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_author'
+DCubeConfig  2026-12-16 18:35:32,365 DEBUG   :       --> found offl_time of type TH1D
+DCubeConfig  2026-12-16 18:35:32,365 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_time'
+DCubeConfig  2026-12-16 18:35:32,365 DEBUG   :       --> found truth_d0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,366 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_d0'
+DCubeConfig  2026-12-16 18:35:32,366 DEBUG   :       --> found truth_z0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,366 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_z0'
+DCubeConfig  2026-12-16 18:35:32,373 DEBUG   :       --> found truth_z0sin of type TH1D
+DCubeConfig  2026-12-16 18:35:32,374 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_z0sin'
+DCubeConfig  2026-12-16 18:35:32,374 DEBUG   :       --> found truth_phi of type TH1D
+DCubeConfig  2026-12-16 18:35:32,375 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_phi'
+DCubeConfig  2026-12-16 18:35:32,375 DEBUG   :       --> found truth_theta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,375 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_theta'
+DCubeConfig  2026-12-16 18:35:32,376 DEBUG   :       --> found truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,376 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_eta'
+DCubeConfig  2026-12-16 18:35:32,377 DEBUG   :       --> found truth_qoverp of type TH1D
+DCubeConfig  2026-12-16 18:35:32,377 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_qoverp'
+DCubeConfig  2026-12-16 18:35:32,378 DEBUG   :       --> found truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,378 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_pt'
+DCubeConfig  2026-12-16 18:35:32,379 DEBUG   :       --> found truth_prodR of type TH1D
+DCubeConfig  2026-12-16 18:35:32,379 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_prodR'
+DCubeConfig  2026-12-16 18:35:32,379 DEBUG   :       --> found truth_prodZ of type TH1D
+DCubeConfig  2026-12-16 18:35:32,380 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_prodZ'
+DCubeConfig  2026-12-16 18:35:32,381 DEBUG   :       --> found truth_nSiHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,381 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_nSiHits'
+DCubeConfig  2026-12-16 18:35:32,397 DEBUG   :       --> found truth_nSiHits_vs_eta of type TH2F
+DCubeConfig  2026-12-16 18:35:32,398 DEBUG   :        --> found object 'TH2F' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'truth_nSiHits_vs_eta'
+DCubeConfig  2026-12-16 18:35:32,400 DEBUG   :      --> found HitsOnTracks of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,400 DEBUG   :       --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/HitsOnTracks
+DCubeConfig  2026-12-16 18:35:32,401 DEBUG   :       --> found offl_nInnerMostPixelHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,401 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelHits'
+DCubeConfig  2026-12-16 18:35:32,401 DEBUG   :       --> found offl_nNextToInnerMostPixelHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,402 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nNextToInnerMostPixelHits'
+DCubeConfig  2026-12-16 18:35:32,402 DEBUG   :       --> found offl_nPixelHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,402 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelHits'
+DCubeConfig  2026-12-16 18:35:32,403 DEBUG   :       --> found offl_nSCTHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,403 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTHits'
+DCubeConfig  2026-12-16 18:35:32,404 DEBUG   :       --> found offl_nPixelHoles of type TH1D
+DCubeConfig  2026-12-16 18:35:32,404 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelHoles'
+DCubeConfig  2026-12-16 18:35:32,404 DEBUG   :       --> found offl_nSCTHoles of type TH1D
+DCubeConfig  2026-12-16 18:35:32,405 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTHoles'
+DCubeConfig  2026-12-16 18:35:32,422 DEBUG   :       --> found offl_nInnerMostPixelHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,422 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,423 DEBUG   :       --> found offl_nNextToInnerMostPixelHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,423 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nNextToInnerMostPixelHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,424 DEBUG   :       --> found offl_nPixelHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,424 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,425 DEBUG   :       --> found offl_nSCTHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,425 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,426 DEBUG   :       --> found offl_nPixelHoles_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,426 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelHoles_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,427 DEBUG   :       --> found offl_nSCTHoles_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,427 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTHoles_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,428 DEBUG   :       --> found offl_nInnerMostPixelHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,428 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,428 DEBUG   :       --> found offl_nNextToInnerMostPixelHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,429 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nNextToInnerMostPixelHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,429 DEBUG   :       --> found offl_nPixelHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,430 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,430 DEBUG   :       --> found offl_nSCTHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,430 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,431 DEBUG   :       --> found offl_nPixelHoles_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,431 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelHoles_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,432 DEBUG   :       --> found offl_nSCTHoles_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,432 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTHoles_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,432 DEBUG   :       --> found offl_nInnerMostPixelSharedHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,433 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelSharedHits'
+DCubeConfig  2026-12-16 18:35:32,433 DEBUG   :       --> found offl_nPixelSharedHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,433 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelSharedHits'
+DCubeConfig  2026-12-16 18:35:32,434 DEBUG   :       --> found offl_nSCTSharedHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,434 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTSharedHits'
+DCubeConfig  2026-12-16 18:35:32,435 DEBUG   :       --> found offl_nInnerMostPixelSharedHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,435 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelSharedHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,435 DEBUG   :       --> found offl_nPixelSharedHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,436 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelSharedHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,436 DEBUG   :       --> found offl_nSCTSharedHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,436 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTSharedHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,437 DEBUG   :       --> found offl_nInnerMostPixelSharedHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,437 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelSharedHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,438 DEBUG   :       --> found offl_nPixelSharedHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,438 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelSharedHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,439 DEBUG   :       --> found offl_nSCTSharedHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,439 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTSharedHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,462 DEBUG   :       --> found offl_nInnerMostPixelHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,462 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,464 DEBUG   :       --> found offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,465 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,467 DEBUG   :       --> found offl_nPixelHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,467 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,469 DEBUG   :       --> found offl_nPixelHoles_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,469 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelHoles_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,472 DEBUG   :       --> found offl_nSCTHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,472 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,474 DEBUG   :       --> found offl_nSCTHoles_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,474 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTHoles_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,475 DEBUG   :       --> found offl_pixeldEdx of type TH1D
+DCubeConfig  2026-12-16 18:35:32,475 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_pixeldEdx'
+DCubeConfig  2026-12-16 18:35:32,476 DEBUG   :       --> found offl_nInnerMostPixelOutliers of type TH1D
+DCubeConfig  2026-12-16 18:35:32,476 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelOutliers'
+DCubeConfig  2026-12-16 18:35:32,477 DEBUG   :       --> found offl_nInnerMostPixelSplitHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,477 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelSplitHits'
+DCubeConfig  2026-12-16 18:35:32,478 DEBUG   :       --> found offl_nExpectedInnerMostPixelHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,478 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nExpectedInnerMostPixelHits'
+DCubeConfig  2026-12-16 18:35:32,478 DEBUG   :       --> found offl_nExpectedNextToInnerMostPixelHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,479 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nExpectedNextToInnerMostPixelHits'
+DCubeConfig  2026-12-16 18:35:32,479 DEBUG   :       --> found offl_nPixelOutliers of type TH1D
+DCubeConfig  2026-12-16 18:35:32,479 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelOutliers'
+DCubeConfig  2026-12-16 18:35:32,480 DEBUG   :       --> found offl_nPixelContribLayers of type TH1D
+DCubeConfig  2026-12-16 18:35:32,480 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelContribLayers'
+DCubeConfig  2026-12-16 18:35:32,481 DEBUG   :       --> found offl_nPixelSplitHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,481 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelSplitHits'
+DCubeConfig  2026-12-16 18:35:32,482 DEBUG   :       --> found offl_nPixelGangedHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,482 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelGangedHits'
+DCubeConfig  2026-12-16 18:35:32,483 DEBUG   :       --> found offl_nPixelGangedHitsFlaggedFakes of type TH1D
+DCubeConfig  2026-12-16 18:35:32,483 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelGangedHitsFlaggedFakes'
+DCubeConfig  2026-12-16 18:35:32,483 DEBUG   :       --> found offl_nSCTOutliers of type TH1D
+DCubeConfig  2026-12-16 18:35:32,484 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTOutliers'
+DCubeConfig  2026-12-16 18:35:32,484 DEBUG   :       --> found offl_nSCTDoubleHoles of type TH1D
+DCubeConfig  2026-12-16 18:35:32,484 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTDoubleHoles'
+DCubeConfig  2026-12-16 18:35:32,485 DEBUG   :       --> found offl_nPixelDeadSensors of type TH1D
+DCubeConfig  2026-12-16 18:35:32,485 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelDeadSensors'
+DCubeConfig  2026-12-16 18:35:32,486 DEBUG   :       --> found offl_nSCTDeadSensors of type TH1D
+DCubeConfig  2026-12-16 18:35:32,486 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTDeadSensors'
+DCubeConfig  2026-12-16 18:35:32,487 DEBUG   :       --> found offl_nInnerMostPixelOutliers_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,487 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelOutliers_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,488 DEBUG   :       --> found offl_nInnerMostPixelSplitHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,488 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelSplitHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,489 DEBUG   :       --> found offl_nExpectedInnerMostPixelHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,489 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nExpectedInnerMostPixelHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,490 DEBUG   :       --> found offl_nExpectedNextToInnerMostPixelHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,490 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nExpectedNextToInnerMostPixelHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,491 DEBUG   :       --> found offl_nPixelOutliers_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,491 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelOutliers_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,492 DEBUG   :       --> found offl_nPixelContribLayers_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,492 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelContribLayers_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,492 DEBUG   :       --> found offl_nPixelSplitHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,492 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelSplitHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,493 DEBUG   :       --> found offl_nPixelGangedHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,493 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelGangedHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,494 DEBUG   :       --> found offl_nPixelGangedHitsFlaggedFakes_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,494 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelGangedHitsFlaggedFakes_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,495 DEBUG   :       --> found offl_nSCTOutliers_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,495 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTOutliers_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,495 DEBUG   :       --> found offl_nSCTDoubleHoles_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,496 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTDoubleHoles_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,496 DEBUG   :       --> found offl_nPixelDeadSensors_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,496 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelDeadSensors_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,497 DEBUG   :       --> found offl_nSCTDeadSensors_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:35:32,497 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTDeadSensors_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,498 DEBUG   :       --> found offl_nInnerMostPixelOutliers_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,498 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelOutliers_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,499 DEBUG   :       --> found offl_nInnerMostPixelSplitHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,499 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelSplitHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,500 DEBUG   :       --> found offl_nExpectedInnerMostPixelHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,500 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nExpectedInnerMostPixelHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,500 DEBUG   :       --> found offl_nExpectedNextToInnerMostPixelHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,501 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nExpectedNextToInnerMostPixelHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,501 DEBUG   :       --> found offl_nPixelOutliers_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,502 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelOutliers_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,502 DEBUG   :       --> found offl_nPixelContribLayers_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,502 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelContribLayers_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,503 DEBUG   :       --> found offl_nPixelSplitHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,503 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelSplitHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,504 DEBUG   :       --> found offl_nPixelGangedHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,504 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelGangedHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,505 DEBUG   :       --> found offl_nPixelGangedHitsFlaggedFakes_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,505 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelGangedHitsFlaggedFakes_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,505 DEBUG   :       --> found offl_nSCTOutliers_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,505 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTOutliers_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,506 DEBUG   :       --> found offl_nSCTDoubleHoles_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,506 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTDoubleHoles_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,507 DEBUG   :       --> found offl_nPixelDeadSensors_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,507 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelDeadSensors_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,508 DEBUG   :       --> found offl_nSCTDeadSensors_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:35:32,508 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTDeadSensors_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,510 DEBUG   :       --> found offl_nExpectedInnerMostPixelHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,510 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nExpectedInnerMostPixelHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,513 DEBUG   :       --> found offl_nExpectedNextToInnerMostPixelHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,513 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nExpectedNextToInnerMostPixelHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,515 DEBUG   :       --> found offl_nPixelDeadSensors_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,515 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelDeadSensors_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,517 DEBUG   :       --> found offl_nSCTDeadSensors_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,517 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTDeadSensors_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,519 DEBUG   :       --> found offl_nSCTDoubleHoles_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:35:32,520 DEBUG   :        --> found object 'TProfile2D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTDoubleHoles_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:35:32,520 DEBUG   :       --> found offl_nInnerMostPixelHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,520 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,521 DEBUG   :       --> found offl_nNextToInnerMostPixelHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,521 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nNextToInnerMostPixelHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,522 DEBUG   :       --> found offl_nPixelHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,522 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,522 DEBUG   :       --> found offl_nSCTHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,523 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,523 DEBUG   :       --> found offl_nPixelHoles_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,524 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelHoles_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,524 DEBUG   :       --> found offl_nSCTHoles_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,524 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTHoles_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,525 DEBUG   :       --> found offl_nInnerMostPixelSharedHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,525 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelSharedHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,526 DEBUG   :       --> found offl_nPixelSharedHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,526 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelSharedHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,527 DEBUG   :       --> found offl_nSCTSharedHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,527 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTSharedHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,527 DEBUG   :       --> found offl_nInnerMostPixelOutliers_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,528 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelOutliers_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,528 DEBUG   :       --> found offl_nInnerMostPixelSplitHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,528 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nInnerMostPixelSplitHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,529 DEBUG   :       --> found offl_nExpectedInnerMostPixelHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,529 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nExpectedInnerMostPixelHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,530 DEBUG   :       --> found offl_nExpectedNextToInnerMostPixelHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,530 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nExpectedNextToInnerMostPixelHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,530 DEBUG   :       --> found offl_nPixelOutliers_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,531 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelOutliers_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,531 DEBUG   :       --> found offl_nPixelContribLayers_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,532 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelContribLayers_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,532 DEBUG   :       --> found offl_nPixelSplitHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,532 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelSplitHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,533 DEBUG   :       --> found offl_nPixelGangedHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,533 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelGangedHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,534 DEBUG   :       --> found offl_nPixelGangedHitsFlaggedFakes_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,534 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelGangedHitsFlaggedFakes_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,536 DEBUG   :       --> found offl_nSCTOutliers_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,537 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTOutliers_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,537 DEBUG   :       --> found offl_nSCTDoubleHoles_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,538 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTDoubleHoles_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,538 DEBUG   :       --> found offl_nPixelDeadSensors_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,538 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nPixelDeadSensors_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,539 DEBUG   :       --> found offl_nSCTDeadSensors_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:35:32,539 DEBUG   :        --> found object 'TProfile' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nSCTDeadSensors_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,541 DEBUG   :      --> found Multiplicities of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,541 DEBUG   :       --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/Multiplicities
+DCubeConfig  2026-12-16 18:35:32,541 DEBUG   :       --> found num_offl_all of type TH1D
+DCubeConfig  2026-12-16 18:35:32,542 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'num_offl_all'
+DCubeConfig  2026-12-16 18:35:32,542 DEBUG   :       --> found num_offl_selected of type TH1D
+DCubeConfig  2026-12-16 18:35:32,542 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'num_offl_selected'
+DCubeConfig  2026-12-16 18:35:32,543 DEBUG   :       --> found num_truth_all of type TH1D
+DCubeConfig  2026-12-16 18:35:32,543 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'num_truth_all'
+DCubeConfig  2026-12-16 18:35:32,544 DEBUG   :       --> found num_truth_selected of type TH1D
+DCubeConfig  2026-12-16 18:35:32,544 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'num_truth_selected'
+DCubeConfig  2026-12-16 18:35:32,545 DEBUG   :      --> found Resolutions of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,545 DEBUG   :       --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/Resolutions
+DCubeConfig  2026-12-16 18:35:32,546 DEBUG   :       --> found pull_d0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,546 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pull_d0'
+DCubeConfig  2026-12-16 18:35:32,547 DEBUG   :       --> found res_d0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,547 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'res_d0'
+DCubeConfig  2026-12-16 18:35:32,548 DEBUG   :       --> found sigma_offl_d0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,548 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'sigma_offl_d0'
+DCubeConfig  2026-12-16 18:35:32,548 DEBUG   :       --> found resolution_d0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,549 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_d0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,549 DEBUG   :       --> found resmean_d0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,549 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_d0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,550 DEBUG   :       --> found resolution_d0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,550 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_d0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,551 DEBUG   :       --> found resmean_d0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,551 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_d0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,551 DEBUG   :       --> found pullwidth_d0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,552 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_d0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,552 DEBUG   :       --> found pullmean_d0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,552 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_d0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,553 DEBUG   :       --> found pullwidth_d0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,553 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_d0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,554 DEBUG   :       --> found pullmean_d0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,554 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_d0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,555 DEBUG   :       --> found pull_z0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,555 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pull_z0'
+DCubeConfig  2026-12-16 18:35:32,556 DEBUG   :       --> found res_z0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,556 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'res_z0'
+DCubeConfig  2026-12-16 18:35:32,557 DEBUG   :       --> found sigma_offl_z0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,557 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'sigma_offl_z0'
+DCubeConfig  2026-12-16 18:35:32,557 DEBUG   :       --> found resolution_z0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,558 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_z0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,558 DEBUG   :       --> found resmean_z0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,558 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_z0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,559 DEBUG   :       --> found resolution_z0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,559 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_z0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,560 DEBUG   :       --> found resmean_z0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,560 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_z0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,560 DEBUG   :       --> found pullwidth_z0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,561 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_z0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,561 DEBUG   :       --> found pullmean_z0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,561 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_z0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,562 DEBUG   :       --> found pullwidth_z0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,562 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_z0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,563 DEBUG   :       --> found pullmean_z0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,563 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_z0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,563 DEBUG   :       --> found pull_qoverp of type TH1D
+DCubeConfig  2026-12-16 18:35:32,563 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pull_qoverp'
+DCubeConfig  2026-12-16 18:35:32,564 DEBUG   :       --> found res_qoverp of type TH1D
+DCubeConfig  2026-12-16 18:35:32,564 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'res_qoverp'
+DCubeConfig  2026-12-16 18:35:32,565 DEBUG   :       --> found sigma_offl_qoverp of type TH1D
+DCubeConfig  2026-12-16 18:35:32,565 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'sigma_offl_qoverp'
+DCubeConfig  2026-12-16 18:35:32,566 DEBUG   :       --> found resolution_qoverp_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,566 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_qoverp_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,566 DEBUG   :       --> found resmean_qoverp_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,567 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_qoverp_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,567 DEBUG   :       --> found resolution_qoverp_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,567 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_qoverp_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,568 DEBUG   :       --> found resmean_qoverp_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,568 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_qoverp_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,569 DEBUG   :       --> found pullwidth_qoverp_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,569 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_qoverp_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,570 DEBUG   :       --> found pullmean_qoverp_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,570 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_qoverp_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,570 DEBUG   :       --> found pullwidth_qoverp_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,570 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_qoverp_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,571 DEBUG   :       --> found pullmean_qoverp_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,571 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_qoverp_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,572 DEBUG   :       --> found pull_ptqopt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,572 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pull_ptqopt'
+DCubeConfig  2026-12-16 18:35:32,573 DEBUG   :       --> found res_ptqopt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,573 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'res_ptqopt'
+DCubeConfig  2026-12-16 18:35:32,574 DEBUG   :       --> found sigma_offl_ptqopt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,574 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'sigma_offl_ptqopt'
+DCubeConfig  2026-12-16 18:35:32,574 DEBUG   :       --> found resolution_ptqopt_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,575 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_ptqopt_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,575 DEBUG   :       --> found resmean_ptqopt_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,575 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_ptqopt_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,576 DEBUG   :       --> found resolution_ptqopt_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,576 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_ptqopt_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,577 DEBUG   :       --> found resmean_ptqopt_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,577 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_ptqopt_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,577 DEBUG   :       --> found pullwidth_ptqopt_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,577 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_ptqopt_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,578 DEBUG   :       --> found pullmean_ptqopt_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,578 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_ptqopt_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,579 DEBUG   :       --> found pullwidth_ptqopt_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,579 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_ptqopt_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,580 DEBUG   :       --> found pullmean_ptqopt_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,580 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_ptqopt_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,581 DEBUG   :       --> found pull_theta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,581 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pull_theta'
+DCubeConfig  2026-12-16 18:35:32,581 DEBUG   :       --> found res_theta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,582 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'res_theta'
+DCubeConfig  2026-12-16 18:35:32,582 DEBUG   :       --> found sigma_offl_theta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,583 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'sigma_offl_theta'
+DCubeConfig  2026-12-16 18:35:32,583 DEBUG   :       --> found resolution_theta_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,583 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_theta_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,584 DEBUG   :       --> found resmean_theta_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,584 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_theta_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,585 DEBUG   :       --> found resolution_theta_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,585 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_theta_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,585 DEBUG   :       --> found resmean_theta_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,586 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_theta_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,586 DEBUG   :       --> found pullwidth_theta_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,586 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_theta_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,587 DEBUG   :       --> found pullmean_theta_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,587 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_theta_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,588 DEBUG   :       --> found pullwidth_theta_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,588 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_theta_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,589 DEBUG   :       --> found pullmean_theta_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,589 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_theta_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,589 DEBUG   :       --> found pull_phi of type TH1D
+DCubeConfig  2026-12-16 18:35:32,590 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pull_phi'
+DCubeConfig  2026-12-16 18:35:32,590 DEBUG   :       --> found res_phi of type TH1D
+DCubeConfig  2026-12-16 18:35:32,591 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'res_phi'
+DCubeConfig  2026-12-16 18:35:32,591 DEBUG   :       --> found sigma_offl_phi of type TH1D
+DCubeConfig  2026-12-16 18:35:32,591 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'sigma_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,592 DEBUG   :       --> found resolution_phi_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,592 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_phi_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,593 DEBUG   :       --> found resmean_phi_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,593 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_phi_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,594 DEBUG   :       --> found resolution_phi_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,594 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_phi_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,594 DEBUG   :       --> found resmean_phi_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,595 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_phi_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,595 DEBUG   :       --> found pullwidth_phi_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,595 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_phi_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,596 DEBUG   :       --> found pullmean_phi_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,596 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_phi_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,597 DEBUG   :       --> found pullwidth_phi_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,597 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_phi_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,597 DEBUG   :       --> found pullmean_phi_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,597 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_phi_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,598 DEBUG   :       --> found pull_z0sin of type TH1D
+DCubeConfig  2026-12-16 18:35:32,598 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pull_z0sin'
+DCubeConfig  2026-12-16 18:35:32,599 DEBUG   :       --> found res_z0sin of type TH1D
+DCubeConfig  2026-12-16 18:35:32,599 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'res_z0sin'
+DCubeConfig  2026-12-16 18:35:32,600 DEBUG   :       --> found sigma_offl_z0sin of type TH1D
+DCubeConfig  2026-12-16 18:35:32,600 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'sigma_offl_z0sin'
+DCubeConfig  2026-12-16 18:35:32,600 DEBUG   :       --> found resolution_z0sin_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,601 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_z0sin_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,601 DEBUG   :       --> found resmean_z0sin_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,601 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_z0sin_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,602 DEBUG   :       --> found resolution_z0sin_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,602 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resolution_z0sin_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,603 DEBUG   :       --> found resmean_z0sin_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,603 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'resmean_z0sin_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,603 DEBUG   :       --> found pullwidth_z0sin_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,604 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_z0sin_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,604 DEBUG   :       --> found pullmean_z0sin_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,604 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_z0sin_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,605 DEBUG   :       --> found pullwidth_z0sin_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,605 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullwidth_z0sin_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,606 DEBUG   :       --> found pullmean_z0sin_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,606 DEBUG   :        --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'pullmean_z0sin_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,607 DEBUG   :      --> found FakeRates of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,607 DEBUG   :       --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/FakeRates
+DCubeConfig  2026-12-16 18:35:32,622 DEBUG   :       --> found fakerate_vs_offl_eta of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,622 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'fakerate_vs_offl_eta'
+DCubeConfig  2026-12-16 18:35:32,623 DEBUG   :       --> found fakerate_vs_offl_pt of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,623 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'fakerate_vs_offl_pt'
+DCubeConfig  2026-12-16 18:35:32,624 DEBUG   :       --> found fakerate_vs_offl_phi of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,624 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'fakerate_vs_offl_phi'
+DCubeConfig  2026-12-16 18:35:32,625 DEBUG   :       --> found fakerate_vs_offl_d0 of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,625 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'fakerate_vs_offl_d0'
+DCubeConfig  2026-12-16 18:35:32,625 DEBUG   :       --> found fakerate_vs_offl_z0 of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,626 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'fakerate_vs_offl_z0'
+DCubeConfig  2026-12-16 18:35:32,626 DEBUG   :       --> found fakerate_vs_actualMu of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,626 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'fakerate_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,628 DEBUG   :      --> found Efficiencies of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,628 DEBUG   :       --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/Efficiencies
+DCubeConfig  2026-12-16 18:35:32,628 DEBUG   :       --> found eff_vs_truth_eta of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,629 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'eff_vs_truth_eta'
+DCubeConfig  2026-12-16 18:35:32,629 DEBUG   :       --> found eff_vs_truth_pt of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,629 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'eff_vs_truth_pt'
+DCubeConfig  2026-12-16 18:35:32,630 DEBUG   :       --> found eff_vs_truth_phi of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,630 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'eff_vs_truth_phi'
+DCubeConfig  2026-12-16 18:35:32,631 DEBUG   :       --> found eff_vs_truth_d0 of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,631 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'eff_vs_truth_d0'
+DCubeConfig  2026-12-16 18:35:32,631 DEBUG   :       --> found eff_vs_truth_z0 of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,632 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'eff_vs_truth_z0'
+DCubeConfig  2026-12-16 18:35:32,632 DEBUG   :       --> found eff_vs_truth_prodR of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,632 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'eff_vs_truth_prodR'
+DCubeConfig  2026-12-16 18:35:32,633 DEBUG   :       --> found eff_vs_truth_prodZ of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,633 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'eff_vs_truth_prodZ'
+DCubeConfig  2026-12-16 18:35:32,634 DEBUG   :       --> found eff_vs_truthMu of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,634 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'eff_vs_truthMu'
+DCubeConfig  2026-12-16 18:35:32,635 DEBUG   :       --> found eff_vs_actualMu of type TEfficiency
+DCubeConfig  2026-12-16 18:35:32,635 DEBUG   :        --> found object 'TEfficiency' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'eff_vs_actualMu'
+DCubeConfig  2026-12-16 18:35:32,636 DEBUG   :     --> found Vertices of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,636 DEBUG   :      --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/Vertices
+DCubeConfig  2026-12-16 18:35:32,637 DEBUG   :      --> found AllPrimary of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,637 DEBUG   :       --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/AllPrimary
+DCubeConfig  2026-12-16 18:35:32,639 DEBUG   :       --> found Parameters of type TDirectoryFile
+DCubeConfig  2026-12-16 18:35:32,639 DEBUG   :        --> found TDirectory=//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root/Parameters
+DCubeConfig  2026-12-16 18:35:32,641 DEBUG   :        --> found offl_nVtx_vs_actualMu_2D of type TH2F
+DCubeConfig  2026-12-16 18:35:32,641 DEBUG   :         --> found object 'TH2F' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_nVtx_vs_actualMu_2D'
+DCubeConfig  2026-12-16 18:35:32,641 DEBUG   :        --> found offl_vtx_x of type TH1D
+DCubeConfig  2026-12-16 18:35:32,642 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_x'
+DCubeConfig  2026-12-16 18:35:32,642 DEBUG   :        --> found offl_vtx_y of type TH1D
+DCubeConfig  2026-12-16 18:35:32,642 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_y'
+DCubeConfig  2026-12-16 18:35:32,643 DEBUG   :        --> found offl_vtx_z of type TH1D
+DCubeConfig  2026-12-16 18:35:32,643 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_z'
+DCubeConfig  2026-12-16 18:35:32,644 DEBUG   :        --> found offl_vtx_time of type TH1D
+DCubeConfig  2026-12-16 18:35:32,644 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_time'
+DCubeConfig  2026-12-16 18:35:32,645 DEBUG   :        --> found offl_vtx_x_err of type TH1D
+DCubeConfig  2026-12-16 18:35:32,645 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_x_err'
+DCubeConfig  2026-12-16 18:35:32,645 DEBUG   :        --> found offl_vtx_y_err of type TH1D
+DCubeConfig  2026-12-16 18:35:32,646 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_y_err'
+DCubeConfig  2026-12-16 18:35:32,646 DEBUG   :        --> found offl_vtx_z_err of type TH1D
+DCubeConfig  2026-12-16 18:35:32,646 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_z_err'
+DCubeConfig  2026-12-16 18:35:32,647 DEBUG   :        --> found offl_vtx_time_err of type TH1D
+DCubeConfig  2026-12-16 18:35:32,647 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_time_err'
+DCubeConfig  2026-12-16 18:35:32,648 DEBUG   :        --> found offl_vtx_chi2OverNdof of type TH1D
+DCubeConfig  2026-12-16 18:35:32,648 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_chi2OverNdof'
+DCubeConfig  2026-12-16 18:35:32,648 DEBUG   :        --> found offl_vtx_type of type TH1D
+DCubeConfig  2026-12-16 18:35:32,649 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_type'
+DCubeConfig  2026-12-16 18:35:32,649 DEBUG   :        --> found offl_vtx_nTracks of type TH1D
+DCubeConfig  2026-12-16 18:35:32,649 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_nTracks'
+DCubeConfig  2026-12-16 18:35:32,650 DEBUG   :        --> found offl_vtx_track_weight of type TH1D
+DCubeConfig  2026-12-16 18:35:32,650 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_track_weight'
+DCubeConfig  2026-12-16 18:35:32,651 DEBUG   :        --> found offl_vtx_track_pt of type TH1D
+DCubeConfig  2026-12-16 18:35:32,651 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_track_pt'
+DCubeConfig  2026-12-16 18:35:32,652 DEBUG   :        --> found offl_vtx_track_eta of type TH1D
+DCubeConfig  2026-12-16 18:35:32,652 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_track_eta'
+DCubeConfig  2026-12-16 18:35:32,652 DEBUG   :        --> found offl_vtx_track_nSiHits of type TH1D
+DCubeConfig  2026-12-16 18:35:32,652 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_track_nSiHits'
+DCubeConfig  2026-12-16 18:35:32,653 DEBUG   :        --> found offl_vtx_track_nSiHoles of type TH1D
+DCubeConfig  2026-12-16 18:35:32,653 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_track_nSiHoles'
+DCubeConfig  2026-12-16 18:35:32,654 DEBUG   :        --> found offl_vtx_track_d0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,654 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_track_d0'
+DCubeConfig  2026-12-16 18:35:32,655 DEBUG   :        --> found offl_vtx_track_d0_err of type TH1D
+DCubeConfig  2026-12-16 18:35:32,655 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_track_d0_err'
+DCubeConfig  2026-12-16 18:35:32,655 DEBUG   :        --> found offl_vtx_track_z0 of type TH1D
+DCubeConfig  2026-12-16 18:35:32,655 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_track_z0'
+DCubeConfig  2026-12-16 18:35:32,656 DEBUG   :        --> found offl_vtx_track_z0_err of type TH1D
+DCubeConfig  2026-12-16 18:35:32,656 DEBUG   :         --> found object 'TH1D' at location '//eoshome-j.cern.ch//eos/user/j/jlai/IDTPM/itk_mu0/physval_mu0.ntuple.IDTPMcnv.root' of name 'offl_vtx_track_z0_err'
+DCubeConfig  2026-12-16 18:35:32,657 INFO    : done!
+DCubeConfig  2026-12-16 18:35:32,657 DEBUG   : will create backup file for tmp_config_dcube_cmp.xml
+DCubeConfig  2026-12-16 18:35:32,673 INFO    : DCubeConfig has been saved to file tmp_config_dcube_cmp.xml
+DCubeConfig  2026-12-16 18:35:32,673 INFO    : generation of dcube config file='/eos/home-j/jlai/IDTPM/itk_mu0/tmp_config_dcube_cmp.xml' completed
+DCubeApp     2026-12-16 18:35:32,674 INFO    : *** SUCCESS ***

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!-- Edited By POOL -->
+<!DOCTYPE POOLFILECATALOG SYSTEM "InMemory">
+<POOLFILECATALOG>
+  <File ID="A8F52302-F567-11F1-98E2-FA163ED42C2D">
+    <physical>
+      <pfn filetype="ROOT_All" name="/eos/user/j/jlai/idtpm_validation/build/C100_FS.ttbar_pu200.AOD.pool.root"/>
+    </physical>
+    <logical/>
+  </File>
+
+</POOLFILECATALOG>

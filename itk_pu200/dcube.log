@@ -1,0 +1,571 @@
+DCubeApp     2026-12-16 18:39:35,515 INFO    : DCube 7.5.1 by Krzysztof Daniel Ciba (Krzysztof.Ciba@NOSPAMgmail.com)
+DCubeApp     2026-12-16 18:39:35,515 INFO    : using Python 3.13.11 (main, Feb  3 2026, 13:34:10) [GCC 15.2.0]
+DCubeApp     2026-12-16 18:39:35,522 INFO    : using ROOT 6.40.02
+DCubeApp     2026-12-16 18:39:35,523 INFO    : command line: /cvmfs/atlas.cern.ch/repo/ATLASLocalRootBase/x86_64/dcube/current/DCubeClient/python/dcube.py -b -g -c tmp_config_dcube_cmp.xml -r physval_c100.ntuple.IDTPMcnv.root physval_c100.ntuple.IDTPMcnv.root
+DCubeApp     2026-12-16 18:39:35,523 INFO    : dumping parsed options...
+DCubeApp     2026-12-16 18:39:35,523 INFO    : [01] verbosity 3
+DCubeApp     2026-12-16 18:39:35,524 INFO    : [02] checkKnown False
+DCubeApp     2026-12-16 18:39:35,524 INFO    : [03] reference physval_c100.ntuple.IDTPMcnv.root
+DCubeApp     2026-12-16 18:39:35,524 INFO    : [04] output physval_c100.ntuple.IDTPMcnv.root.dcube.xml
+DCubeApp     2026-12-16 18:39:35,524 INFO    : [05] monitoredName monitored
+DCubeApp     2026-12-16 18:39:35,524 INFO    : [06] referenceName reference
+DCubeApp     2026-12-16 18:39:35,524 INFO    : [07] config tmp_config_dcube_cmp.xml
+DCubeApp     2026-12-16 18:39:35,524 INFO    : [08] log dcube.log
+DCubeApp     2026-12-16 18:39:35,525 INFO    : [09] tests ['KSnorm']
+DCubeApp     2026-12-16 18:39:35,525 INFO    : [10] pfail 0.75
+DCubeApp     2026-12-16 18:39:35,525 INFO    : [11] pwarn 0.95
+DCubeApp     2026-12-16 18:39:35,525 INFO    : [12] isodate 2026-12-16
+DCubeApp     2026-12-16 18:39:35,525 INFO    : [13] server None
+DCubeApp     2026-12-16 18:39:35,525 INFO    : [14] branch *
+DCubeApp     2026-12-16 18:39:35,526 INFO    : [15] cmtconfig *
+DCubeApp     2026-12-16 18:39:35,526 INFO    : [16] install *
+DCubeApp     2026-12-16 18:39:35,526 INFO    : [17] project *
+DCubeApp     2026-12-16 18:39:35,526 INFO    : [18] jobId *
+DCubeApp     2026-12-16 18:39:35,526 INFO    : [19] generate True
+DCubeApp     2026-12-16 18:39:35,526 INFO    : [20] makeplots False
+DCubeApp     2026-12-16 18:39:35,526 INFO    : [21] plot_format png
+DCubeApp     2026-12-16 18:39:35,527 INFO    : [22] inline_plots False
+DCubeApp     2026-12-16 18:39:35,527 INFO    : [23] batch True
+DCubeApp     2026-12-16 18:39:35,527 INFO    : [24] useVarNameForPlotName False
+DCubeApp     2026-12-16 18:39:35,527 INFO    : [25] flat False
+DCubeApp     2026-12-16 18:39:35,527 INFO    : [26] meanYchi2 False
+DCubeApp     2026-12-16 18:39:35,527 INFO    : [27] webDisplay ['html', 'php']
+DCubeApp     2026-12-16 18:39:35,527 INFO    : [28] plotopts []
+DCubeApp     2026-12-16 18:39:35,528 INFO    : [29] reference_extra []
+DCubeApp     2026-12-16 18:39:35,528 INFO    : [30] referenceName_extra []
+DCubeApp     2026-12-16 18:39:35,528 INFO    : [31] supressReleaseLabel False
+DCubeApp     2026-12-16 18:39:35,528 INFO    : [32] tempdir /tmp/jlai/dcube_b3tz85nq
+DCubeApp     2026-12-16 18:39:35,528 INFO    : dumping not parsed arguments...
+DCubeApp     2026-12-16 18:39:35,528 INFO    : [01] /cvmfs/atlas.cern.ch/repo/ATLASLocalRootBase/x86_64/dcube/current/DCubeClient/python/dcube.py
+DCubeApp     2026-12-16 18:39:35,529 INFO    : [02] physval_c100.ntuple.IDTPMcnv.root
+DCubeApp     2026-12-16 18:39:35,529 INFO    : RUN: generation of DCube configuration
+DCubeConfig  2026-12-16 18:39:35,529 INFO    : constructing DCubeConfig...
+DCubeConfig  2026-12-16 18:39:35,529 DEBUG   : will try to read and parse configuration file /eos/home-j/jlai/IDTPM/itk_pu200/tmp_config_dcube_cmp.xml
+DCubeConfig  2026-12-16 18:39:35,529 WARNING : configuration file /eos/home-j/jlai/IDTPM/itk_pu200/tmp_config_dcube_cmp.xml not found
+DCubeConfig  2026-12-16 18:39:35,530 INFO    : configuration file /eos/home-j/jlai/IDTPM/itk_pu200/tmp_config_dcube_cmp.xml doesn't exist, will create it from scratch...
+DCubeConfig  2026-12-16 18:39:35,530 DEBUG   : will create XML DOM document and store dcube config in file /eos/home-j/jlai/IDTPM/itk_pu200/tmp_config_dcube_cmp.xml
+DCubeConfig  2026-12-16 18:39:35,530 DEBUG   : will try to open refernce root file=/eos/home-j/jlai/IDTPM/itk_pu200/physval_c100.ntuple.IDTPMcnv.root
+DCubeConfig  2026-12-16 18:39:35,960 DEBUG   : done
+DCubeConfig  2026-12-16 18:39:35,960 INFO    : will try to match CLI config */*/*/*/* to XML config
+DCubeConfig  2026-12-16 18:39:35,961 INFO    : will try to find CLI config='*/*/*/*/*' in DCubeClient configuration file /eos/home-j/jlai/IDTPM/itk_pu200/tmp_config_dcube_cmp.xml
+DCubeConfig  2026-12-16 18:39:35,961 WARNING : <dcube> DOM XML node for CLI config */*/*/*/* not found
+DCubeConfig  2026-12-16 18:39:35,961 INFO    : done!
+DCubeConfig  2026-12-16 18:39:35,961 WARNING : non matching config found in XML, will create it from scratch
+DCubeConfig  2026-12-16 18:39:35,961 INFO    : will create empty <dcube> DOM XML node...
+DCubeConfig  2026-12-16 18:39:35,962 INFO    : creation of empty <dcube> node completed
+DCubeConfig  2026-12-16 18:39:35,962 INFO    : will scan reference file for objects...
+DCubeConfig  2026-12-16 18:39:36,014 DEBUG   :  --> found InDetTrackPerfMonPlots of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,017 DEBUG   :   --> found TDirectory=/InDetTrackPerfMonPlots
+DCubeConfig  2026-12-16 18:39:36,018 DEBUG   :   --> found TrkAnaOffl of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,018 DEBUG   :    --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl
+DCubeConfig  2026-12-16 18:39:36,019 DEBUG   :    --> found Offline of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,019 DEBUG   :     --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline
+DCubeConfig  2026-12-16 18:39:36,020 DEBUG   :     --> found Tracks of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,020 DEBUG   :      --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks
+DCubeConfig  2026-12-16 18:39:36,020 DEBUG   :      --> found Parameters of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,020 DEBUG   :       --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters
+DCubeConfig  2026-12-16 18:39:36,108 DEBUG   :       --> found offl_d0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,111 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_d0'
+DCubeConfig  2026-12-16 18:39:36,112 DEBUG   :       --> found offl_z0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,112 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_z0'
+DCubeConfig  2026-12-16 18:39:36,112 DEBUG   :       --> found offl_z0sin of type TH1D
+DCubeConfig  2026-12-16 18:39:36,113 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_z0sin'
+DCubeConfig  2026-12-16 18:39:36,113 DEBUG   :       --> found offl_phi of type TH1D
+DCubeConfig  2026-12-16 18:39:36,113 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_phi'
+DCubeConfig  2026-12-16 18:39:36,113 DEBUG   :       --> found offl_theta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,113 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_theta'
+DCubeConfig  2026-12-16 18:39:36,114 DEBUG   :       --> found offl_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,114 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_eta'
+DCubeConfig  2026-12-16 18:39:36,114 DEBUG   :       --> found offl_qoverp of type TH1D
+DCubeConfig  2026-12-16 18:39:36,114 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_qoverp'
+DCubeConfig  2026-12-16 18:39:36,115 DEBUG   :       --> found offl_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,115 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_pt'
+DCubeConfig  2026-12-16 18:39:36,115 DEBUG   :       --> found offl_chi2 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,115 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_chi2'
+DCubeConfig  2026-12-16 18:39:36,115 DEBUG   :       --> found offl_ndof of type TH1D
+DCubeConfig  2026-12-16 18:39:36,116 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_ndof'
+DCubeConfig  2026-12-16 18:39:36,116 DEBUG   :       --> found offl_chi2OverNdof of type TH1D
+DCubeConfig  2026-12-16 18:39:36,116 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_chi2OverNdof'
+DCubeConfig  2026-12-16 18:39:36,117 DEBUG   :       --> found offl_author of type TH1D
+DCubeConfig  2026-12-16 18:39:36,117 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_author'
+DCubeConfig  2026-12-16 18:39:36,117 DEBUG   :       --> found offl_time of type TH1D
+DCubeConfig  2026-12-16 18:39:36,117 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'offl_time'
+DCubeConfig  2026-12-16 18:39:36,118 DEBUG   :       --> found truth_d0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,118 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_d0'
+DCubeConfig  2026-12-16 18:39:36,118 DEBUG   :       --> found truth_z0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,118 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_z0'
+DCubeConfig  2026-12-16 18:39:36,118 DEBUG   :       --> found truth_z0sin of type TH1D
+DCubeConfig  2026-12-16 18:39:36,118 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_z0sin'
+DCubeConfig  2026-12-16 18:39:36,119 DEBUG   :       --> found truth_phi of type TH1D
+DCubeConfig  2026-12-16 18:39:36,119 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_phi'
+DCubeConfig  2026-12-16 18:39:36,119 DEBUG   :       --> found truth_theta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,119 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_theta'
+DCubeConfig  2026-12-16 18:39:36,119 DEBUG   :       --> found truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,120 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_eta'
+DCubeConfig  2026-12-16 18:39:36,120 DEBUG   :       --> found truth_qoverp of type TH1D
+DCubeConfig  2026-12-16 18:39:36,120 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_qoverp'
+DCubeConfig  2026-12-16 18:39:36,120 DEBUG   :       --> found truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,120 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_pt'
+DCubeConfig  2026-12-16 18:39:36,121 DEBUG   :       --> found truth_prodR of type TH1D
+DCubeConfig  2026-12-16 18:39:36,121 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_prodR'
+DCubeConfig  2026-12-16 18:39:36,121 DEBUG   :       --> found truth_prodZ of type TH1D
+DCubeConfig  2026-12-16 18:39:36,121 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_prodZ'
+DCubeConfig  2026-12-16 18:39:36,121 DEBUG   :       --> found truth_nSiHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,122 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_nSiHits'
+DCubeConfig  2026-12-16 18:39:36,146 DEBUG   :       --> found truth_nSiHits_vs_eta of type TH2F
+DCubeConfig  2026-12-16 18:39:36,146 DEBUG   :        --> found object 'TH2F' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Parameters' of name 'truth_nSiHits_vs_eta'
+DCubeConfig  2026-12-16 18:39:36,146 DEBUG   :      --> found HitsOnTracks of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,147 DEBUG   :       --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks
+DCubeConfig  2026-12-16 18:39:36,147 DEBUG   :       --> found offl_nInnerMostPixelHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,147 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelHits'
+DCubeConfig  2026-12-16 18:39:36,147 DEBUG   :       --> found offl_nNextToInnerMostPixelHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,148 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nNextToInnerMostPixelHits'
+DCubeConfig  2026-12-16 18:39:36,148 DEBUG   :       --> found offl_nPixelHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,148 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelHits'
+DCubeConfig  2026-12-16 18:39:36,148 DEBUG   :       --> found offl_nSCTHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,148 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTHits'
+DCubeConfig  2026-12-16 18:39:36,149 DEBUG   :       --> found offl_nPixelHoles of type TH1D
+DCubeConfig  2026-12-16 18:39:36,149 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelHoles'
+DCubeConfig  2026-12-16 18:39:36,149 DEBUG   :       --> found offl_nSCTHoles of type TH1D
+DCubeConfig  2026-12-16 18:39:36,149 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTHoles'
+DCubeConfig  2026-12-16 18:39:36,169 DEBUG   :       --> found offl_nInnerMostPixelHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,170 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,170 DEBUG   :       --> found offl_nNextToInnerMostPixelHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,171 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nNextToInnerMostPixelHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,171 DEBUG   :       --> found offl_nPixelHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,171 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,171 DEBUG   :       --> found offl_nSCTHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,172 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,172 DEBUG   :       --> found offl_nPixelHoles_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,172 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelHoles_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,172 DEBUG   :       --> found offl_nSCTHoles_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,172 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTHoles_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,173 DEBUG   :       --> found offl_nInnerMostPixelHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,173 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,173 DEBUG   :       --> found offl_nNextToInnerMostPixelHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,173 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nNextToInnerMostPixelHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,174 DEBUG   :       --> found offl_nPixelHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,174 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,174 DEBUG   :       --> found offl_nSCTHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,174 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,174 DEBUG   :       --> found offl_nPixelHoles_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,174 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelHoles_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,175 DEBUG   :       --> found offl_nSCTHoles_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,175 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTHoles_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,175 DEBUG   :       --> found offl_nInnerMostPixelSharedHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,175 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelSharedHits'
+DCubeConfig  2026-12-16 18:39:36,175 DEBUG   :       --> found offl_nPixelSharedHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,176 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelSharedHits'
+DCubeConfig  2026-12-16 18:39:36,176 DEBUG   :       --> found offl_nSCTSharedHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,176 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTSharedHits'
+DCubeConfig  2026-12-16 18:39:36,176 DEBUG   :       --> found offl_nInnerMostPixelSharedHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,176 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelSharedHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,177 DEBUG   :       --> found offl_nPixelSharedHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,177 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelSharedHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,177 DEBUG   :       --> found offl_nSCTSharedHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,177 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTSharedHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,177 DEBUG   :       --> found offl_nInnerMostPixelSharedHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,178 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelSharedHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,178 DEBUG   :       --> found offl_nPixelSharedHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,178 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelSharedHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,178 DEBUG   :       --> found offl_nSCTSharedHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,178 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTSharedHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,207 DEBUG   :       --> found offl_nInnerMostPixelHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,208 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,210 DEBUG   :       --> found offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,210 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nNextToInnerMostPixelHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,213 DEBUG   :       --> found offl_nPixelHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,213 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,216 DEBUG   :       --> found offl_nPixelHoles_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,216 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelHoles_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,218 DEBUG   :       --> found offl_nSCTHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,219 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,221 DEBUG   :       --> found offl_nSCTHoles_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,221 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTHoles_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,221 DEBUG   :       --> found offl_pixeldEdx of type TH1D
+DCubeConfig  2026-12-16 18:39:36,221 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_pixeldEdx'
+DCubeConfig  2026-12-16 18:39:36,221 DEBUG   :       --> found offl_nInnerMostPixelOutliers of type TH1D
+DCubeConfig  2026-12-16 18:39:36,222 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelOutliers'
+DCubeConfig  2026-12-16 18:39:36,222 DEBUG   :       --> found offl_nInnerMostPixelSplitHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,222 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelSplitHits'
+DCubeConfig  2026-12-16 18:39:36,222 DEBUG   :       --> found offl_nExpectedInnerMostPixelHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,222 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nExpectedInnerMostPixelHits'
+DCubeConfig  2026-12-16 18:39:36,223 DEBUG   :       --> found offl_nExpectedNextToInnerMostPixelHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,223 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nExpectedNextToInnerMostPixelHits'
+DCubeConfig  2026-12-16 18:39:36,223 DEBUG   :       --> found offl_nPixelOutliers of type TH1D
+DCubeConfig  2026-12-16 18:39:36,223 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelOutliers'
+DCubeConfig  2026-12-16 18:39:36,223 DEBUG   :       --> found offl_nPixelContribLayers of type TH1D
+DCubeConfig  2026-12-16 18:39:36,223 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelContribLayers'
+DCubeConfig  2026-12-16 18:39:36,224 DEBUG   :       --> found offl_nPixelSplitHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,224 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelSplitHits'
+DCubeConfig  2026-12-16 18:39:36,224 DEBUG   :       --> found offl_nPixelGangedHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,224 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelGangedHits'
+DCubeConfig  2026-12-16 18:39:36,224 DEBUG   :       --> found offl_nPixelGangedHitsFlaggedFakes of type TH1D
+DCubeConfig  2026-12-16 18:39:36,224 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelGangedHitsFlaggedFakes'
+DCubeConfig  2026-12-16 18:39:36,224 DEBUG   :       --> found offl_nSCTOutliers of type TH1D
+DCubeConfig  2026-12-16 18:39:36,225 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTOutliers'
+DCubeConfig  2026-12-16 18:39:36,225 DEBUG   :       --> found offl_nSCTDoubleHoles of type TH1D
+DCubeConfig  2026-12-16 18:39:36,225 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTDoubleHoles'
+DCubeConfig  2026-12-16 18:39:36,225 DEBUG   :       --> found offl_nPixelDeadSensors of type TH1D
+DCubeConfig  2026-12-16 18:39:36,225 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelDeadSensors'
+DCubeConfig  2026-12-16 18:39:36,225 DEBUG   :       --> found offl_nSCTDeadSensors of type TH1D
+DCubeConfig  2026-12-16 18:39:36,225 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTDeadSensors'
+DCubeConfig  2026-12-16 18:39:36,226 DEBUG   :       --> found offl_nInnerMostPixelOutliers_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,226 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelOutliers_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,226 DEBUG   :       --> found offl_nInnerMostPixelSplitHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,226 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelSplitHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,227 DEBUG   :       --> found offl_nExpectedInnerMostPixelHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,227 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nExpectedInnerMostPixelHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,227 DEBUG   :       --> found offl_nExpectedNextToInnerMostPixelHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,227 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nExpectedNextToInnerMostPixelHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,227 DEBUG   :       --> found offl_nPixelOutliers_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,227 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelOutliers_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,228 DEBUG   :       --> found offl_nPixelContribLayers_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,228 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelContribLayers_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,228 DEBUG   :       --> found offl_nPixelSplitHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,228 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelSplitHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,228 DEBUG   :       --> found offl_nPixelGangedHits_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,228 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelGangedHits_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,229 DEBUG   :       --> found offl_nPixelGangedHitsFlaggedFakes_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,229 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelGangedHitsFlaggedFakes_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,229 DEBUG   :       --> found offl_nSCTOutliers_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,229 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTOutliers_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,229 DEBUG   :       --> found offl_nSCTDoubleHoles_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,229 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTDoubleHoles_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,230 DEBUG   :       --> found offl_nPixelDeadSensors_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,230 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelDeadSensors_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,230 DEBUG   :       --> found offl_nSCTDeadSensors_vs_offl_eta of type TProfile
+DCubeConfig  2026-12-16 18:39:36,230 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTDeadSensors_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,231 DEBUG   :       --> found offl_nInnerMostPixelOutliers_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,231 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelOutliers_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,231 DEBUG   :       --> found offl_nInnerMostPixelSplitHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,231 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelSplitHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,231 DEBUG   :       --> found offl_nExpectedInnerMostPixelHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,232 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nExpectedInnerMostPixelHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,232 DEBUG   :       --> found offl_nExpectedNextToInnerMostPixelHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,232 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nExpectedNextToInnerMostPixelHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,232 DEBUG   :       --> found offl_nPixelOutliers_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,233 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelOutliers_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,233 DEBUG   :       --> found offl_nPixelContribLayers_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,233 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelContribLayers_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,233 DEBUG   :       --> found offl_nPixelSplitHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,234 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelSplitHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,234 DEBUG   :       --> found offl_nPixelGangedHits_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,234 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelGangedHits_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,234 DEBUG   :       --> found offl_nPixelGangedHitsFlaggedFakes_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,235 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelGangedHitsFlaggedFakes_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,235 DEBUG   :       --> found offl_nSCTOutliers_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,235 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTOutliers_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,235 DEBUG   :       --> found offl_nSCTDoubleHoles_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,236 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTDoubleHoles_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,236 DEBUG   :       --> found offl_nPixelDeadSensors_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,236 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelDeadSensors_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,237 DEBUG   :       --> found offl_nSCTDeadSensors_vs_offl_phi of type TProfile
+DCubeConfig  2026-12-16 18:39:36,237 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTDeadSensors_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,239 DEBUG   :       --> found offl_nExpectedInnerMostPixelHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,239 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nExpectedInnerMostPixelHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,241 DEBUG   :       --> found offl_nExpectedNextToInnerMostPixelHits_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,242 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nExpectedNextToInnerMostPixelHits_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,244 DEBUG   :       --> found offl_nPixelDeadSensors_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,244 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelDeadSensors_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,246 DEBUG   :       --> found offl_nSCTDeadSensors_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,246 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTDeadSensors_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,248 DEBUG   :       --> found offl_nSCTDoubleHoles_vs_offl_eta_vs_phi of type TProfile2D
+DCubeConfig  2026-12-16 18:39:36,248 DEBUG   :        --> found object 'TProfile2D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTDoubleHoles_vs_offl_eta_vs_phi'
+DCubeConfig  2026-12-16 18:39:36,248 DEBUG   :       --> found offl_nInnerMostPixelHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,248 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,248 DEBUG   :       --> found offl_nNextToInnerMostPixelHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,249 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nNextToInnerMostPixelHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,249 DEBUG   :       --> found offl_nPixelHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,249 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,249 DEBUG   :       --> found offl_nSCTHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,250 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,250 DEBUG   :       --> found offl_nPixelHoles_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,250 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelHoles_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,250 DEBUG   :       --> found offl_nSCTHoles_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,250 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTHoles_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,251 DEBUG   :       --> found offl_nInnerMostPixelSharedHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,251 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelSharedHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,251 DEBUG   :       --> found offl_nPixelSharedHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,251 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelSharedHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,251 DEBUG   :       --> found offl_nSCTSharedHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,252 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTSharedHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,252 DEBUG   :       --> found offl_nInnerMostPixelOutliers_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,252 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelOutliers_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,252 DEBUG   :       --> found offl_nInnerMostPixelSplitHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,252 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nInnerMostPixelSplitHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,253 DEBUG   :       --> found offl_nExpectedInnerMostPixelHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,253 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nExpectedInnerMostPixelHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,253 DEBUG   :       --> found offl_nExpectedNextToInnerMostPixelHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,254 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nExpectedNextToInnerMostPixelHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,254 DEBUG   :       --> found offl_nPixelOutliers_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,254 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelOutliers_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,255 DEBUG   :       --> found offl_nPixelContribLayers_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,255 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelContribLayers_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,255 DEBUG   :       --> found offl_nPixelSplitHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,255 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelSplitHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,255 DEBUG   :       --> found offl_nPixelGangedHits_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,256 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelGangedHits_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,256 DEBUG   :       --> found offl_nPixelGangedHitsFlaggedFakes_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,256 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelGangedHitsFlaggedFakes_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,256 DEBUG   :       --> found offl_nSCTOutliers_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,257 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTOutliers_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,257 DEBUG   :       --> found offl_nSCTDoubleHoles_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,257 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTDoubleHoles_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,257 DEBUG   :       --> found offl_nPixelDeadSensors_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,257 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nPixelDeadSensors_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,258 DEBUG   :       --> found offl_nSCTDeadSensors_vs_actualMu of type TProfile
+DCubeConfig  2026-12-16 18:39:36,258 DEBUG   :        --> found object 'TProfile' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/HitsOnTracks' of name 'offl_nSCTDeadSensors_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,258 DEBUG   :      --> found Multiplicities of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,258 DEBUG   :       --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Multiplicities
+DCubeConfig  2026-12-16 18:39:36,259 DEBUG   :       --> found num_offl_all of type TH1D
+DCubeConfig  2026-12-16 18:39:36,259 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Multiplicities' of name 'num_offl_all'
+DCubeConfig  2026-12-16 18:39:36,259 DEBUG   :       --> found num_offl_selected of type TH1D
+DCubeConfig  2026-12-16 18:39:36,259 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Multiplicities' of name 'num_offl_selected'
+DCubeConfig  2026-12-16 18:39:36,260 DEBUG   :       --> found num_truth_all of type TH1D
+DCubeConfig  2026-12-16 18:39:36,260 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Multiplicities' of name 'num_truth_all'
+DCubeConfig  2026-12-16 18:39:36,260 DEBUG   :       --> found num_truth_selected of type TH1D
+DCubeConfig  2026-12-16 18:39:36,260 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Multiplicities' of name 'num_truth_selected'
+DCubeConfig  2026-12-16 18:39:36,261 DEBUG   :      --> found Resolutions of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,261 DEBUG   :       --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions
+DCubeConfig  2026-12-16 18:39:36,261 DEBUG   :       --> found pull_d0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,261 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pull_d0'
+DCubeConfig  2026-12-16 18:39:36,262 DEBUG   :       --> found res_d0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,262 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'res_d0'
+DCubeConfig  2026-12-16 18:39:36,262 DEBUG   :       --> found sigma_offl_d0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,262 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'sigma_offl_d0'
+DCubeConfig  2026-12-16 18:39:36,262 DEBUG   :       --> found resolution_d0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,263 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_d0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,263 DEBUG   :       --> found resmean_d0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,263 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_d0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,263 DEBUG   :       --> found resolution_d0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,263 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_d0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,264 DEBUG   :       --> found resmean_d0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,264 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_d0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,264 DEBUG   :       --> found pullwidth_d0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,264 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_d0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,265 DEBUG   :       --> found pullmean_d0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,265 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_d0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,265 DEBUG   :       --> found pullwidth_d0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,265 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_d0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,266 DEBUG   :       --> found pullmean_d0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,266 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_d0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,266 DEBUG   :       --> found pull_z0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,266 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pull_z0'
+DCubeConfig  2026-12-16 18:39:36,266 DEBUG   :       --> found res_z0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,267 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'res_z0'
+DCubeConfig  2026-12-16 18:39:36,267 DEBUG   :       --> found sigma_offl_z0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,267 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'sigma_offl_z0'
+DCubeConfig  2026-12-16 18:39:36,267 DEBUG   :       --> found resolution_z0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,267 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_z0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,268 DEBUG   :       --> found resmean_z0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,268 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_z0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,268 DEBUG   :       --> found resolution_z0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,268 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_z0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,269 DEBUG   :       --> found resmean_z0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,269 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_z0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,269 DEBUG   :       --> found pullwidth_z0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,269 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_z0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,270 DEBUG   :       --> found pullmean_z0_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,270 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_z0_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,270 DEBUG   :       --> found pullwidth_z0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,270 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_z0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,270 DEBUG   :       --> found pullmean_z0_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,271 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_z0_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,271 DEBUG   :       --> found pull_qoverp of type TH1D
+DCubeConfig  2026-12-16 18:39:36,271 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pull_qoverp'
+DCubeConfig  2026-12-16 18:39:36,271 DEBUG   :       --> found res_qoverp of type TH1D
+DCubeConfig  2026-12-16 18:39:36,272 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'res_qoverp'
+DCubeConfig  2026-12-16 18:39:36,272 DEBUG   :       --> found sigma_offl_qoverp of type TH1D
+DCubeConfig  2026-12-16 18:39:36,272 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'sigma_offl_qoverp'
+DCubeConfig  2026-12-16 18:39:36,272 DEBUG   :       --> found resolution_qoverp_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,273 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_qoverp_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,273 DEBUG   :       --> found resmean_qoverp_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,273 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_qoverp_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,273 DEBUG   :       --> found resolution_qoverp_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,274 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_qoverp_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,274 DEBUG   :       --> found resmean_qoverp_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,274 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_qoverp_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,274 DEBUG   :       --> found pullwidth_qoverp_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,275 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_qoverp_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,275 DEBUG   :       --> found pullmean_qoverp_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,275 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_qoverp_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,275 DEBUG   :       --> found pullwidth_qoverp_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,275 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_qoverp_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,276 DEBUG   :       --> found pullmean_qoverp_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,276 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_qoverp_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,276 DEBUG   :       --> found pull_ptqopt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,276 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pull_ptqopt'
+DCubeConfig  2026-12-16 18:39:36,277 DEBUG   :       --> found res_ptqopt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,277 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'res_ptqopt'
+DCubeConfig  2026-12-16 18:39:36,277 DEBUG   :       --> found sigma_offl_ptqopt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,277 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'sigma_offl_ptqopt'
+DCubeConfig  2026-12-16 18:39:36,277 DEBUG   :       --> found resolution_ptqopt_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,278 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_ptqopt_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,278 DEBUG   :       --> found resmean_ptqopt_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,278 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_ptqopt_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,278 DEBUG   :       --> found resolution_ptqopt_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,278 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_ptqopt_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,279 DEBUG   :       --> found resmean_ptqopt_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,279 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_ptqopt_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,279 DEBUG   :       --> found pullwidth_ptqopt_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,279 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_ptqopt_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,280 DEBUG   :       --> found pullmean_ptqopt_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,280 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_ptqopt_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,280 DEBUG   :       --> found pullwidth_ptqopt_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,280 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_ptqopt_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,281 DEBUG   :       --> found pullmean_ptqopt_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,281 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_ptqopt_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,281 DEBUG   :       --> found pull_theta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,281 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pull_theta'
+DCubeConfig  2026-12-16 18:39:36,281 DEBUG   :       --> found res_theta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,282 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'res_theta'
+DCubeConfig  2026-12-16 18:39:36,282 DEBUG   :       --> found sigma_offl_theta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,282 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'sigma_offl_theta'
+DCubeConfig  2026-12-16 18:39:36,282 DEBUG   :       --> found resolution_theta_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,283 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_theta_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,283 DEBUG   :       --> found resmean_theta_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,283 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_theta_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,283 DEBUG   :       --> found resolution_theta_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,283 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_theta_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,284 DEBUG   :       --> found resmean_theta_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,284 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_theta_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,284 DEBUG   :       --> found pullwidth_theta_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,284 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_theta_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,285 DEBUG   :       --> found pullmean_theta_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,285 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_theta_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,285 DEBUG   :       --> found pullwidth_theta_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,285 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_theta_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,285 DEBUG   :       --> found pullmean_theta_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,286 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_theta_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,286 DEBUG   :       --> found pull_phi of type TH1D
+DCubeConfig  2026-12-16 18:39:36,286 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pull_phi'
+DCubeConfig  2026-12-16 18:39:36,286 DEBUG   :       --> found res_phi of type TH1D
+DCubeConfig  2026-12-16 18:39:36,287 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'res_phi'
+DCubeConfig  2026-12-16 18:39:36,287 DEBUG   :       --> found sigma_offl_phi of type TH1D
+DCubeConfig  2026-12-16 18:39:36,287 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'sigma_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,288 DEBUG   :       --> found resolution_phi_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,288 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_phi_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,288 DEBUG   :       --> found resmean_phi_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,288 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_phi_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,288 DEBUG   :       --> found resolution_phi_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,289 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_phi_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,289 DEBUG   :       --> found resmean_phi_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,289 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_phi_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,289 DEBUG   :       --> found pullwidth_phi_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,289 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_phi_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,290 DEBUG   :       --> found pullmean_phi_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,290 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_phi_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,290 DEBUG   :       --> found pullwidth_phi_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,290 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_phi_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,291 DEBUG   :       --> found pullmean_phi_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,291 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_phi_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,291 DEBUG   :       --> found pull_z0sin of type TH1D
+DCubeConfig  2026-12-16 18:39:36,291 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pull_z0sin'
+DCubeConfig  2026-12-16 18:39:36,291 DEBUG   :       --> found res_z0sin of type TH1D
+DCubeConfig  2026-12-16 18:39:36,292 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'res_z0sin'
+DCubeConfig  2026-12-16 18:39:36,292 DEBUG   :       --> found sigma_offl_z0sin of type TH1D
+DCubeConfig  2026-12-16 18:39:36,292 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'sigma_offl_z0sin'
+DCubeConfig  2026-12-16 18:39:36,292 DEBUG   :       --> found resolution_z0sin_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,293 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_z0sin_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,293 DEBUG   :       --> found resmean_z0sin_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,293 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_z0sin_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,293 DEBUG   :       --> found resolution_z0sin_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,294 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resolution_z0sin_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,294 DEBUG   :       --> found resmean_z0sin_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,294 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'resmean_z0sin_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,294 DEBUG   :       --> found pullwidth_z0sin_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,294 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_z0sin_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,295 DEBUG   :       --> found pullmean_z0sin_vs_truth_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,295 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_z0sin_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,295 DEBUG   :       --> found pullwidth_z0sin_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,295 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullwidth_z0sin_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,296 DEBUG   :       --> found pullmean_z0sin_vs_truth_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,296 DEBUG   :        --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Resolutions' of name 'pullmean_z0sin_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,296 DEBUG   :      --> found FakeRates of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,296 DEBUG   :       --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates
+DCubeConfig  2026-12-16 18:39:36,317 DEBUG   :       --> found fakerate_vs_offl_eta of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,317 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates' of name 'fakerate_vs_offl_eta'
+DCubeConfig  2026-12-16 18:39:36,317 DEBUG   :       --> found fakerate_vs_offl_pt of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,318 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates' of name 'fakerate_vs_offl_pt'
+DCubeConfig  2026-12-16 18:39:36,318 DEBUG   :       --> found fakerate_vs_offl_phi of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,318 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates' of name 'fakerate_vs_offl_phi'
+DCubeConfig  2026-12-16 18:39:36,319 DEBUG   :       --> found fakerate_vs_offl_d0 of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,319 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates' of name 'fakerate_vs_offl_d0'
+DCubeConfig  2026-12-16 18:39:36,319 DEBUG   :       --> found fakerate_vs_offl_z0 of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,319 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates' of name 'fakerate_vs_offl_z0'
+DCubeConfig  2026-12-16 18:39:36,319 DEBUG   :       --> found fakerate_vs_actualMu of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,320 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates' of name 'fakerate_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,320 DEBUG   :      --> found Efficiencies of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,320 DEBUG   :       --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies
+DCubeConfig  2026-12-16 18:39:36,321 DEBUG   :       --> found eff_vs_truth_eta of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,321 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies' of name 'eff_vs_truth_eta'
+DCubeConfig  2026-12-16 18:39:36,321 DEBUG   :       --> found eff_vs_truth_pt of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,321 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies' of name 'eff_vs_truth_pt'
+DCubeConfig  2026-12-16 18:39:36,322 DEBUG   :       --> found eff_vs_truth_phi of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,322 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies' of name 'eff_vs_truth_phi'
+DCubeConfig  2026-12-16 18:39:36,322 DEBUG   :       --> found eff_vs_truth_d0 of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,322 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies' of name 'eff_vs_truth_d0'
+DCubeConfig  2026-12-16 18:39:36,323 DEBUG   :       --> found eff_vs_truth_z0 of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,323 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies' of name 'eff_vs_truth_z0'
+DCubeConfig  2026-12-16 18:39:36,323 DEBUG   :       --> found eff_vs_truth_prodR of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,323 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies' of name 'eff_vs_truth_prodR'
+DCubeConfig  2026-12-16 18:39:36,323 DEBUG   :       --> found eff_vs_truth_prodZ of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,324 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies' of name 'eff_vs_truth_prodZ'
+DCubeConfig  2026-12-16 18:39:36,324 DEBUG   :       --> found eff_vs_truthMu of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,324 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies' of name 'eff_vs_truthMu'
+DCubeConfig  2026-12-16 18:39:36,324 DEBUG   :       --> found eff_vs_actualMu of type TEfficiency
+DCubeConfig  2026-12-16 18:39:36,325 DEBUG   :        --> found object 'TEfficiency' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies' of name 'eff_vs_actualMu'
+DCubeConfig  2026-12-16 18:39:36,325 DEBUG   :     --> found Vertices of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,325 DEBUG   :      --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices
+DCubeConfig  2026-12-16 18:39:36,325 DEBUG   :      --> found AllPrimary of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,326 DEBUG   :       --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary
+DCubeConfig  2026-12-16 18:39:36,326 DEBUG   :       --> found Parameters of type TDirectoryFile
+DCubeConfig  2026-12-16 18:39:36,326 DEBUG   :        --> found TDirectory=/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters
+DCubeConfig  2026-12-16 18:39:36,328 DEBUG   :        --> found offl_nVtx_vs_actualMu_2D of type TH2F
+DCubeConfig  2026-12-16 18:39:36,328 DEBUG   :         --> found object 'TH2F' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_nVtx_vs_actualMu_2D'
+DCubeConfig  2026-12-16 18:39:36,328 DEBUG   :        --> found offl_vtx_x of type TH1D
+DCubeConfig  2026-12-16 18:39:36,328 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_x'
+DCubeConfig  2026-12-16 18:39:36,329 DEBUG   :        --> found offl_vtx_y of type TH1D
+DCubeConfig  2026-12-16 18:39:36,329 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_y'
+DCubeConfig  2026-12-16 18:39:36,329 DEBUG   :        --> found offl_vtx_z of type TH1D
+DCubeConfig  2026-12-16 18:39:36,329 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_z'
+DCubeConfig  2026-12-16 18:39:36,330 DEBUG   :        --> found offl_vtx_time of type TH1D
+DCubeConfig  2026-12-16 18:39:36,330 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_time'
+DCubeConfig  2026-12-16 18:39:36,330 DEBUG   :        --> found offl_vtx_x_err of type TH1D
+DCubeConfig  2026-12-16 18:39:36,330 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_x_err'
+DCubeConfig  2026-12-16 18:39:36,331 DEBUG   :        --> found offl_vtx_y_err of type TH1D
+DCubeConfig  2026-12-16 18:39:36,331 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_y_err'
+DCubeConfig  2026-12-16 18:39:36,331 DEBUG   :        --> found offl_vtx_z_err of type TH1D
+DCubeConfig  2026-12-16 18:39:36,331 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_z_err'
+DCubeConfig  2026-12-16 18:39:36,331 DEBUG   :        --> found offl_vtx_time_err of type TH1D
+DCubeConfig  2026-12-16 18:39:36,332 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_time_err'
+DCubeConfig  2026-12-16 18:39:36,332 DEBUG   :        --> found offl_vtx_chi2OverNdof of type TH1D
+DCubeConfig  2026-12-16 18:39:36,332 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_chi2OverNdof'
+DCubeConfig  2026-12-16 18:39:36,332 DEBUG   :        --> found offl_vtx_type of type TH1D
+DCubeConfig  2026-12-16 18:39:36,332 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_type'
+DCubeConfig  2026-12-16 18:39:36,333 DEBUG   :        --> found offl_vtx_nTracks of type TH1D
+DCubeConfig  2026-12-16 18:39:36,333 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_nTracks'
+DCubeConfig  2026-12-16 18:39:36,333 DEBUG   :        --> found offl_vtx_track_weight of type TH1D
+DCubeConfig  2026-12-16 18:39:36,333 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_track_weight'
+DCubeConfig  2026-12-16 18:39:36,334 DEBUG   :        --> found offl_vtx_track_pt of type TH1D
+DCubeConfig  2026-12-16 18:39:36,334 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_track_pt'
+DCubeConfig  2026-12-16 18:39:36,334 DEBUG   :        --> found offl_vtx_track_eta of type TH1D
+DCubeConfig  2026-12-16 18:39:36,334 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_track_eta'
+DCubeConfig  2026-12-16 18:39:36,335 DEBUG   :        --> found offl_vtx_track_nSiHits of type TH1D
+DCubeConfig  2026-12-16 18:39:36,335 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_track_nSiHits'
+DCubeConfig  2026-12-16 18:39:36,335 DEBUG   :        --> found offl_vtx_track_nSiHoles of type TH1D
+DCubeConfig  2026-12-16 18:39:36,335 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_track_nSiHoles'
+DCubeConfig  2026-12-16 18:39:36,336 DEBUG   :        --> found offl_vtx_track_d0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,336 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_track_d0'
+DCubeConfig  2026-12-16 18:39:36,336 DEBUG   :        --> found offl_vtx_track_d0_err of type TH1D
+DCubeConfig  2026-12-16 18:39:36,336 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_track_d0_err'
+DCubeConfig  2026-12-16 18:39:36,337 DEBUG   :        --> found offl_vtx_track_z0 of type TH1D
+DCubeConfig  2026-12-16 18:39:36,337 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_track_z0'
+DCubeConfig  2026-12-16 18:39:36,338 DEBUG   :        --> found offl_vtx_track_z0_err of type TH1D
+DCubeConfig  2026-12-16 18:39:36,338 DEBUG   :         --> found object 'TH1D' at location '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Vertices/AllPrimary/Parameters' of name 'offl_vtx_track_z0_err'
+DCubeConfig  2026-12-16 18:39:36,338 INFO    : done!
+DCubeConfig  2026-12-16 18:39:36,338 DEBUG   : will create backup file for tmp_config_dcube_cmp.xml
+DCubeConfig  2026-12-16 18:39:36,361 INFO    : DCubeConfig has been saved to file tmp_config_dcube_cmp.xml
+DCubeConfig  2026-12-16 18:39:36,361 INFO    : generation of dcube config file='/eos/home-j/jlai/IDTPM/itk_pu200/tmp_config_dcube_cmp.xml' completed
+DCubeApp     2026-12-16 18:39:36,362 INFO    : *** SUCCESS ***

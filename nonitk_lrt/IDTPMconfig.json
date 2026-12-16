@@ -1,0 +1,21 @@
+{
+    "TrkAnaOffl": {
+        "enabled": true,
+        "TestType": "Offline",
+        "RefType": "Truth",
+        "MatchingType": "TruthMatch",
+        "plotHitsOnTracksExpert": false,
+        "unlinkedAsFakes": true,
+        "doLargeD0Track": true
+    },
+    "TrkAnaLRT": {
+        "enabled": true,
+        "TestType": "Offline",
+        "RefType": "Truth",
+        "MatchingType": "TruthMatch",
+        "plotHitsOnTracksExpert": false,
+        "unlinkedAsFakes": true,
+        "doLargeD0Track": true,
+        "OfflineTrkKey": "InDetLargeD0TrackParticles"
+    }
+}

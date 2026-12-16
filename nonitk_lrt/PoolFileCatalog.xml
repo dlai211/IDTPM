@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!-- Edited By POOL -->
+<!DOCTYPE POOLFILECATALOG SYSTEM "InMemory">
+<POOLFILECATALOG>
+  <File ID="F602C5FE-79A8-11F1-8EC0-3CECEF5DA4D4">
+    <physical>
+      <pfn filetype="ROOT_All" name="/eos/user/p/piazza/forDavid/physval.AOD.root"/>
+    </physical>
+    <logical/>
+  </File>
+
+</POOLFILECATALOG>

@@ -1,0 +1,5 @@
+DCubeConfig : WARNING  configuration file /eos/home-j/jlai/IDTPM/nonitk_lrt/tmp_config_dcube_cmp.xml not found
+DCubeConfig : WARNING  <dcube> DOM XML node for CLI config */*/*/*/* not found
+DCubeConfig : WARNING  non matching config found in XML, will create it from scratch
+Py:makeDcubeConfig.py    INFO Done editing Dcube XML config
+Py:makeDcubeConfig.py    INFO New Dcube XML config written config_dcube_cmp.xml

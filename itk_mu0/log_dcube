@@ -1,0 +1,53 @@
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+TH2D::Add:0: RuntimeWarning: Histograms have different axis limits
+DCubePlotter: WARNING  cannot normalize histogram 'offl_pixeldEdx', Integral = 0.0!
+DCubePlotter: WARNING  cannot normalize histogram 'offl_pixeldEdx', Integral = 0.0!
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates/fakerate_vs_offl_pt' has 100 evenly 0.5-spaced points after adding missing 11 at x=34.75,38.25,38.75,39.75,43.25,43.75,44.25,45.75,47.25,47.75,48.25
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates/fakerate_vs_offl_pt' has 100 evenly 0.5-spaced points after adding missing 11 at x=34.75,38.25,38.75,39.75,43.25,43.75,44.25,45.75,47.25,47.75,48.25
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates/fakerate_vs_offl_d0' has 23 evenly 0.5-spaced points after adding missing 5 at x=-6.25,-5.75,-5.25,-3.75,3.75
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/FakeRates/fakerate_vs_offl_d0' has 23 evenly 0.5-spaced points after adding missing 5 at x=-6.25,-5.75,-5.25,-3.75,3.75
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_d0' has 34 evenly 0.25-spaced points after adding missing 9 at x=-4.375,-4.125,-3.125,-2.375,2.125,2.625,2.875,3.125,3.375
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_d0' has 34 evenly 0.25-spaced points after adding missing 9 at x=-4.375,-4.125,-3.125,-2.375,2.125,2.625,2.875,3.125,3.375
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_z0' has 53 evenly 5-spaced points after adding missing 6 at x=-132.5,-122.5,-77.5,-72.5,67.5,117.5
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_z0' has 53 evenly 5-spaced points after adding missing 6 at x=-132.5,-122.5,-77.5,-72.5,67.5,117.5
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_prodR' has 78 evenly 0.5-spaced points after adding missing 27 at x=16.25,16.75,17.25,18.25,19.75,22.25,23.25,24.25,26.75,28.75,29.75,30.25,30.75,31.75,32.25,32.75,33.25,33.75,34.25,34.75,35.25,35.75,36.25,36.75,37.25,37.75,38.25
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_prodR' has 78 evenly 0.5-spaced points after adding missing 27 at x=16.25,16.75,17.25,18.25,19.75,22.25,23.25,24.25,26.75,28.75,29.75,30.25,30.75,31.75,32.25,32.75,33.25,33.75,34.25,34.75,35.25,35.75,36.25,36.75,37.25,37.75,38.25
+DCubeTester : WARNING  monitored TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_prodZ' has 45 evenly 7-spaced points after adding missing 3 at x=-150.5,-143.5,122.5
+DCubeTester : WARNING  reference TGraphAsymmErrors '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truth_prodZ' has 45 evenly 7-spaced points after adding missing 3 at x=-150.5,-143.5,122.5
+DCubeTester : ERROR    monitored object '/InDetTrackPerfMonPlots/TrkAnaOffl/Offline/Tracks/Efficiencies/eff_vs_truthMu' not found!
+DCubeTester : INFO     *************************************************************
+DCubeTester : INFO     * RUN SUMMARY
+DCubeTester : INFO     *************************************************************
+DCubeTester : INFO     * objects processed = 185
+DCubeTester : INFO     * STATISTICS TESTS TABLE
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | test     |       OK |     WARN |     FAIL |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | KS       |      184 |        0 |        0 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | chi2     |        0 |        0 |        0 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | bbb      |        0 |        0 |        0 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | meanY    |        0 |        0 |        0 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | all      |      184 |        0 |        0 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     * | %        |   100.00 |     0.00 |     0.00 |
+DCubeTester : INFO     * ---------------------------------------------
+DCubeTester : INFO     *************************************************************
+DCubeTester : INFO     * WARNINGS =   1
+DCubeTester : INFO     * [01] FAIL monitored not found            - occured 1 time
+DCubeTester : INFO     *************************************************************
+DCubeTester : INFO     * OVERALL STATISTICS STATUS: WARN
+DCubeTester : INFO     *************************************************************
